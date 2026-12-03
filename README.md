@@ -1,7 +1,7 @@
 # agent-core
 
 A command-line coding agent built incrementally over six weeks for the
-"AI Coding Agents" course (University of Passau). Python 3.11+.
+"AI Coding Agents" . Python 3.11+.
 
 ## Features by week
 
@@ -30,5 +30,5 @@ agent chat ./some-workspace
 
 ## Notes
 
-Academic coursework. Course-supplied files under `tests/support/` and
+Work-supplied files under `tests/support/` and
 `tests/fixtures/public/` belong to the course staff.
