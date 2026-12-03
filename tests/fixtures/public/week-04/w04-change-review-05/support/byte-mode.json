@@ -1,0 +1,23 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"VALUE = 2\", \"old\": \"VALUE = 1\", \"path\": \"preserve_crlf.py\"}",
+        "id": "crlf-edit",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"VALUE = 2\", \"old\": \"VALUE = 1\", \"path\": \"tools/cli.py\"}",
+        "id": "executable-edit",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "Edits complete."
+  }
+]

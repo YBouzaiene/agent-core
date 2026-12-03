@@ -1,0 +1,50 @@
+{
+  "id": "public-provider-call",
+  "pool": "public",
+  "criterion": "provider-integration",
+  "rules": [
+    "provider_call"
+  ],
+  "assertions": {
+    "provider_call": [
+      [
+        "request_count",
+        2,
+        2
+      ],
+      [
+        "event",
+        "tool_result",
+        {
+          "tool": "read_file",
+          "ok": true
+        }
+      ],
+      [
+        "paired_messages"
+      ],
+      [
+        "tool_message",
+        1,
+        "provider evidence"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "content": "Inspecting. <|tool_call>call:read_file{path:<|\"|>target.txt<|\"|>}<tool_call|>"
+    },
+    {
+      "content": "DONE"
+    }
+  ],
+  "files": {
+    "target.txt": "provider evidence"
+  },
+  "completion": [
+    [
+      0,
+      "success"
+    ]
+  ]
+}

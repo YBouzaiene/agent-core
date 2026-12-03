@@ -1,0 +1,26 @@
+{
+  "user_turns": ["Remember purple.", "Which colour?", "Start again."],
+  "response_texts": ["Saved purple.", "Purple.", "Fresh start."],
+  "response_usage": [
+    {"prompt_tokens": 11, "completion_tokens": 5},
+    {"prompt_tokens": 7, "completion_tokens": 2},
+    {"prompt_tokens": 4, "completion_tokens": 3}
+  ],
+  "history_messages": [0, 2, 0],
+  "session_status": "success",
+  "status_usage": [
+    {"prompt_tokens": 11, "completion_tokens": 5},
+    {"prompt_tokens": 18, "completion_tokens": 7},
+    {"prompt_tokens": 0, "completion_tokens": 0},
+    {"prompt_tokens": 4, "completion_tokens": 3}
+  ],
+  "request_history": [
+    [{"role": "user", "content": "Remember purple."}],
+    [
+      {"role": "user", "content": "Remember purple."},
+      {"role": "assistant", "content": "Saved purple."},
+      {"role": "user", "content": "Which colour?"}
+    ],
+    [{"role": "user", "content": "Start again."}]
+  ]
+}

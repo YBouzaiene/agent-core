@@ -1,0 +1,5 @@
+[
+  {"tool_calls": [{"id": "patch", "name": "apply_patch",
+    "arguments": "{\"path\": \"preserve.py\", \"old\": \"VALUE = 1\", \"new\": \"VALUE = 2\"}"}]},
+  {"content": "Patched."}
+]

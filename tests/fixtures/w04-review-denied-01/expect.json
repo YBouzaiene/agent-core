@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "result": {"artifacts": ["REVIEW.md"]},
+  "review_checks": {"pytest": "skipped"},
+  "file_lines": {"REVIEW.md": [["pytest", "skipped"], ["verdict", "defect"]]},
+  "file_lines_excludes": {"REVIEW.md": [["pytest", "passed"], ["pytest", "failed"]]},
+  "git_status": [" M price.py"]
+}

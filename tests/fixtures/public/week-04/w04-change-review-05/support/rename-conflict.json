@@ -1,0 +1,23 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"destination\": \"rename-target.py\", \"path\": \"move-source.py\"}",
+        "id": "rename-file",
+        "name": "move_path"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"from pathlib import Path; Path('rename-target.py').write_bytes(b'VALUE = 9\\\\n')\"]}",
+        "id": "write-after-rename",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "Rename sequence complete."
+  }
+]

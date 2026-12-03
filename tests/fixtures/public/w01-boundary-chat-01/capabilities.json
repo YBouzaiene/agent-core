@@ -1,0 +1,13 @@
+{
+  "commands-and-eof": "W1.2",
+  "empty-and-unknown-usage": "W1.2",
+  "exhaustion": "W1.4",
+  "http-error-recovery": "W1.4",
+  "http-history": "W1.2",
+  "http-run": "W1.6",
+  "http-run-error": "W1.4",
+  "object-script": "W1.6",
+  "reset": "W1.2",
+  "run": "W1.6",
+  "streamed-chat": "W1.2"
+}

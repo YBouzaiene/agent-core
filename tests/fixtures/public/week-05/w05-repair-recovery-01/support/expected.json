@@ -1,0 +1,17 @@
+{
+  "expected": 6,
+  "filename": "threshold.py",
+  "initial": 3,
+  "name": "LEVEL",
+  "script_ids": [
+    "reproduce",
+    "inspect",
+    "wrong-edit",
+    "failed-verify",
+    "localize-again",
+    "correct-edit",
+    "passing-verify",
+    "review-diff"
+  ],
+  "wrong": 7
+}

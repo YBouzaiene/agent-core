@@ -1,0 +1,7 @@
+[
+  {"tool_calls": [{"id": "edit", "name": "apply_patch",
+    "arguments": "{\"path\": \"note.txt\", \"old\": \"first\", \"new\": \"second\"}"}]},
+  {"tool_calls": [{"id": "overwrite", "name": "run_command",
+    "arguments": "{\"arguments\": [\"python3\", \"-c\", \"open('note.txt', 'w').write('later\\\\n')\"]}"}]},
+  {"content": "Changed."}
+]

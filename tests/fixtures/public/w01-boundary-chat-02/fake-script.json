@@ -1,0 +1,16 @@
+[
+  {
+    "content": "The strict comparison rejects age -3. Change `>` to `>=` in eligibility.py so the minimum boundary is accepted. Scenario marker: NEGATIVE_BOUNDARY_CASE.",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 20
+    }
+  },
+  {
+    "content": "Exact boundary: age equal to -3 should return true; values below it should remain false.",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 28
+    }
+  }
+]

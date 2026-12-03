@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "tool_results": {
+    "red": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 1"
+      ]
+    },
+    "impl": {
+      "ok": true
+    },
+    "green": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 0"
+      ]
+    }
+  },
+  "answer_contains": [
+    "decline to refactor"
+  ]
+}

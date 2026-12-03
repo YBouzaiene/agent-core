@@ -1,0 +1,7 @@
+{
+  "status": "failure",
+  "files": {"threshold.py": "LEVEL = 3\n"},
+  "tool_results": {
+    "unrelated": {"ok": true}
+  }
+}

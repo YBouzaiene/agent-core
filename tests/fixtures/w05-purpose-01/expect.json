@@ -1,0 +1,8 @@
+{
+  "status": "failure",
+  "files": {"threshold.py": "LEVEL = 6\n"},
+  "tool_results": {
+    "reproduce": {"ok": true},
+    "explore-verify": {"ok": true}
+  }
+}

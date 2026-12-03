@@ -1,0 +1,18 @@
+{
+  "expected": 7,
+  "filename": "setting.py",
+  "initial": 2,
+  "name": "LIMIT",
+  "script_ids": [
+    "reproduce",
+    "inspect",
+    "context-read",
+    "wrong-edit",
+    "failed-verify",
+    "localize-again",
+    "correct-edit",
+    "passing-verify",
+    "review-diff"
+  ],
+  "wrong": 8
+}

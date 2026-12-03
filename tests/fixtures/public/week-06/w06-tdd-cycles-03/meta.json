@@ -1,0 +1,13 @@
+{
+  "week": 6,
+  "capability": "tdd-cycles",
+  "capabilities": ["W6.1", "W6.2", "W6.3", "W6.4"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "max_iterations": 24,
+  "scenario": "negative-boundary",
+  "generator": {"module": "fixture_generator.py", "seed": 614}
+}

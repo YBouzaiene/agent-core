@@ -1,0 +1,17 @@
+{
+  "week": 1,
+  "capability": "protocol",
+  "capabilities": ["W1.1"],
+  "difficulty": "intro",
+  "visibility": "released",
+  "timeout_seconds": 15,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "expected_exit_code": 0,
+  "use_pool_harness": false,
+  "execution": {
+    "entrypoint": "run",
+    "provider": "http",
+    "environment": {"AGENT_MAX_RETRIES": "3"}
+  }
+}

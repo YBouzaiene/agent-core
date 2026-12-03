@@ -1,0 +1,6 @@
+{"status": "success",
+ "files": {"copy.txt": "payload-42\n"},
+ "absent_files": ["bad.txt"],
+ "tool_results": {"bad": {"ok": false, "content_contains": ["invalid_arguments"]},
+                  "good": {"ok": true}},
+ "events_contains": ["tool_call", "tool_result"]}

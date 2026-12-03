@@ -1,0 +1,6 @@
+{
+  "status": "success",
+  "files": {"note.txt": "first\n"},
+  "unchanged_files": ["note.txt"],
+  "tool_results": {"look": {"ok": true}, "denied": {"ok": false}}
+}

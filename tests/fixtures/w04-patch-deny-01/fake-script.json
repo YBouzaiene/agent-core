@@ -1,0 +1,7 @@
+[
+  {"tool_calls": [{"id": "look", "name": "read_file",
+    "arguments": "{\"path\": \"note.txt\"}"}]},
+  {"tool_calls": [{"id": "denied", "name": "apply_patch",
+    "arguments": "{\"path\": \"note.txt\", \"old\": \"first\", \"new\": \"second\"}"}]},
+  {"content": "The patch was denied."}
+]

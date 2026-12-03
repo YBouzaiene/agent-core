@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "answer_contains": [
+    "Done"
+  ],
+  "tool_results": {
+    "symbols": {
+      "ok": true,
+      "content_contains": [
+        "ZETA_AFTER",
+        "after",
+        "m_broken.py",
+        "syntax_errors"
+      ]
+    },
+    "method": {
+      "ok": true,
+      "content_contains": [
+        "\"line_start\": 7",
+        "\"line_end\": 10",
+        "return helper"
+      ],
+      "content_excludes": [
+        "def after"
+      ]
+    },
+    "inner": {
+      "ok": true,
+      "content_contains": [
+        "\"line_start\": 8",
+        "\"line_end\": 9"
+      ]
+    }
+  }
+}

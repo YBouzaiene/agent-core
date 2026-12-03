@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "tool_results": {
+    "cmd-1": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 3",
+        "OUT_THREE",
+        "\"timed_out\": false"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "max_iterations",
+  "unchanged_files": ["note.txt"],
+  "result": {"iterations": 2},
+  "tool_results": {
+    "read0": {"ok": true},
+    "read1": {"ok": true}
+  }
+}

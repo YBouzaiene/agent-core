@@ -1,0 +1,16 @@
+[
+  {
+    "content": "The strict comparison rejects age 65. Change `>` to `>=` in thresholds.py so the minimum boundary is accepted. Scenario marker: LARGE_CONTEXT_CASE.",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 20
+    }
+  },
+  {
+    "content": "Exact boundary: age equal to 65 should return true; values below it should remain false.",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 28
+    }
+  }
+]

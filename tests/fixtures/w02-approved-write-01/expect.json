@@ -1,0 +1,4 @@
+{"status": "success",
+ "files": {"summary.txt": "Summary: saffron\n", "notes.txt": "notes\n"},
+ "tool_results": {"write-1": {"ok": true}},
+ "events_contains": ["tool_call", "permission_decision", "tool_result"]}

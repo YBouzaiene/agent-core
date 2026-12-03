@@ -1,0 +1,11 @@
+{
+  "week": 6,
+  "capability": "gemma-transport",
+  "capabilities": ["W6.5"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "max_iterations": 5
+}

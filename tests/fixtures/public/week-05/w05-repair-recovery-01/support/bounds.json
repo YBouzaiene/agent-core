@@ -1,0 +1,23 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"threshold.py\"}",
+        "id": "bound-one",
+        "name": "read_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"threshold.py\"}",
+        "id": "bound-two",
+        "name": "read_file"
+      }
+    ]
+  },
+  {
+    "content": "This response must not be reached."
+  }
+]

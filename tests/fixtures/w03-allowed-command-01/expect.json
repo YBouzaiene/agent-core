@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "tool_results": {
+    "cmd-1": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 0",
+        "\"timed_out\": false"
+      ]
+    }
+  },
+  "files": {
+    "marker.txt": ""
+  },
+  "events_contains": [
+    "tool_call",
+    "permission_decision",
+    "tool_result"
+  ]
+}

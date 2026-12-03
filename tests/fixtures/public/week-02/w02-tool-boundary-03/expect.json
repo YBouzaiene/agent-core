@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "files": {
+    "note.txt": "Processed token: indigo\n"
+  },
+  "tool_results": {
+    "read": {
+      "ok": true
+    },
+    "write": {
+      "ok": true
+    },
+    "invalid": {
+      "ok": false
+    },
+    "unknown": {
+      "ok": false
+    },
+    "escape": {
+      "ok": false
+    }
+  }
+}

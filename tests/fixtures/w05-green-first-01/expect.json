@@ -1,0 +1,20 @@
+{
+ "status": "success",
+ "files": {
+  "threshold.py": "LEVEL = 6\n"
+ },
+ "tool_results": {
+  "noise": {
+   "ok": true,
+   "content_contains": [
+    "\"exit_code\": 0"
+   ]
+  },
+  "green": {
+   "ok": true,
+   "content_contains": [
+    "\"exit_code\": 0"
+   ]
+  }
+ }
+}

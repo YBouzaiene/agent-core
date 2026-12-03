@@ -1,0 +1,13 @@
+{
+  "week": 4,
+  "capability": "change-review",
+  "capabilities": ["W4.2"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "expected_exit_code": 0,
+  "max_iterations": 4,
+  "use_pool_harness": false
+}

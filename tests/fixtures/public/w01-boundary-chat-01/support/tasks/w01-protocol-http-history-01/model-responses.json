@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Remembered blue.",
+    "usage": {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    "chunks": [
+      "Rem",
+      "embered blue."
+    ]
+  },
+  {
+    "content": "The colour is blue.",
+    "usage": {
+      "prompt_tokens": 5,
+      "completion_tokens": 2
+    }
+  },
+  {
+    "content": "A fresh conversation.",
+    "usage": {
+      "prompt_tokens": 4,
+      "completion_tokens": 1
+    }
+  }
+]

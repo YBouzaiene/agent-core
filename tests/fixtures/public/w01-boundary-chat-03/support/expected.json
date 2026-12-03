@@ -1,0 +1,6 @@
+{
+  "filename": "thresholds.py",
+  "parameter": "age",
+  "scenario_marker": "LARGE_CONTEXT_CASE",
+  "threshold": 65
+}

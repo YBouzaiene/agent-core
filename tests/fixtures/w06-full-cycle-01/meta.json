@@ -1,0 +1,12 @@
+{
+  "week": 6,
+  "capability": "full-cycle",
+  "capabilities": ["W6.1", "W6.2"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "max_iterations": 12,
+  "expected_exit_code": 0
+}

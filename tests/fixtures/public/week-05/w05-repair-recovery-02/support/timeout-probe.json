@@ -1,0 +1,17 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"check.py\"], \"purpose\": \"verification\", \"timeout\": 0.001}",
+        "id": "timeout-red",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "A timed-out check is not a reproduced failure."
+  },
+  {
+    "content": "A timed-out check is not a reproduced failure."
+  }
+]

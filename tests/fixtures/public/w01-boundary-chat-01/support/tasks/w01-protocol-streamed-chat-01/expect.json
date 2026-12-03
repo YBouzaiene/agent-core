@@ -1,0 +1,35 @@
+{
+  "user_turns": [
+    "Remember blue.",
+    "What colour?"
+  ],
+  "response_texts": [
+    "Remembered blue.",
+    "The colour is blue."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 5,
+      "completion_tokens": 2
+    }
+  ],
+  "history_messages": [
+    0,
+    2
+  ],
+  "session_status": "success",
+  "status_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 12,
+      "completion_tokens": 5
+    }
+  ]
+}

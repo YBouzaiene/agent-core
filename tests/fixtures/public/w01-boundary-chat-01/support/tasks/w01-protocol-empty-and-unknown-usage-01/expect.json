@@ -1,0 +1,35 @@
+{
+  "user_turns": [
+    "Empty answer please.",
+    "Continue."
+  ],
+  "response_texts": [
+    "",
+    "The colour is blue."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "prompt_tokens": 1,
+      "completion_tokens": 2
+    }
+  ],
+  "history_messages": [
+    0,
+    2
+  ],
+  "session_status": "success",
+  "status_usage": [
+    {
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "prompt_tokens": 1,
+      "completion_tokens": 2
+    }
+  ]
+}

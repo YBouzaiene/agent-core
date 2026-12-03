@@ -1,0 +1,16 @@
+{
+  "week": 3,
+  "capability": "repository-intelligence",
+  "capabilities": [
+    "W3.3",
+    "W3.4"
+  ],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 40,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "expected_exit_code": 0,
+  "max_iterations": 3,
+  "use_pool_harness": false
+}

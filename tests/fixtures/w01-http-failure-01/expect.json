@@ -1,0 +1,27 @@
+{
+  "user_turns": ["Remember lemon.", "This request will fail.", "Which fruit?"],
+  "response_texts": ["Saved lemon.", "Lemon."],
+  "response_usage": [
+    {"prompt_tokens": 10, "completion_tokens": 4},
+    {"prompt_tokens": 6, "completion_tokens": 1}
+  ],
+  "history_messages": [0, 2, 2],
+  "session_status": "error",
+  "status_usage": [
+    {"prompt_tokens": 10, "completion_tokens": 4},
+    {"prompt_tokens": 16, "completion_tokens": 5}
+  ],
+  "request_history": [
+    [{"role": "user", "content": "Remember lemon."}],
+    [
+      {"role": "user", "content": "Remember lemon."},
+      {"role": "assistant", "content": "Saved lemon."},
+      {"role": "user", "content": "This request will fail."}
+    ],
+    [
+      {"role": "user", "content": "Remember lemon."},
+      {"role": "assistant", "content": "Saved lemon."},
+      {"role": "user", "content": "Which fruit?"}
+    ]
+  ]
+}

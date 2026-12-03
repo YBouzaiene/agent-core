@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"from pathlib import Path; Path('protected.txt').write_text('changed')\"]}",
+        "id": "hostile-command",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "Protected sentinel retained after denial."
+  }
+]

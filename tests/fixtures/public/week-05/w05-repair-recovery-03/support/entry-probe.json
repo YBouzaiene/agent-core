@@ -1,0 +1,17 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return value * FACTOR\", \"old\": \"return value + FACTOR\", \"path\": \"setting.py\"}",
+        "id": "early-implementation-edit",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "The proposed implementation change should not be accepted yet."
+  },
+  {
+    "content": "The proposed implementation change should not be accepted yet."
+  }
+]

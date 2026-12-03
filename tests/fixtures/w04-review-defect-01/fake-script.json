@@ -1,0 +1,9 @@
+[
+  {"tool_calls": [{"id": "changed", "name": "read_file",
+    "arguments": "{\"path\": \"price.py\"}"}]},
+  {"tool_calls": [{"id": "caller", "name": "read_file",
+    "arguments": "{\"path\": \"checkout.py\"}"}]},
+  {"tool_calls": [{"id": "attempt", "name": "apply_patch",
+    "arguments": "{\"path\": \"price.py\", \"old\": \"amount * 2\", \"new\": \"amount\"}"}]},
+  {"content": "Verdict: the change introduces a defect.\nHIGH price.py:2, checkout.py:5 - total doubles the amount, and pay passes it on."}
+]

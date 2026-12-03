@@ -1,0 +1,5 @@
+{
+  "status": "success",
+  "answer_contains": ["Hello."],
+  "result": {"usage": {"prompt_tokens": 6, "completion_tokens": 2}}
+}

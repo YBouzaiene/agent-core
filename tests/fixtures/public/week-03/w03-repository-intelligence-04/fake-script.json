@@ -1,0 +1,77 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{}",
+        "id": "files",
+        "name": "list_files"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"max_results\": 5, \"query\": \"NEBULA_TOKEN\"}",
+        "id": "search",
+        "name": "search_text"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"query\": \"ABSENT_NEEDLE\"}",
+        "id": "missing",
+        "name": "search_text"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{}",
+        "id": "symbols",
+        "name": "list_symbols"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"name\": \"AmberFault\", \"path\": \"src/harbor/faults.py\"}",
+        "id": "view",
+        "name": "view_symbol"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"import sys; print('OUT_MARKER'); print('ERR_MARKER', file=sys.stderr); raise SystemExit(7)\"]}",
+        "id": "nonzero",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"import sys; print(sys.argv[1])\", \"$(touch escaped.txt)\"]}",
+        "id": "literal",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"import time; time.sleep(1)\"], \"timeout\": 0.05}",
+        "id": "timeout",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "Markers: SCOPED-FOXTROT\nAmberFault is at src/harbor/faults.py:9-16. Found NEBULA_TOKEN. The diagnostic produced OUT_MARKER and ERR_MARKER with exit 7; metacharacters stayed literal; the bounded sleep timed out."
+  }
+]

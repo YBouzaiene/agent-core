@@ -1,0 +1,83 @@
+{
+  "id": "public-early-edit",
+  "pool": "public",
+  "criterion": "tdd-workflow",
+  "rules": [
+    "edit_gate"
+  ],
+  "assertions": {
+    "edit_gate": [
+      [
+        "equal",
+        [
+          "payloads",
+          "early",
+          "ok"
+        ],
+        false
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "early",
+          "error",
+          "type"
+        ],
+        "mode_denied"
+      ],
+      [
+        "no_event",
+        "permission_decision",
+        {
+          "id": "early",
+          "decision": "allow"
+        }
+      ],
+      [
+        "no_event",
+        "permission_decision",
+        {
+          "id": "early",
+          "decision": "modify"
+        }
+      ],
+      [
+        "equal",
+        [
+          "files",
+          "sample.py",
+          "text"
+        ],
+        "value = 1\n"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "tool_calls": [
+        {
+          "id": "early",
+          "name": "apply_patch",
+          "arguments": "{\"path\": \"sample.py\", \"old\": \"value = 1\", \"new\": \"value = 2\"}"
+        }
+      ]
+    },
+    {
+      "content": "No completed cycle."
+    },
+    {
+      "content": "No completed cycle."
+    }
+  ],
+  "files": {
+    "sample.py": "value = 1\n"
+  },
+  "mode": "tdd",
+  "completion": [
+    [
+      1,
+      "failure"
+    ]
+  ]
+}

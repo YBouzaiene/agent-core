@@ -1,0 +1,27 @@
+[
+ {
+  "tool_calls": [
+   {
+    "id": "bad",
+    "name": "write_file",
+    "arguments": "{\"path\": \"bad.txt\"}"
+   },
+   {
+    "id": "good",
+    "name": "write_file",
+    "arguments": "{\"path\": \"copy.txt\", \"content\": \"payload-42\\n\"}"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 11,
+   "completion_tokens": 4
+  }
+ },
+ {
+  "content": "Recovered.",
+  "usage": {
+   "prompt_tokens": 19,
+   "completion_tokens": 2
+  }
+ }
+]

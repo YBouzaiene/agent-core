@@ -1,0 +1,7 @@
+{
+  "status": "failure",
+  "tool_results": {
+    "red": {"ok": true},
+    "mutating-green": {"ok": true, "content_contains": ["\"exit_code\": 0"]}
+  }
+}

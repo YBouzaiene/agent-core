@@ -1,0 +1,23 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"items\": [{\"status\": \"in_progress\", \"step\": \"Inspect behavior\"}]}",
+        "id": "visible-plan",
+        "name": "update_plan"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return value * FACTOR\", \"old\": \"return value + FACTOR\", \"path\": \"setting.py\"}",
+        "id": "snapshot-edit",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "The operation succeeded."
+  }
+]

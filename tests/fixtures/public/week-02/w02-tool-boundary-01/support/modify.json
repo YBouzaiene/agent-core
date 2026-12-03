@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"content\": \"original\\n\", \"path\": \"original.txt\"}",
+        "id": "modify-write",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "content": "Modified write completed."
+  }
+]

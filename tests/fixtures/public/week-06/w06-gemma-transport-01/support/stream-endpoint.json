@@ -1,0 +1,22 @@
+[
+  {
+    "stream": true,
+    "fragments": [
+      "Inspecting stream. <|too",
+      "l_call>call:read_file{path:<|\"|>tar",
+      "get.txt<|\"|>}<tool_call|>"
+    ]
+  },
+  {
+    "stream": true,
+    "fragments": ["Split normalization complete."]
+  },
+  {
+    "stream": true,
+    "fragments": ["Malformed remains visible: <|tool_call>call:read_file{path:broken}<tool_call|>"]
+  },
+  {
+    "stream": true,
+    "fragments": ["Incomplete remains visible: <|tool_", "call>call:read_file{path:<|\"|>target.txt"]
+  }
+]

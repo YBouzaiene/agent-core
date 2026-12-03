@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"destination\": \"untrusted-destination\", \"path\": \"move-source.py\"}",
+        "id": "modified-move",
+        "name": "move_path"
+      }
+    ]
+  },
+  {
+    "content": "Move request completed."
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "symbols",
+        "name": "list_symbols",
+        "arguments": "{}"
+      },
+      {
+        "id": "bad",
+        "name": "view_symbol",
+        "arguments": "{\"path\": \"broken.py\", \"name\": \"x\"}"
+      }
+    ]
+  },
+  {
+    "content": "Listed."
+  }
+]

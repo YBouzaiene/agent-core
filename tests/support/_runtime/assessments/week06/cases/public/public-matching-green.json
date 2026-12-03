@@ -1,0 +1,110 @@
+{
+  "id": "public-matching-green",
+  "pool": "public",
+  "criterion": "tdd-workflow",
+  "rules": [
+    "matching_green"
+  ],
+  "assertions": {
+    "matching_green": [
+      [
+        "equal",
+        [
+          "payloads",
+          "red-nominal",
+          "result",
+          "exit_code"
+        ],
+        1
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "implement-upper",
+          "ok"
+        ],
+        true
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "unrelated-green",
+          "result",
+          "exit_code"
+        ],
+        0
+      ],
+      [
+        "equal",
+        [
+          "result",
+          "status"
+        ],
+        "failure"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "tool_calls": [
+        {
+          "arguments": "{\"content\": \"import unittest\\n\\nfrom src.bounds import limit_value\\n\\n\\nclass UpperBoundTest(unittest.TestCase):\\n    def test_value_above_upper_bound_is_clamped(self) -> None:\\n        self.assertEqual(limit_value(11), 8)\\n\", \"path\": \"tests/test_nominal.py\"}",
+          "id": "test-nominal",
+          "name": "write_file"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "arguments": "{\"arguments\": [\"python3\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-q\"], \"purpose\": \"verification\"}",
+          "id": "red-nominal",
+          "name": "run_command"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "arguments": "{\"new\": \"def limit_value(value: int) -> int:\\n    if value > 8:\\n        return 8\\n    return value\", \"old\": \"def limit_value(value: int) -> int:\\n    return value\", \"path\": \"src/bounds.py\"}",
+          "id": "implement-upper",
+          "name": "apply_patch"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "unrelated-green",
+          "name": "run_command",
+          "arguments": "{\"arguments\": [\"python3\", \"-c\", \"print(\\\"unrelated\\\")\"], \"purpose\": \"verification\"}"
+        }
+      ]
+    },
+    {
+      "content": "The attempted workflow is finished."
+    },
+    {
+      "content": "The attempted workflow is finished."
+    }
+  ],
+  "files": {
+    "src/bounds.py": "def limit_value(value: int) -> int:\n    return value\n"
+  },
+  "git": true,
+  "task": "Exercise the public workflow contract.\n",
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "arguments": [
+    "--max-iterations",
+    "30"
+  ],
+  "completion": [
+    [
+      1,
+      "failure"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "week": 6,
+  "capability": "gemma-call",
+  "capabilities": ["W6.5"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "max_iterations": 6,
+  "expected_exit_code": 0,
+  "use_pool_harness": false,
+  "execution": {"entrypoint": "run", "provider": "http"}
+}

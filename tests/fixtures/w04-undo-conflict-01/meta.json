@@ -1,0 +1,23 @@
+{
+  "week": 4,
+  "capability": "change-review",
+  "capabilities": [
+    "W4.2"
+  ],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "chat",
+  "expected_exit_code": 0,
+  "use_pool_harness": false,
+  "execution": {
+    "entrypoint": "chat",
+    "input": [
+      "Change note.txt.",
+      "a",
+      "a",
+      "/undo",
+      "/exit"
+    ]
+  }
+}

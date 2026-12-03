@@ -1,0 +1,7 @@
+{
+  "callsite": "src/billing/checkout.py",
+  "function": "order_total",
+  "target": "src/billing/pricing.py",
+  "finding_line": 5,
+  "defect": "clean"
+}

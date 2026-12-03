@@ -1,0 +1,7 @@
+[
+  {"tool_calls": [{"id": "by-path", "name": "move_path",
+    "arguments": "{\"path\": \"move-source.py\", \"destination\": \"renamed.py\"}"}]},
+  {"tool_calls": [{"id": "by-source", "name": "move_path",
+    "arguments": "{\"source\": \"move-source.py\", \"destination\": \"renamed.py\"}"}]},
+  {"content": "Moved."}
+]

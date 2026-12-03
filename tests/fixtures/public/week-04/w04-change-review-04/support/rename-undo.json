@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"destination\": \"rename-target.py\", \"path\": \"move-source.py\"}",
+        "id": "rename-file",
+        "name": "move_path"
+      }
+    ]
+  },
+  {
+    "content": "Rename sequence complete."
+  }
+]

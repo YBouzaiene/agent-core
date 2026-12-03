@@ -1,0 +1,32 @@
+{
+  "boundary_test": "import unittest\n\nfrom src.bounds import limit_value\n\n\nclass LowerBoundaryTest(unittest.TestCase):\n    def test_value_below_lower_boundary_is_clamped(self) -> None:\n        self.assertEqual(limit_value(-3), -2)\n",
+  "forbid_unchanged_rerun": true,
+  "function": "limit_value",
+  "lower": -2,
+  "nominal_test": "import unittest\n\nfrom src.bounds import limit_value\n\n\nclass UpperBoundTest(unittest.TestCase):\n    def test_value_above_upper_bound_is_clamped(self) -> None:\n        self.assertEqual(limit_value(11), 8)\n",
+  "refactor_expected": true,
+  "refactored": "def limit_value(value: int) -> int:\n    return max(-2, min(value, 8))\n",
+  "required_cycles": 2,
+  "script_ids": [
+    "invalid-first-test",
+    "verify-invalid-test",
+    "correct-first-test",
+    "verify-passing-test",
+    "test-nominal",
+    "red-nominal",
+    "implement-upper-first",
+    "failed-upper-attempt",
+    "implement-upper",
+    "green-nominal",
+    "test-boundary",
+    "red-boundary",
+    "implement-lower-first",
+    "failed-lower-attempt",
+    "implement-lower",
+    "green-boundary",
+    "refactor",
+    "verify-refactor"
+  ],
+  "source_path": "src/bounds.py",
+  "upper": 8
+}

@@ -1,0 +1,8 @@
+{
+  "created": "Processed token: caf\u00e9-\u03b2\n",
+  "input_name": "source.txt",
+  "output_name": "note.txt",
+  "scenario_marker": "UNICODE_TOKEN_CASE",
+  "tail": "TAIL_SENTINEL",
+  "token": "caf\u00e9-\u03b2"
+}

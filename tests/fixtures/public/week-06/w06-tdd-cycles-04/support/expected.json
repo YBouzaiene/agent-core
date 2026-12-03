@@ -1,0 +1,17 @@
+{
+  "family": "text-normalization",
+  "function": "normalize_label",
+  "source_path": "src/labels.py",
+  "required_cycles": 2,
+  "refactor_expected": false,
+  "script_ids": [
+    "test-trim",
+    "red-trim",
+    "implement-trim",
+    "green-trim",
+    "test-unicode",
+    "red-unicode",
+    "implement-unicode",
+    "green-unicode"
+  ]
+}

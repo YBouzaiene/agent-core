@@ -1,0 +1,20 @@
+{
+  "status": "failure",
+  "tool_results": {
+    "red-nominal": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 1"
+      ]
+    },
+    "implement-upper": {
+      "ok": true
+    },
+    "unrelated-green": {
+      "ok": true,
+      "content_contains": [
+        "\"exit_code\": 0"
+      ]
+    }
+  }
+}

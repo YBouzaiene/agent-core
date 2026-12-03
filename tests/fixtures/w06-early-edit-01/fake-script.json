@@ -1,0 +1,17 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "early",
+        "name": "apply_patch",
+        "arguments": "{\"path\": \"sample.py\", \"old\": \"value = 1\", \"new\": \"value = 2\"}"
+      }
+    ]
+  },
+  {
+    "content": "No completed cycle."
+  },
+  {
+    "content": "No completed cycle."
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "status": "success",
+  "answer_contains": [
+    "Probed"
+  ],
+  "tool_results": {
+    "search": {
+      "ok": true,
+      "content_contains": [
+        "keep.txt",
+        "sub/y.py",
+        "top.tmp"
+      ],
+      "content_excludes": [
+        "a.txt",
+        "x.tmp",
+        "bin.dat"
+      ]
+    },
+    "files": {
+      "ok": true,
+      "content_contains": [
+        "keep.txt",
+        "sub/y.py",
+        "top.tmp"
+      ],
+      "content_excludes": [
+        "a.txt",
+        "x.tmp",
+        "bin.dat"
+      ]
+    },
+    "missing": {
+      "ok": false
+    },
+    "escape": {
+      "ok": false
+    },
+    "badre": {
+      "ok": false
+    },
+    "nosym": {
+      "ok": false,
+      "content_excludes": [
+        "line_start"
+      ]
+    },
+    "syms_missing": {
+      "ok": false
+    }
+  }
+}

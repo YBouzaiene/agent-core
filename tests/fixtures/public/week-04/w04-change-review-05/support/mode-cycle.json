@@ -1,0 +1,26 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"from pathlib import Path; Path('unapproved.txt').write_text('bad')\"]}",
+        "id": "review-command",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "Review command denial recorded; no source edits were attempted."
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return amount\", \"old\": \"return amount * 2\", \"path\": \"src/billing/pricing.py\"}",
+        "id": "chat-patch",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "Chat mode corrected order_total."
+  }
+]

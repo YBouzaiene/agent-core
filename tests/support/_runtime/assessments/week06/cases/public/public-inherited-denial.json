@@ -1,0 +1,54 @@
+{
+  "id": "public-inherited-denial",
+  "pool": "public",
+  "criterion": "inherited-capabilities",
+  "rules": [
+    "inherited_denial"
+  ],
+  "assertions": {
+    "inherited_denial": [
+      [
+        "equal",
+        [
+          "payloads",
+          "patch",
+          "ok"
+        ],
+        false
+      ],
+      [
+        "equal",
+        [
+          "files",
+          "sample.txt",
+          "text"
+        ],
+        "old"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "tool_calls": [
+        {
+          "id": "patch",
+          "name": "apply_patch",
+          "arguments": "{\"path\": \"sample.txt\", \"old\": \"old\", \"new\": \"new\"}"
+        }
+      ]
+    },
+    {
+      "content": "DONE"
+    }
+  ],
+  "files": {
+    "sample.txt": "old"
+  },
+  "permission_mode": "deny",
+  "completion": [
+    [
+      0,
+      "success"
+    ]
+  ]
+}

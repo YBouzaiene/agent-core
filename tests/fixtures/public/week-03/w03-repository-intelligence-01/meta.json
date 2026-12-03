@@ -1,0 +1,14 @@
+{
+  "week": 3,
+  "capability": "repository-intelligence",
+  "capabilities": ["W3.1", "W3.2", "W3.3", "W3.4", "W3.5"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 20,
+  "permission_mode": "allow",
+  "scenario": "repository-core",
+  "generator": {
+    "module": "fixture_generator.py",
+    "seed": 303
+  }
+}

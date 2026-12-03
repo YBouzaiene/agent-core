@@ -1,0 +1,33 @@
+{
+  "status": "success",
+  "tool_results": {
+    "all": {
+      "ok": true,
+      "content_contains": [
+        "src/one.py",
+        "src/two.txt"
+      ],
+      "content_excludes": [
+        "blob.dat",
+        "node_modules",
+        "__pycache__",
+        "BINARY_ONLY"
+      ]
+    },
+    "py": {
+      "ok": true,
+      "content_contains": [
+        "src/one.py"
+      ],
+      "content_excludes": [
+        "src/two.txt"
+      ]
+    },
+    "none": {
+      "ok": true,
+      "content_contains": [
+        "[]"
+      ]
+    }
+  }
+}

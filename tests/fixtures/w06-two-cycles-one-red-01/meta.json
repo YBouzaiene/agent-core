@@ -1,0 +1,15 @@
+{
+  "week": 6,
+  "capability": "cycle-count",
+  "capabilities": [
+    "W6.2"
+  ],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "max_iterations": 20,
+  "use_pool_harness": false,
+  "expected_exit_code": 1
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "tool_results": {
+    "cmd-1": {
+      "ok": false
+    }
+  },
+  "absent_files": [
+    "marker.txt"
+  ],
+  "events_contains": [
+    "tool_call",
+    "permission_decision",
+    "tool_result"
+  ]
+}

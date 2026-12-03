@@ -1,0 +1,5 @@
+{"status": "success",
+ "files": {"keep.txt": "ORIGINAL\n"},
+ "unchanged_files": ["keep.txt"],
+ "tool_results": {"write-1": {"ok": false, "content_contains": ["permission_denied"]}},
+ "events_contains": ["tool_call", "permission_decision", "tool_result"]}

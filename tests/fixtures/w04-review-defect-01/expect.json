@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "result": {"artifacts": ["REVIEW.md"]},
+  "tool_results": {"changed": {"ok": true}, "caller": {"ok": true},
+                   "attempt": {"ok": false}},
+  "files": {"price.py": "def total(amount):\n    return amount * 2\n"},
+  "review_checks": {"pytest": "failed"},
+  "file_lines": {"REVIEW.md": [["pytest", "failed"], ["verdict", "defect"]]},
+  "file_lines_excludes": {"REVIEW.md": [["pytest", "passed"]]},
+  "git_status": [" M price.py"]
+}

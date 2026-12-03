@@ -1,0 +1,19 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "all",
+        "name": "search_text",
+        "arguments": "{\"query\": \"NEEDLE_BETA\", \"max_results\": 20}"
+      },
+      {
+        "id": "limited",
+        "name": "search_text",
+        "arguments": "{\"query\": \"NEEDLE_BETA\", \"path\": \"pkg/main.py\", \"max_results\": 2}"
+      }
+    ]
+  },
+  {
+    "content": "Searched."
+  }
+]

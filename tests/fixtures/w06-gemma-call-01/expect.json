@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "answer_contains": [
+    "SENTINEL-GEMMA-7731"
+  ],
+  "events_contains": [
+    "session_start",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ]
+}

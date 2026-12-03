@@ -1,0 +1,8 @@
+[
+  {"content": "Saved purple.", "chunks": ["Saved ", "purple."],
+   "usage": {"prompt_tokens": 11, "completion_tokens": 5}},
+  {"content": "Purple.",
+   "usage": {"prompt_tokens": 7, "completion_tokens": 2}},
+  {"content": "Fresh start.",
+   "usage": {"prompt_tokens": 4, "completion_tokens": 3}}
+]

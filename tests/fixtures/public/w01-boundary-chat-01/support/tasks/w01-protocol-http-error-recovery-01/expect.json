@@ -1,0 +1,73 @@
+{
+  "user_turns": [
+    "Completed question.",
+    "Fail this turn.",
+    "Recover now."
+  ],
+  "response_texts": [
+    "Remembered blue.",
+    "A fresh conversation."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 4,
+      "completion_tokens": 1
+    }
+  ],
+  "history_messages": [
+    0,
+    2,
+    2
+  ],
+  "session_status": "error",
+  "status_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 11,
+      "completion_tokens": 4
+    }
+  ],
+  "request_history": [
+    [
+      {
+        "role": "user",
+        "content": "Completed question."
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "Completed question."
+      },
+      {
+        "role": "assistant",
+        "content": "Remembered blue."
+      },
+      {
+        "role": "user",
+        "content": "Fail this turn."
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "Completed question."
+      },
+      {
+        "role": "assistant",
+        "content": "Remembered blue."
+      },
+      {
+        "role": "user",
+        "content": "Recover now."
+      }
+    ]
+  ]
+}

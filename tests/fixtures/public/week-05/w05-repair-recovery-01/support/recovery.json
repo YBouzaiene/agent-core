@@ -1,0 +1,23 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"items\": [{\"status\": \"in_progress\", \"step\": \"Inspect value\"}]}",
+        "id": "visible-plan",
+        "name": "update_plan"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"LEVEL = 6\", \"old\": \"LEVEL = 3\", \"path\": \"threshold.py\"}",
+        "id": "snapshot-edit",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "Plan and snapshot recorded."
+  }
+]

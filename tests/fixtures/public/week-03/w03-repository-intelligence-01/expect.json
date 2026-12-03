@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "answer_contains": [
+    "CobaltFault",
+    "src/ledger/faults.py"
+  ],
+  "tool_results": {
+    "symbols": {
+      "ok": true
+    },
+    "view": {
+      "ok": true
+    },
+    "search": {
+      "ok": true
+    }
+  }
+}

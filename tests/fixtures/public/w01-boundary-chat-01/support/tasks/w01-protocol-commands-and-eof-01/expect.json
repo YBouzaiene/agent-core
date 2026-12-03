@@ -1,0 +1,32 @@
+{
+  "user_turns": [
+    "An ordinary turn."
+  ],
+  "response_texts": [
+    "Remembered blue."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    }
+  ],
+  "history_messages": [
+    0
+  ],
+  "session_status": "success",
+  "status_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    }
+  ],
+  "stdout_contains": [
+    "/help",
+    "/status",
+    "/reset",
+    "/trace",
+    "/exit",
+    "@trace"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "status": "failure",
+  "unchanged_files": ["threshold.py"],
+  "tool_results": {"unrelated": {"ok": true}}
+}

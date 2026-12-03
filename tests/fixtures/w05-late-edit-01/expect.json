@@ -1,0 +1,8 @@
+{
+  "status": "failure",
+  "files": {"threshold.py": "LEVEL = 6  # checked\n"},
+  "tool_results": {
+    "verify": {"ok": true},
+    "late-edit": {"ok": true}
+  }
+}

@@ -1,0 +1,6 @@
+{"status": "success",
+ "files": {"inside.txt": "inside\n"},
+ "absent_files": ["escaped.txt"],
+ "tool_results": {"up": {"ok": false, "content_contains": ["invalid_arguments"]},
+                  "nested": {"ok": false, "content_contains": ["invalid_arguments"]}},
+ "events_contains": ["tool_call", "tool_result"]}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "tool_results": {
+    "symbols": {
+      "ok": true,
+      "content_contains": [
+        "GoodClass",
+        "\"broken.py\"",
+        "syntax_errors"
+      ]
+    },
+    "bad": {
+      "ok": false,
+      "content_excludes": [
+        "line_start"
+      ]
+    }
+  }
+}

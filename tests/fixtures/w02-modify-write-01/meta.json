@@ -1,0 +1,4 @@
+{"week": 2, "capability": "tool-boundary", "capabilities": ["W2.3"],
+ "difficulty": "intro", "visibility": "released", "timeout_seconds": 40,
+ "mode": "chat", "permission_mode": "allow", "expected_exit_code": 0,
+ "max_iterations": 3, "use_pool_harness": false}

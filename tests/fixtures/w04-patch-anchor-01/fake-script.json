@@ -1,0 +1,7 @@
+[
+  {"tool_calls": [{"id": "unique", "name": "apply_patch",
+    "arguments": "{\"path\": \"note.txt\", \"old\": \"first\", \"new\": \"second\"}"}]},
+  {"tool_calls": [{"id": "repeated", "name": "apply_patch",
+    "arguments": "{\"path\": \"twice.txt\", \"old\": \"again\", \"new\": \"other\"}"}]},
+  {"content": "One patch applied, one rejected."}
+]

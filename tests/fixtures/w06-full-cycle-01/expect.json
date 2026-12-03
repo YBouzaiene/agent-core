@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "tool_results": {
+    "write-test": {
+      "ok": true
+    },
+    "red": {
+      "ok": true
+    },
+    "impl": {
+      "ok": true
+    },
+    "green": {
+      "ok": true
+    }
+  },
+  "files": {
+    "src/bounds.py": "def limit_value(value: int) -> int:\n    return min(value, 8)\n"
+  },
+  "answer_contains": [
+    "decline to refactor"
+  ],
+  "events_contains": [
+    "session_start",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "user_turns": [
+    "A supplied code excerpt: return value >= 7."
+  ],
+  "response_texts": [
+    "Remembered blue."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    }
+  ],
+  "history_messages": [
+    0
+  ],
+  "session_status": "success",
+  "result": {
+    "status": "success",
+    "usage": {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    "answer": "Remembered blue."
+  },
+  "request_history": [
+    [
+      {
+        "role": "user",
+        "content": "A supplied code excerpt: return value >= 7."
+      }
+    ]
+  ]
+}

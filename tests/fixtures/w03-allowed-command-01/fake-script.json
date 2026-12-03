@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "cmd-1",
+        "name": "run_command",
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"open('marker.txt', 'w')\"]}"
+      }
+    ]
+  },
+  {
+    "content": "The command ran."
+  }
+]

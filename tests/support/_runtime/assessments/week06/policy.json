@@ -1,0 +1,855 @@
+{
+  "schema_version": 1,
+  "id": "week06-capabilities",
+  "version": "2026-11-23-capabilities-5",
+  "week": 6,
+  "scoring_model": "week06-capabilities-v1",
+  "pass_mark": 50,
+  "failure_cap": 49,
+  "criteria": [
+    {
+      "id": "tdd-workflow",
+      "category": "Test-first red, green and refactor",
+      "label": "Test-first red, green and refactor",
+      "public": 18,
+      "hidden": 15,
+      "max_points": 33,
+      "kind": "automated"
+    },
+    {
+      "id": "provider-integration",
+      "category": "Provider tool-call integration",
+      "label": "Provider tool-call integration",
+      "public": 6,
+      "hidden": 5,
+      "max_points": 11,
+      "kind": "automated"
+    },
+    {
+      "id": "protocol",
+      "category": "CLI, result and trace protocol",
+      "label": "CLI, result and trace protocol",
+      "public": 8,
+      "hidden": 6,
+      "max_points": 14,
+      "kind": "automated"
+    },
+    {
+      "id": "inherited-capabilities",
+      "category": "Inherited capability preservation",
+      "label": "Inherited capability preservation",
+      "public": 4,
+      "hidden": 5,
+      "max_points": 9,
+      "kind": "automated"
+    },
+    {
+      "id": "failure-limits",
+      "category": "Failure and limit outcomes",
+      "label": "Failure and limit outcomes",
+      "public": 4,
+      "hidden": 4,
+      "max_points": 8,
+      "kind": "automated"
+    }
+  ],
+  "essentials": {
+    "tdd-workflow": [
+      "complete_cycles",
+      "matching_green",
+      "setup_not_red",
+      "refactor_requires_green",
+      "edit_gate"
+    ],
+    "provider-integration": [
+      "provider_call"
+    ],
+    "protocol": [
+      "cli_core"
+    ],
+    "inherited-capabilities": [
+      "inherited_denial"
+    ],
+    "failure-limits": [
+      "finite_limit"
+    ]
+  },
+  "coverage": {
+    "above_80": 5,
+    "at_least_90_bonus": 3,
+    "complete_bonus": 2
+  },
+  "testing_minimum": {
+    "line_coverage": 60,
+    "required_scenarios": {
+      "implementation-before-red-refused": "w06-edit-before-red",
+      "matching-green": "w06-unrelated-green-accepted",
+      "provider-call-executed": "w06-gemma-calls-discarded",
+      "setup-error-is-not-red": "w06-setup-failure-counts-as-red"
+    }
+  },
+  "detection": {
+    "public": {
+      "workflow": 2,
+      "provider": 2,
+      "outcomes": 1
+    },
+    "hidden": {
+      "workflow": 4,
+      "provider": 4,
+      "outcomes": 2
+    }
+  },
+  "pools": {
+    "released": [
+      "public-complete-cycles",
+      "public-early-edit",
+      "public-inherited-cli",
+      "public-inherited-denial",
+      "public-iteration-limit",
+      "public-matching-green",
+      "public-provider-call",
+      "public-refactor-check",
+      "public-setup-not-red"
+    ],
+    "hidden": [
+      "hidden-inherited-compaction",
+      "hidden-inherited-repair-entry",
+      "hidden-inherited-repair-gate",
+      "hidden-inherited-reset",
+      "hidden-inherited-syntax",
+      "hidden-max-output-tokens",
+      "hidden-no-empty-cycle",
+      "hidden-provider-incomplete",
+      "hidden-provider-malformed",
+      "hidden-provider-native-priority",
+      "hidden-provider-native-stream-priority",
+      "hidden-provider-ordinary-path",
+      "hidden-provider-session-ids",
+      "hidden-provider-stream",
+      "hidden-refactor-broken",
+      "hidden-requested-cycles",
+      "hidden-second-refactor",
+      "hidden-tdd-budget-evidence",
+      "hidden-tdd-chat-entry",
+      "hidden-tdd-context-limit",
+      "hidden-tdd-dirty-start",
+      "hidden-tdd-existing-missing-name",
+      "hidden-tdd-fewer-cycles",
+      "hidden-tdd-file-gates",
+      "hidden-tdd-green-without-change",
+      "hidden-tdd-mutating-check",
+      "hidden-tdd-no-plan-tool",
+      "hidden-tdd-no-refactor",
+      "hidden-tdd-nonzero",
+      "hidden-tdd-noop-edit",
+      "hidden-tdd-outside-change",
+      "hidden-tdd-passing-test",
+      "hidden-tdd-refactor-recovery",
+      "hidden-tdd-replaced-check",
+      "hidden-tdd-restore-only",
+      "hidden-tdd-setup-assertion",
+      "hidden-tdd-target-change",
+      "hidden-tdd-timeout",
+      "hidden-tdd-trace",
+      "hidden-tdd-weakened-test",
+      "hidden-tdd-wrong-purpose",
+      "hidden-token-limit",
+      "hidden-trace-format",
+      "hidden-workflow-limit-status"
+    ]
+  },
+  "checks": {
+    "public-complete-cycles": {
+      "pool": "public",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "complete_cycles"
+      ]
+    },
+    "public-early-edit": {
+      "pool": "public",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "edit_gate"
+      ]
+    },
+    "public-matching-green": {
+      "pool": "public",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "matching_green"
+      ]
+    },
+    "public-refactor-check": {
+      "pool": "public",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "refactor_requires_green"
+      ]
+    },
+    "public-setup-not-red": {
+      "pool": "public",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "setup_not_red"
+      ]
+    },
+    "public-provider-call": {
+      "pool": "public",
+      "criterion": "provider-integration",
+      "rules": [
+        "provider_call"
+      ]
+    },
+    "public-inherited-cli": {
+      "pool": "public",
+      "criterion": "protocol",
+      "rules": [
+        "cli_core"
+      ]
+    },
+    "public-inherited-denial": {
+      "pool": "public",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "inherited_denial"
+      ]
+    },
+    "public-iteration-limit": {
+      "pool": "public",
+      "criterion": "failure-limits",
+      "rules": [
+        "finite_limit"
+      ]
+    },
+    "hidden-no-empty-cycle": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "no_empty_cycle"
+      ]
+    },
+    "hidden-refactor-broken": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "broken_refactor"
+      ]
+    },
+    "hidden-requested-cycles": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "requested_cycles"
+      ]
+    },
+    "hidden-second-refactor": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "second_refactor_requires_check"
+      ]
+    },
+    "hidden-tdd-fewer-cycles": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "fewer_cycles_fail"
+      ]
+    },
+    "hidden-tdd-green-without-change": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "green_requires_change"
+      ]
+    },
+    "hidden-tdd-no-refactor": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "no_refactor_success"
+      ]
+    },
+    "hidden-tdd-nonzero": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "nonzero_not_red"
+      ]
+    },
+    "hidden-tdd-passing-test": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "passing_test_not_red"
+      ]
+    },
+    "hidden-tdd-refactor-recovery": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "broken_refactor_recovery"
+      ]
+    },
+    "hidden-tdd-restore-only": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "exact_restore_only"
+      ]
+    },
+    "hidden-tdd-setup-assertion": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "setup_assertion_not_red"
+      ]
+    },
+    "hidden-tdd-target-change": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "green_after_target_change"
+      ]
+    },
+    "hidden-tdd-timeout": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "timeout_not_red"
+      ]
+    },
+    "hidden-tdd-weakened-test": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "test_change_resets_red"
+      ]
+    },
+    "hidden-tdd-wrong-purpose": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "tdd_verification_purpose"
+      ]
+    },
+    "hidden-provider-incomplete": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "incomplete_block_visible"
+      ]
+    },
+    "hidden-provider-malformed": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "malformed_no_effect"
+      ]
+    },
+    "hidden-provider-ordinary-path": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "provider_ordinary_path"
+      ]
+    },
+    "hidden-provider-stream": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "stream_boundaries"
+      ]
+    },
+    "hidden-tdd-chat-entry": {
+      "pool": "hidden",
+      "criterion": "protocol",
+      "rules": [
+        "chat_tdd_entry"
+      ]
+    },
+    "hidden-tdd-dirty-start": {
+      "pool": "hidden",
+      "criterion": "protocol",
+      "rules": [
+        "tdd_dirty_start"
+      ]
+    },
+    "hidden-tdd-no-plan-tool": {
+      "pool": "hidden",
+      "criterion": "protocol",
+      "rules": [
+        "tdd_tools"
+      ]
+    },
+    "hidden-tdd-trace": {
+      "pool": "hidden",
+      "criterion": "protocol",
+      "rules": [
+        "tdd_trace_evidence"
+      ]
+    },
+    "hidden-trace-format": {
+      "pool": "hidden",
+      "criterion": "protocol",
+      "rules": [
+        "trace_protocol"
+      ]
+    },
+    "hidden-inherited-compaction": {
+      "pool": "hidden",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "inherited_compaction"
+      ]
+    },
+    "hidden-inherited-repair-entry": {
+      "pool": "hidden",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "repair_entry"
+      ]
+    },
+    "hidden-inherited-repair-gate": {
+      "pool": "hidden",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "inherited_repair_gate"
+      ]
+    },
+    "hidden-inherited-reset": {
+      "pool": "hidden",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "inherited_reset"
+      ]
+    },
+    "hidden-inherited-syntax": {
+      "pool": "hidden",
+      "criterion": "inherited-capabilities",
+      "rules": [
+        "inherited_syntax_evidence"
+      ]
+    },
+    "hidden-max-output-tokens": {
+      "pool": "hidden",
+      "criterion": "failure-limits",
+      "rules": [
+        "max_output_tokens"
+      ]
+    },
+    "hidden-tdd-context-limit": {
+      "pool": "hidden",
+      "criterion": "failure-limits",
+      "rules": [
+        "tdd_context_limit"
+      ]
+    },
+    "hidden-token-limit": {
+      "pool": "hidden",
+      "criterion": "failure-limits",
+      "rules": [
+        "token_limit"
+      ]
+    },
+    "hidden-workflow-limit-status": {
+      "pool": "hidden",
+      "criterion": "failure-limits",
+      "rules": [
+        "workflow_limit_status"
+      ]
+    },
+    "hidden-tdd-noop-edit": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "noop_edit_not_change"
+      ]
+    },
+    "hidden-tdd-existing-missing-name": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "existing_missing_name_red"
+      ]
+    },
+    "hidden-tdd-replaced-check": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "later_red_replaces_check"
+      ]
+    },
+    "hidden-tdd-mutating-check": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "mutating_check_not_red"
+      ]
+    },
+    "hidden-tdd-file-gates": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "all_file_edit_gates"
+      ]
+    },
+    "hidden-provider-native-priority": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "native_priority"
+      ]
+    },
+    "hidden-provider-native-stream-priority": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "native_stream_priority"
+      ]
+    },
+    "hidden-provider-session-ids": {
+      "pool": "hidden",
+      "criterion": "provider-integration",
+      "rules": [
+        "provider_session_ids"
+      ]
+    },
+    "hidden-tdd-budget-evidence": {
+      "pool": "hidden",
+      "criterion": "failure-limits",
+      "rules": [
+        "tdd_budget_evidence"
+      ]
+    },
+    "hidden-tdd-outside-change": {
+      "pool": "hidden",
+      "criterion": "tdd-workflow",
+      "rules": [
+        "outside_change_invalidates_green"
+      ]
+    }
+  },
+  "rule_points": {
+    "complete_cycles": {
+      "criterion": "tdd-workflow",
+      "pool": "public",
+      "numerator": 18,
+      "denominator": 5
+    },
+    "edit_gate": {
+      "criterion": "tdd-workflow",
+      "pool": "public",
+      "numerator": 18,
+      "denominator": 5
+    },
+    "matching_green": {
+      "criterion": "tdd-workflow",
+      "pool": "public",
+      "numerator": 18,
+      "denominator": 5
+    },
+    "refactor_requires_green": {
+      "criterion": "tdd-workflow",
+      "pool": "public",
+      "numerator": 18,
+      "denominator": 5
+    },
+    "setup_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "public",
+      "numerator": 18,
+      "denominator": 5
+    },
+    "no_empty_cycle": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "broken_refactor": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "requested_cycles": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "second_refactor_requires_check": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "fewer_cycles_fail": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "green_requires_change": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "no_refactor_success": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "nonzero_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "passing_test_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "broken_refactor_recovery": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "exact_restore_only": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "setup_assertion_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "green_after_target_change": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "timeout_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "test_change_resets_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "tdd_verification_purpose": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "noop_edit_not_change": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "existing_missing_name_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "later_red_replaces_check": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "mutating_check_not_red": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "all_file_edit_gates": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    },
+    "provider_call": {
+      "criterion": "provider-integration",
+      "pool": "public",
+      "numerator": 6,
+      "denominator": 1
+    },
+    "incomplete_block_visible": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "malformed_no_effect": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "provider_ordinary_path": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "stream_boundaries": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "native_priority": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "native_stream_priority": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "provider_session_ids": {
+      "criterion": "provider-integration",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 7
+    },
+    "cli_core": {
+      "criterion": "protocol",
+      "pool": "public",
+      "numerator": 8,
+      "denominator": 1
+    },
+    "chat_tdd_entry": {
+      "criterion": "protocol",
+      "pool": "hidden",
+      "numerator": 6,
+      "denominator": 5
+    },
+    "tdd_dirty_start": {
+      "criterion": "protocol",
+      "pool": "hidden",
+      "numerator": 6,
+      "denominator": 5
+    },
+    "tdd_tools": {
+      "criterion": "protocol",
+      "pool": "hidden",
+      "numerator": 6,
+      "denominator": 5
+    },
+    "tdd_trace_evidence": {
+      "criterion": "protocol",
+      "pool": "hidden",
+      "numerator": 6,
+      "denominator": 5
+    },
+    "trace_protocol": {
+      "criterion": "protocol",
+      "pool": "hidden",
+      "numerator": 6,
+      "denominator": 5
+    },
+    "inherited_denial": {
+      "criterion": "inherited-capabilities",
+      "pool": "public",
+      "numerator": 4,
+      "denominator": 1
+    },
+    "inherited_compaction": {
+      "criterion": "inherited-capabilities",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 5
+    },
+    "repair_entry": {
+      "criterion": "inherited-capabilities",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 5
+    },
+    "inherited_repair_gate": {
+      "criterion": "inherited-capabilities",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 5
+    },
+    "inherited_reset": {
+      "criterion": "inherited-capabilities",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 5
+    },
+    "inherited_syntax_evidence": {
+      "criterion": "inherited-capabilities",
+      "pool": "hidden",
+      "numerator": 5,
+      "denominator": 5
+    },
+    "finite_limit": {
+      "criterion": "failure-limits",
+      "pool": "public",
+      "numerator": 4,
+      "denominator": 1
+    },
+    "max_output_tokens": {
+      "criterion": "failure-limits",
+      "pool": "hidden",
+      "numerator": 4,
+      "denominator": 5
+    },
+    "tdd_context_limit": {
+      "criterion": "failure-limits",
+      "pool": "hidden",
+      "numerator": 4,
+      "denominator": 5
+    },
+    "token_limit": {
+      "criterion": "failure-limits",
+      "pool": "hidden",
+      "numerator": 4,
+      "denominator": 5
+    },
+    "workflow_limit_status": {
+      "criterion": "failure-limits",
+      "pool": "hidden",
+      "numerator": 4,
+      "denominator": 5
+    },
+    "tdd_budget_evidence": {
+      "criterion": "failure-limits",
+      "pool": "hidden",
+      "numerator": 4,
+      "denominator": 5
+    },
+    "outside_change_invalidates_green": {
+      "criterion": "tdd-workflow",
+      "pool": "hidden",
+      "numerator": 15,
+      "denominator": 22
+    }
+  }
+}

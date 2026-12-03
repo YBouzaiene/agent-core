@@ -1,0 +1,9 @@
+[
+  {
+    "content": "valid control",
+    "usage": {
+      "prompt_tokens": 2,
+      "completion_tokens": 1
+    }
+  }
+]

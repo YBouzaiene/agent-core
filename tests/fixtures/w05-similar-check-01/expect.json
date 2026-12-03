@@ -1,0 +1,9 @@
+{
+ "status": "failure",
+ "files": {"threshold.py": "LEVEL = 6\n"},
+ "tool_results": {
+  "red": {"ok": true},
+  "fix": {"ok": true},
+  "similar": {"ok": true, "content_contains": ["\"exit_code\": 0"]}
+ }
+}

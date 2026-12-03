@@ -1,0 +1,41 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return amount * 3\", \"old\": \"return amount * 2\", \"path\": \"src/billing/pricing.py\"}",
+        "id": "patch-valid",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"replacement\", \"old\": \"missing text\", \"path\": \"src/billing/pricing.py\"}",
+        "id": "no-match",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"changed\", \"old\": \"repeat marker\", \"path\": \"repeated.txt\"}",
+        "id": "multi-match",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return (\", \"old\": \"return value\", \"path\": \"syntax.py\"}",
+        "id": "invalid-syntax",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "Patch sequence complete."
+  }
+]

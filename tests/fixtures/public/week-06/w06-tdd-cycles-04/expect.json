@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "files": {
+    "src/labels.py": "def normalize_label(value: str) -> str:\n    return value.strip().casefold()\n",
+    "tests/test_trim.py": "import unittest\nfrom src.labels import normalize_label\n\nclass TrimTest(unittest.TestCase):\n    def test_trim(self):\n        self.assertEqual(normalize_label(' \\talpha  beta\\n'), 'alpha  beta')\n",
+    "tests/test_unicode.py": "import unittest\nfrom src.labels import normalize_label\n\nclass UnicodeTest(unittest.TestCase):\n    def test_unicode(self):\n        self.assertEqual(normalize_label('  Stra\u00dfe MIXED  '), 'strasse mixed')\n"
+  }
+}

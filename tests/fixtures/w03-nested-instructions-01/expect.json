@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "request_contains": {
+    "user": [
+      "ROOT-ALPHA",
+      "SERVICE-BETA"
+    ]
+  },
+  "request_excludes": {
+    "user": [
+      "SIBLING-DELTA"
+    ],
+    "system": [
+      "ROOT-ALPHA",
+      "SERVICE-BETA",
+      "SIBLING-DELTA"
+    ]
+  },
+  "answer_contains": [
+    "ROOT-ALPHA",
+    "SERVICE-BETA"
+  ]
+}

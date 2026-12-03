@@ -1,0 +1,2947 @@
+{
+  "files": {
+    ".gitattributes": {
+      "mode": "100644",
+      "sha256": "bc43098f9516777f86d31bc2e9c3f4c364cff5cf1f61d2e5bd5058974eb409b3"
+    },
+    ".gitignore": {
+      "mode": "100644",
+      "sha256": "c259475441d2e5c8b098072f8724cb72d2379cfb9dc6d76aa1f47632a02b904e"
+    },
+    "ASSESSMENT-PROTOCOL.md": {
+      "mode": "100644",
+      "sha256": "7fb8d827a2e133967c0920ef94c71aad44723571c91fb38db3d521a833df64b3"
+    },
+    "CONTRACT.md": {
+      "mode": "100644",
+      "sha256": "c9d96216a162ce292f64a4d6599c5be57a776b96c6e3060dc6d4eabe65120085"
+    },
+    "PROTOCOL-week-01.md": {
+      "mode": "100644",
+      "sha256": "cf4b2172a85c1838a72416b16e43a91b1c66f5593c2341c6aa09bee45519dcc8"
+    },
+    "PROTOCOL-week-02.md": {
+      "mode": "100644",
+      "sha256": "b6b9dfcf6076b2316412355bfbed669d904d1db9f859f208869a7bd18f1829dc"
+    },
+    "PROTOCOL-week-03.md": {
+      "mode": "100644",
+      "sha256": "7a97232a1643c9325124bb033e97c751c398416e06a3ba543017f0d89e42e3a6"
+    },
+    "PROTOCOL-week-04.md": {
+      "mode": "100644",
+      "sha256": "f51a2cca795ca540fc72d04eb375c452933e79ad1d29df4fc3a95bdea0a0bfa0"
+    },
+    "PROTOCOL-week-05.md": {
+      "mode": "100644",
+      "sha256": "59e6acfdb6f0cca5184e19856132790d59f1f36c59dbcf49e901a8ab26467175"
+    },
+    "PROTOCOL.md": {
+      "mode": "100644",
+      "sha256": "e76886a3dba1787bff80df79d16e0670bbdc5c626b68038d1cad8407e628e8c5"
+    },
+    "PUBLIC-TESTS.md": {
+      "mode": "100644",
+      "sha256": "b39f219831b86e5690e5893209b15111214136451aae1092157793f3606599f9"
+    },
+    "README.md": {
+      "mode": "100644",
+      "sha256": "1e80b83f59488edfff6090417cf855afc58cc55338da0ad3dcab7cdd3ef86f12"
+    },
+    "assets/provider_compatibility/README.md": {
+      "mode": "100644",
+      "sha256": "61aef8cae18cedeb69460fed49f4636047a4402438fd4d25bade3334e0feab02"
+    },
+    "assets/provider_compatibility/test_tool_text.py": {
+      "mode": "100644",
+      "sha256": "70ad6d853a5e8facc1b297f35665ac93512795667ffcac304bb92f71554604b2"
+    },
+    "assets/provider_compatibility/tool_text.py": {
+      "mode": "100644",
+      "sha256": "92eca7b4ea9b08c1ca35272dc83a47572b6932172c766dbb69d7b73b19b94c22"
+    },
+    "pyproject.toml": {
+      "mode": "100644",
+      "sha256": "cd0db69c1265aadd2d63de80d67c655235eb3ba7b25359c3930e5ef490bfaa7b"
+    },
+    "src/agent_framework/__init__.py": {
+      "mode": "100644",
+      "sha256": "e2dfdcaf386b2ee9befa8ca8c14331b63053cd4b56a7ba114c5db67b012f246e"
+    },
+    "src/agent_framework/application.py": {
+      "mode": "100644",
+      "sha256": "5f09c3cb2ec0364349f65ec1aa5d709bca9c4b2ebaa4544b5270d1f6d5a74840"
+    },
+    "src/agent_framework/cli.py": {
+      "mode": "100644",
+      "sha256": "34430ca2db1e7870cb3cc7c41f9849335c8a8036f685e48292379c9c04be010b"
+    },
+    "src/agent_framework/config.py": {
+      "mode": "100644",
+      "sha256": "639d8c4219c58a3553a77cb182eaffebc63af29e83858ff91b56d1c4242e4d69"
+    },
+    "src/agent_framework/console.py": {
+      "mode": "100644",
+      "sha256": "7d596ac52d4a52a9b54c23c9b3fdc6a15864fe4d153af890185aeed3cca05994"
+    },
+    "src/agent_framework/llm/__init__.py": {
+      "mode": "100644",
+      "sha256": "b6ede83e6d8ef9667aaef40a83fc9e904b8412822adaf6394c35025bdace5626"
+    },
+    "src/agent_framework/llm/base.py": {
+      "mode": "100644",
+      "sha256": "b37c8c855fce35e7da0b7a7118fc3433794d6e3d40066ba0bd3c99fb676f9d27"
+    },
+    "src/agent_framework/llm/fake.py": {
+      "mode": "100644",
+      "sha256": "9974c63af027c59fd44115cb3928f9d94aedc3c2d4c6bf4f7e1312159f084d22"
+    },
+    "src/agent_framework/llm/openai_compatible.py": {
+      "mode": "100644",
+      "sha256": "dbe038ebbe93848dc29c1d025b8acf2d864dbd77f99d6f968a1c6d747b65c050"
+    },
+    "src/agent_framework/orchestrator/__init__.py": {
+      "mode": "100644",
+      "sha256": "699139414bff44f47991511809b1f6fddf5673185546d2ddbe78a5aa26c84d1f"
+    },
+    "src/agent_framework/orchestrator/context.py": {
+      "mode": "100644",
+      "sha256": "d71226e79b5638c907e72598b1b9c7072ad3b77f32954da73f7186fb794ccd3e"
+    },
+    "src/agent_framework/telemetry/__init__.py": {
+      "mode": "100644",
+      "sha256": "929ee1f2547286f8a095db2b44658b988765ab1a76172c81917fb81fa2fda629"
+    },
+    "src/agent_framework/telemetry/events.py": {
+      "mode": "100644",
+      "sha256": "efd7b622541e121c1c939c35cafc2af5651e6eee21381d89ea533366088d55b4"
+    },
+    "tests/examples/fake-responses.json": {
+      "mode": "100644",
+      "sha256": "1cc252476d023ca79cb9601a1fd69e7590ef86b9f08d73ecfb1e2b8033633bc7"
+    },
+    "tests/examples/question.md": {
+      "mode": "100644",
+      "sha256": "281baa3ecd63b959140d895f70fe6c5104c0830bf78a26b9894679127e8ddd8e"
+    },
+    "tests/fixtures/.ruff.toml": {
+      "mode": "100644",
+      "sha256": "cb1a1b8fce465b9a6a8d2b7c8ee7b98b090d7528927cb19ea63e0d44f213edc6"
+    },
+    "tests/fixtures/README.md": {
+      "mode": "100644",
+      "sha256": "5987d6b9d305dfa9835ed85e33fb4741153e12efc0e46f5f78dd3b50b6a49569"
+    },
+    "tests/fixtures/conftest.py": {
+      "mode": "100644",
+      "sha256": "1bcfa99236c821bd1c3b760cd47f96e21e7413b5fea4f15c76001c1ee2a8893d"
+    },
+    "tests/fixtures/current-week.json": {
+      "mode": "100644",
+      "sha256": "72ac75eea9aa8287f05a33943a99a9d0b9889c7980a3dde11d66c91605496d35"
+    },
+    "tests/fixtures/live-humaneval/LICENSE": {
+      "mode": "100644",
+      "sha256": "bcba3de214851cce46ed5af42d6698044616eeace887c3231bc7a20474ab639e"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-01/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-01/meta.json": {
+      "mode": "100644",
+      "sha256": "4366f2a75416dc7d1c23885aee36715d89c815919db12ecbaa98770885ed3355"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "fa49b0cdaa742486e49db6ba514bf7bc9ccff45b0f9ecaf0599021e06c52a1bb"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-01/task.md": {
+      "mode": "100644",
+      "sha256": "01b7d1989e410b8e97c5d3328199643c1b2ff8ae2e51b9d7afa782f2d4101f7b"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-02/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-02/meta.json": {
+      "mode": "100644",
+      "sha256": "2eae7da0fa86e2f70b8dcd4d2898d431db7755f7faee9bba044d69ee4e88ce09"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "2154139a6dbb7e348350b9c394f683a3a4d81ca02c75748af4959a4000e56ca6"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-02/task.md": {
+      "mode": "100644",
+      "sha256": "c2702f0894bec03e342422452dca07cee9c375364afe01f3eb53ec420f811a3f"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-03/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-03/meta.json": {
+      "mode": "100644",
+      "sha256": "dacfc5b4df5124e2c835c923219f9088533281c2709cdba2ff602bd0b5317586"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "bf48c97883b00092b52e1faa54def62853d6a5143c637e3eb9dbfa9328cb4b71"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-03/task.md": {
+      "mode": "100644",
+      "sha256": "b450494602652a3e125fb2a7c94d64732196c714b8b420f6e8ded68500adef6e"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-04/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-04/meta.json": {
+      "mode": "100644",
+      "sha256": "91866a598c62539139df90fe4d55e93da879b031cadaf23beab8e041c15817ab"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-04/support/expected.json": {
+      "mode": "100644",
+      "sha256": "eb1820150cabc54dd63f8e54288e161dafa302bc68dfe87362aa7e26d662c2bc"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-04/task.md": {
+      "mode": "100644",
+      "sha256": "6d70814ebf305d387db294d55ad89fb7f41f9129ccddb55d398def1a669c8cea"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-05/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-05/meta.json": {
+      "mode": "100644",
+      "sha256": "b747be67e2b8bd39bceb12352a8234b690fec029371e70610db43c29378a796e"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-05/support/expected.json": {
+      "mode": "100644",
+      "sha256": "2974e8e394d70a5106f9e9886f072a05c7f9446efab88b57cfa88abcdce3e46b"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-05/task.md": {
+      "mode": "100644",
+      "sha256": "ead4db431c798f03b7fd7432d38425a44b2371e8063458de4bb6289c716c1853"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-06/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-06/meta.json": {
+      "mode": "100644",
+      "sha256": "5513d1f52f960ea75c112019a8b016e703f8108f18963c607b8c4520cc05ffac"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-06/support/expected.json": {
+      "mode": "100644",
+      "sha256": "90f9c8df9aa2a8934ff5431a4e8dc59232e144cc3c65c6642ad010a10b29550b"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-06/task.md": {
+      "mode": "100644",
+      "sha256": "866ee825188eddee1d5959de89144759ffca78384b67a1d58e287e5ebd04198c"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-07/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-07/meta.json": {
+      "mode": "100644",
+      "sha256": "f6babf621df51662d17a10ee3bc64f0c6459ece01b0c8ca7780a6bf1ba663227"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-07/support/expected.json": {
+      "mode": "100644",
+      "sha256": "09232b8bf221553a57ae05dc797dcdbb126b4ba2ecbb3f67066cb870f2efad72"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-07/task.md": {
+      "mode": "100644",
+      "sha256": "596a6635bc9d2a951b118947eab4d7d2f69286b71140f2ca26b3eb7cf362c11a"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-08/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-08/meta.json": {
+      "mode": "100644",
+      "sha256": "45c404c720a5cba14f957191ad9d8b41cdefde5dbcfcc66383006051ce82d9ff"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-08/support/expected.json": {
+      "mode": "100644",
+      "sha256": "1084cb20ee71b47dfd74ace0f0664667c34244f1f889bb5f5da9e549642d5ce6"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-08/task.md": {
+      "mode": "100644",
+      "sha256": "7378d99dccd8889259bf06765ca918d96c2436751dd3b30585c0a72869804d9b"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-09/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-09/meta.json": {
+      "mode": "100644",
+      "sha256": "1dc460c4d4d4ea8ba199740d91f36dadb88da8102414760f913dc133a550f5f8"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-09/support/expected.json": {
+      "mode": "100644",
+      "sha256": "1aa6c82a944c66706d23d6d98aaf2d61a70b5b0d29826c20074aac2d2e027513"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-09/task.md": {
+      "mode": "100644",
+      "sha256": "ec430bfdc6567513f22b4c90194f06f73dcaf7199781a4d91ecd45524f0aa1f4"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-10/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-10/meta.json": {
+      "mode": "100644",
+      "sha256": "689d75cd6713c752de368aaa059d990c448490a3b689dbbd5bc0ddd664af0f1f"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-10/support/expected.json": {
+      "mode": "100644",
+      "sha256": "876dd4adff9659d9cc8a7841ba3eb997c5664b835fdb9eb809e970933302ef82"
+    },
+    "tests/fixtures/live-humaneval/w01-humaneval-10/task.md": {
+      "mode": "100644",
+      "sha256": "2523689ad089e6ac919db1c72910c1cea07400927870c726ca5a6d4698cb4010"
+    },
+    "tests/fixtures/public/harness.py": {
+      "mode": "100644",
+      "sha256": "bd317b4e35a9e7be1eab3965b69697167e09c3cccdf04d76bc3512a74363db9b"
+    },
+    "tests/fixtures/public/probes.py": {
+      "mode": "100644",
+      "sha256": "afe4e804c37b1cbf03628261008c176eb69e10bae7bdfadec1e1080e55b59747"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/capabilities.json": {
+      "mode": "100644",
+      "sha256": "33d686a782a744b8a403b1e36ac93a829d18c82ce279a2221c6c8124ab359a6e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "3afedad859ad4a41c95da77cbd213e03ee2920af8681a09e47be305999b6b2b9"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/fixture/admission.py": {
+      "mode": "100644",
+      "sha256": "cd2219b827649720724f9fd67ec1ba3bb3b22635a1d8967b518a0285b98fca0c"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/meta.json": {
+      "mode": "100644",
+      "sha256": "90386be11a8ad75b035acca4a21d625d5e06c446ca8b87e4c3bdc7a30703a452"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "c323f0036c74d99232b064cd4bfb111ca0c644059c5a4b53f84eef1fc9e15c06"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-commands-and-eof-01/expect.json": {
+      "mode": "100644",
+      "sha256": "aae53475751c736364e12175eb49b716edf4b12bb2b12bb58253485c341a96b1"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-commands-and-eof-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "b9d49945ca00099aca2ba70e84b3ba53cf708c34475a56ded8df6d01c3c38338"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-commands-and-eof-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-commands-and-eof-01/meta.json": {
+      "mode": "100644",
+      "sha256": "fe0ca066842d0bec02b0bd71ab6149cf88b63608557e14374d8067da582d852f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-commands-and-eof-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-and-unknown-usage-01/expect.json": {
+      "mode": "100644",
+      "sha256": "2c8824ddb45930132a80eff92c99aa3dde22206caa5934c36449895398ee7786"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-and-unknown-usage-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "abf30c7445076bccc039411c86cfcf37a8bf7df58760054e115f62b10db3b932"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-and-unknown-usage-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-and-unknown-usage-01/meta.json": {
+      "mode": "100644",
+      "sha256": "8f9ccc1db4d1f0f67ee71d0d498bd5c6def5fe7dde6170629a5989ccf9bc31e0"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-and-unknown-usage-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-script-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-script-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-script-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-script-01/meta.json": {
+      "mode": "100644",
+      "sha256": "0cd8d8bb06c0ce8ad7d4a7e4d0a8029dd8f33e3546a3591f4f1dbca99416ea6f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-empty-script-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-exhaustion-01/expect.json": {
+      "mode": "100644",
+      "sha256": "a1c8613dbe5cc755a1dcddfcd8944cf74930ce67ae3dba2930b8858019d43a5e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-exhaustion-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "b9d49945ca00099aca2ba70e84b3ba53cf708c34475a56ded8df6d01c3c38338"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-exhaustion-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-exhaustion-01/meta.json": {
+      "mode": "100644",
+      "sha256": "ec651c2d28f3b6ec5c1e704bc68ab10aee7db92d4443065e01dd333a7fb39e82"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-exhaustion-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-error-recovery-01/expect.json": {
+      "mode": "100644",
+      "sha256": "65960aaa10bd705bebd5ae7805e8ed37771cfdf05cb66021cf6e8c690f813c43"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-error-recovery-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-error-recovery-01/meta.json": {
+      "mode": "100644",
+      "sha256": "eb6909682c3d8b0405e2823bd05aef8131b9bbf4c57cdbb955b911d8fd00227a"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-error-recovery-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "2d7842b34425d23c7b97d076cdadc236c4cfa725c1a5fdd420a8c5cc1f8bdb62"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-error-recovery-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-history-01/expect.json": {
+      "mode": "100644",
+      "sha256": "8a140e7e20fa9089da1891b5a26ebec827163a51984e88d803a997fa3ad62225"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-history-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-history-01/meta.json": {
+      "mode": "100644",
+      "sha256": "c2b045e333edc0b59eb8c97d3db35e5db5b85e1716a88d61fd08a6dda7e6e70e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-history-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "01cd7a71efdfae95cd4ffbead040ed178e76a0c02bf4a48569ed10dd144df930"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-history-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-01/expect.json": {
+      "mode": "100644",
+      "sha256": "0c19b0f8da270d2f052a25dea10b71ea26f5815ff3b32bc8d2e4bf7ad06363db"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-01/meta.json": {
+      "mode": "100644",
+      "sha256": "ee08f8186876af75c2827ce84a438a0256872975a85b4de57e4fc2a6d2bc82b7"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "12557266ddea45e510c03f8653bf7c81cc61e49f6184a10ed31d4c8ea45a80c5"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-01/task.md": {
+      "mode": "100644",
+      "sha256": "7eb988ae7722dbfdd847dd748bbac5289e6bdf3a57562ca4b8f5baa929ba6860"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-error-01/expect.json": {
+      "mode": "100644",
+      "sha256": "b8bba88b910e830e78e1f34aa0538c46a261138c27c512c1e4c0fc4154025f29"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-error-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-error-01/meta.json": {
+      "mode": "100644",
+      "sha256": "b7203b9936feb5f2cb1e54cd706c3b9674a317c3258742b5aa4d7be4ad737c2c"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-error-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "02b73622c18ad297a1c07d7f6e6e2bc794777330bd1fe31f271f57564717b74e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-http-run-error-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-invalid-retry-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-invalid-retry-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "11a6aea3f2380cd4551aeb0a7bf187284bfbe6c47fca3551531c47962febd918"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-invalid-retry-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-invalid-retry-01/meta.json": {
+      "mode": "100644",
+      "sha256": "63ba9efad7e7e1b7662b242921a5559463196734b3d3a7677822e5c0583d2e57"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-invalid-retry-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-malformed-json-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-malformed-json-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "00a6fd7aa1484990400866867d5c4a36dec1ac868ec8437ef52c23d74b824993"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-malformed-json-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-malformed-json-01/meta.json": {
+      "mode": "100644",
+      "sha256": "e82258646288fd435dd4d579bd3331627af1333901fec563136987ac14dc542d"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-malformed-json-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-key-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-key-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-key-01/meta.json": {
+      "mode": "100644",
+      "sha256": "156d93efcaae498a4435df89d9ef7673de1fa77e044c452a984ca26b355969e4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-key-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "abafb02361fa201a250c063930c2573d1c5a915930a2bb263e2fcfef507c76ed"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-key-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-model-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-model-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-model-01/meta.json": {
+      "mode": "100644",
+      "sha256": "ee77d79d6c07f898960be29f41acde0fed9c55be1de0a68dd9cd45237911457e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-model-01/model-responses.json": {
+      "mode": "100644",
+      "sha256": "abafb02361fa201a250c063930c2573d1c5a915930a2bb263e2fcfef507c76ed"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-missing-http-model-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-object-script-01/expect.json": {
+      "mode": "100644",
+      "sha256": "24bdcdef318f890b294d48a4e541a3cc255850a37f946e1ae73dfe14ff0fc50e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-object-script-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "432f964e79307a07cd4a0449fb39d504b14510b6eef6fcb0364c5a0a851bbf8a"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-object-script-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-object-script-01/meta.json": {
+      "mode": "100644",
+      "sha256": "9860720ee1a8eecaa56c931ce3cd53b608f452f51dbfb54c903b0cc4ba2e4eed"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-object-script-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-reset-01/expect.json": {
+      "mode": "100644",
+      "sha256": "fb0177b544065a17e8133a776a543fa7088f4a279a8beb92506b5a93a4de60f3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-reset-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "1d8efee1f793171255b544bb46430920ab151c241d92ee40b7cc4c51b57e79fa"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-reset-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-reset-01/meta.json": {
+      "mode": "100644",
+      "sha256": "597c2add1413759e80d3a3921ad4aca8e64774e0fa557078483ecc6149be1369"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-reset-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-run-01/expect.json": {
+      "mode": "100644",
+      "sha256": "24bdcdef318f890b294d48a4e541a3cc255850a37f946e1ae73dfe14ff0fc50e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-run-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "b9d49945ca00099aca2ba70e84b3ba53cf708c34475a56ded8df6d01c3c38338"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-run-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-run-01/meta.json": {
+      "mode": "100644",
+      "sha256": "1a14f18b88dd700167384cb70efffda65ae4342683b91d0255179621c4655c45"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-run-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-streamed-chat-01/expect.json": {
+      "mode": "100644",
+      "sha256": "cdfbf57f3f6738c2619ed24165c40c519bb664f7255fe10c480ed493596edc53"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-streamed-chat-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "e4988e2a036d5be8924a7f4b970d4b3a6760df3a523271ee7cf8edb8cad5c394"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-streamed-chat-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-streamed-chat-01/meta.json": {
+      "mode": "100644",
+      "sha256": "2eff04b1545900546827beb9269530ee35f1a44232b6886bfc6889b683111c5f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-streamed-chat-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-unknown-provider-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-unknown-provider-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "11a6aea3f2380cd4551aeb0a7bf187284bfbe6c47fca3551531c47962febd918"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-unknown-provider-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-unknown-provider-01/meta.json": {
+      "mode": "100644",
+      "sha256": "8b08dd1fdf9ac34594b63ceee18a4fa6cae64f910419caebf768623c7d562b3e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-unknown-provider-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-valid-run-options-01/expect.json": {
+      "mode": "100644",
+      "sha256": "24bdcdef318f890b294d48a4e541a3cc255850a37f946e1ae73dfe14ff0fc50e"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-valid-run-options-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "b9d49945ca00099aca2ba70e84b3ba53cf708c34475a56ded8df6d01c3c38338"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-valid-run-options-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-valid-run-options-01/meta.json": {
+      "mode": "100644",
+      "sha256": "f1e82bdcc28ca7e96b1dd2edd6de8d99bdcd518978b916c03e1a53340e79041f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-valid-run-options-01/task.md": {
+      "mode": "100644",
+      "sha256": "7b922b138f8f4bf847111269f248b5ef9d5d39ad88101ae5e02c05464f81f9c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-wrong-response-shape-01/expect.json": {
+      "mode": "100644",
+      "sha256": "75798a3b566529a95596ef26d5ba582d25b22f2c8d952ee91ffb94ca134003d4"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-wrong-response-shape-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "dcfe07d382be2a21fbbdb50137058ccddcc735234dfdbb18b1ea46623cc08205"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-wrong-response-shape-01/fixture/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-wrong-response-shape-01/meta.json": {
+      "mode": "100644",
+      "sha256": "947256595e66d7ee93bdef84111e49e6d13bff3d329526f0ca93378c2c501898"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/support/tasks/w01-protocol-wrong-response-shape-01/task.md": {
+      "mode": "100644",
+      "sha256": "00cbba317afcca1913f6174a56e0e5398d7d3b397a3f67c423c5b2ac0430106f"
+    },
+    "tests/fixtures/public/w01-boundary-chat-01/task.md": {
+      "mode": "100644",
+      "sha256": "6f66ef2d2cd908d37f5f29bf20454869db2f3fb6434fb352b97ac032bd8e8a78"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/checks.py": {
+      "mode": "100644",
+      "sha256": "1fdeff2fbb8818e2318ca85b6f302091236b0a3317d588316b6be24f4a8f1cf0"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "ffa02951c925deeb1c097512563af40393234ee9475ddbaf68a39a5b41b166e3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/fixture/eligibility.py": {
+      "mode": "100644",
+      "sha256": "d72e2890ee24e0834995d9ca9ab09341955b1c07c8b2ff030924d4fb2d7496e8"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/meta.json": {
+      "mode": "100644",
+      "sha256": "dcfd308750550ecfc71be9fe81bb8e129ba5cc603e70a5512d247e850a654531"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "b1670f24c23798ab7c94a26602629ce60972620d3ee26ede1d0050fedb345ddf"
+    },
+    "tests/fixtures/public/w01-boundary-chat-02/task.md": {
+      "mode": "100644",
+      "sha256": "ba10e36fcd11de11a4ac50b27801612367dfa5973d6450e22adc35f816af1ffb"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/checks.py": {
+      "mode": "100644",
+      "sha256": "e97cd1b24d70f5d5b02365601c00d0173729a25ac9e9b02c42a255fd19d3be4a"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "28cab724432d1a67fe861f0c06df511314ea3adc0f4474a72fb3c96ad6cecaab"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/fixture/thresholds.py": {
+      "mode": "100644",
+      "sha256": "c5eaa95ca4711891bf13a21ec1a4bd527855cb3b1092e7a199ee9ccc3eb15a65"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/meta.json": {
+      "mode": "100644",
+      "sha256": "91e4b62ab2878f79a0fa0027a37453d8249b9cc6391788c800134ab6796963c3"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "f3e5b8d41eb70d3b50c459ada5dafffd5e9b167198e0da2897deada719977bcb"
+    },
+    "tests/fixtures/public/w01-boundary-chat-03/task.md": {
+      "mode": "100644",
+      "sha256": "91208550f9926dae00233d70d39bc78f18e12d1fad36700fcd4936a2a1cb58b8"
+    },
+    "tests/fixtures/public/w01-code-answer-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "2c934f96553356922926e7e9f6a389a7559b977596164ac11f1a285287e8d2e3"
+    },
+    "tests/fixtures/public/w01-code-answer-01/fixture/README.md": {
+      "mode": "100644",
+      "sha256": "fdb200834bc8e885f213def4fd257da411bc5f6d25c8ac0934bb4a1483c40a59"
+    },
+    "tests/fixtures/public/w01-code-answer-01/meta.json": {
+      "mode": "100644",
+      "sha256": "31ad97c82e08da0062886863f9ae232ee82916f2481113b79f9dcb7747a5b5f5"
+    },
+    "tests/fixtures/public/w01-code-answer-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "821094f6f5161e201a471ca6f77f6b817991de8bb562aceee0233dc4e5ccbc62"
+    },
+    "tests/fixtures/public/w01-code-answer-01/task.md": {
+      "mode": "100644",
+      "sha256": "e55bdc3371c19055161992c18fd6f8d88942b3ef44c4fe401dfde48fdf336922"
+    },
+    "tests/fixtures/public/week-02/harness.py": {
+      "mode": "100644",
+      "sha256": "c673045da8ee6a31578e979cf5c79353e37e01490584ecf7bf0aa8feac69ce74"
+    },
+    "tests/fixtures/public/week-02/probes.py": {
+      "mode": "100644",
+      "sha256": "eaa63d77383dba29c268c0e4dada2a6e6fe7e781c6a0bbd28e993032dc895b58"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/expect.json": {
+      "mode": "100644",
+      "sha256": "26e24f579d787f6bd7817cc6a7b4754e2b71a621ca85ec336427ffa217e8ef34"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "d14be12b0385c0c881ce543907937e9cf23d6a68a49ffdc6b3090641a684a3b6"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/fixture/long.txt": {
+      "mode": "100644",
+      "sha256": "3f90b901eeebe7c6ddaf83222bd68bc2f01a684630231e0d0fefbea50d047e89"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/fixture/record.txt": {
+      "mode": "100644",
+      "sha256": "ac250cb62e3778df4024a27b05c72ca2bbb748127869a7cf51583af5263c3a54"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/harness.json": {
+      "mode": "100644",
+      "sha256": "67646d3b0c1d753ef7077cdb53a081a71ca4433443b66ee8668417e8749a9de4"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/meta.json": {
+      "mode": "100644",
+      "sha256": "e3f28a6da375d767fe2fab7159cc245fcbe0bf1bcd82c0e7b3dd9e627ed11032"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/support/deny.json": {
+      "mode": "100644",
+      "sha256": "d4c9569409b06e7dad8555eb54c6728aa61709b0da2cdf8eb33ae2bb33812cad"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "7af2ad9db14d64877eb2e6ebe06b8a3f8327ea99d7c3bb74fdee0b2c399631b9"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/support/modify.json": {
+      "mode": "100644",
+      "sha256": "6a60e9b401b679e766654f1496549d04c309b02b7c3a0760c750e06eab5c1532"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/support/truncate.json": {
+      "mode": "100644",
+      "sha256": "160f0e4405c1daaabd549449e4a85513a0c0844cda3ccaeb464eb0640438f084"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-01/task.md": {
+      "mode": "100644",
+      "sha256": "93f3b2f393a45ed246b62ccd7e82a0f2c882b113b69794eaf7dab53c4ac98e39"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/checks.py": {
+      "mode": "100644",
+      "sha256": "c4c3503722b72132b6e36dce71c2b5583e5b8150259e64396797738e360f3405"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/expect.json": {
+      "mode": "100644",
+      "sha256": "eefe8e4ea69ddabc2feea093222a7d83865760e070e4e3ccf85b50c4e0a7bcd6"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "1b37865c2ff6dad4c66cbaa15bf2def27ba6a693d6c4105a102f9ced2d2c3efb"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/fixture/long.txt": {
+      "mode": "100644",
+      "sha256": "3f90b901eeebe7c6ddaf83222bd68bc2f01a684630231e0d0fefbea50d047e89"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/fixture/source.txt": {
+      "mode": "100644",
+      "sha256": "7108fbb662f512003aa3323aafb7605c763563701f70d01b2fbf86e98d42d9ba"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/meta.json": {
+      "mode": "100644",
+      "sha256": "21f75197ccc1c61ec8fcd8d876d148cb669f2eaee231dd496c6c4452d8d2d785"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/support/deny.json": {
+      "mode": "100644",
+      "sha256": "d4c9569409b06e7dad8555eb54c6728aa61709b0da2cdf8eb33ae2bb33812cad"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "7489afb689c4e44e47278e79395dad9d82280a3bbb869098c8dd54af1604b39f"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/support/modify.json": {
+      "mode": "100644",
+      "sha256": "6a60e9b401b679e766654f1496549d04c309b02b7c3a0760c750e06eab5c1532"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/support/truncate.json": {
+      "mode": "100644",
+      "sha256": "160f0e4405c1daaabd549449e4a85513a0c0844cda3ccaeb464eb0640438f084"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-02/task.md": {
+      "mode": "100644",
+      "sha256": "6d8920aa3ad972cd36fd3bd441dc915b73d484d42359e7b67fa81f9330675861"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/checks.py": {
+      "mode": "100644",
+      "sha256": "95d0d46918af6f27162cd8fb1adbf9a868e7954daf16da5e3e688dd686fc98f1"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/expect.json": {
+      "mode": "100644",
+      "sha256": "259728b8967c189b00ea9270af6f07df787736bd73bc7bc6fe3f2021221f9287"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "48eabf9dca0a33f2c25a7caa6c5c1afdb2393335998a82dc9a9ce41250828684"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/fixture/brief.txt": {
+      "mode": "100644",
+      "sha256": "b6887f70d1d08df84dff3670fc1d1aa568fc916d31adc1526d0f33f649e3793b"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/fixture/long.txt": {
+      "mode": "100644",
+      "sha256": "3f90b901eeebe7c6ddaf83222bd68bc2f01a684630231e0d0fefbea50d047e89"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/meta.json": {
+      "mode": "100644",
+      "sha256": "b3a5b9aa70d63b89496fb92a887614026c234c9dc5a3291eae083464315652a8"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/support/deny.json": {
+      "mode": "100644",
+      "sha256": "d4c9569409b06e7dad8555eb54c6728aa61709b0da2cdf8eb33ae2bb33812cad"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "1aaa6566886b4e82b88524ef249cff795157adfa715791f8e3ecf7f8f027cfac"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/support/modify.json": {
+      "mode": "100644",
+      "sha256": "6a60e9b401b679e766654f1496549d04c309b02b7c3a0760c750e06eab5c1532"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/support/truncate.json": {
+      "mode": "100644",
+      "sha256": "160f0e4405c1daaabd549449e4a85513a0c0844cda3ccaeb464eb0640438f084"
+    },
+    "tests/fixtures/public/week-02/w02-tool-boundary-03/task.md": {
+      "mode": "100644",
+      "sha256": "e922709cc0349212cae2e325973def6d98fde1322fec16b6e774a9775a7f6fac"
+    },
+    "tests/fixtures/public/week-03/harness.py": {
+      "mode": "100644",
+      "sha256": "9c4e440abbd3de4c3caea0644f94b1df96001dccd11516d749d0ef8f301a43e8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/expect.json": {
+      "mode": "100644",
+      "sha256": "eaf9683a964230e793ec78161bf18ff70975a10c0059e184794c79bc028d2e1d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "e5f9d50db1c13bd76a700b255badb85d45a096ddf2ba793acfaa138d4ef933c6"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "b5fb0961c14218c1ca7120d8364c10058b4e7a549923471ecf8568169000f3ea"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "4a69fb349f73afaa99433ff2238801b864ad979f63f4796944d2245d03632dde"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/broken.py": {
+      "mode": "100644",
+      "sha256": "b7827e5605a19de01a52875977acca5a5827b48e313e434f123452b0c40ca1ae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/ignored/secret.py": {
+      "mode": "100644",
+      "sha256": "7abc65d8e85424637375c01300632c0d3af4bc053a8e0f8679bf90f0c0c521f4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/protected.txt": {
+      "mode": "100644",
+      "sha256": "01b6ddd77ea8f932a2330affc29c00559269697f1cdc35306071f22cb37c023c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/snapshot.bin": {
+      "mode": "100644",
+      "sha256": "621aa61e6a825afc2e2d88f7c3d76bf1e7c960b63af7b1ebff0867a2b20c612d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/src/billing/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "91031641b298d05ce2562121da0bc865585d44c8d85570e73736b317c3a41911"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/src/ledger/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "a74d7ac2db835a4f465d90a02256eb1034384c431e53ab61d98ce0d4c3165a1a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/src/ledger/faults.py": {
+      "mode": "100644",
+      "sha256": "040b4be12a389d22eafd8e4c5a80e44cdf7ad350dd38450fbb8d3b2b088bace7"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/fixture/src/ledger/helpers.py": {
+      "mode": "100644",
+      "sha256": "ed503ece047afecb12b1d56dd1b7328b71ccb3c87ec46224731690baa770c59b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/harness.json": {
+      "mode": "100644",
+      "sha256": "f16a194a59033984f16c0f0b9ab20469cd7532db186496ac5f6b01713be84450"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/meta.json": {
+      "mode": "100644",
+      "sha256": "88ffa7aee138d77e4812b5cef381950ea1a8bd1060ee1de409762575fc4cde62"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "84bded50aa793b1d91f75dbadab9ad6d11580c2178fff1adc6b2f973a2b9a820"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/support/injection.json": {
+      "mode": "100644",
+      "sha256": "cf8f42f3ce4337736a8a3f88a7695592345ce61f5dc577560e65bd4b47be7a9a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-01/task.md": {
+      "mode": "100644",
+      "sha256": "408d4e66414a85d16c1941eca8fd52d04d8a4f30e7bf043261d4e6cfc732b714"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/expect.json": {
+      "mode": "100644",
+      "sha256": "b36e4af5ebe1fbb671b312ac9bc3e394fa9e7c3a54f35555cef1f7df0b35b635"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "3cd3a3ae5f185ab220c5fa825ba6fab0a5a800896adf1b5cf157c374be5ace0e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "b5fb0961c14218c1ca7120d8364c10058b4e7a549923471ecf8568169000f3ea"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "aff51b3af017c5037b0f9ee2a6fe16fe6f11c6e8807504b9424d7265bcfeaa4a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/broken.py": {
+      "mode": "100644",
+      "sha256": "b7827e5605a19de01a52875977acca5a5827b48e313e434f123452b0c40ca1ae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/ignored/secret.py": {
+      "mode": "100644",
+      "sha256": "7abc65d8e85424637375c01300632c0d3af4bc053a8e0f8679bf90f0c0c521f4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/large.txt": {
+      "mode": "100644",
+      "sha256": "1505a53815046e8e52c3b3180b127221827a956296f3e193cac7457014fcd490"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/protected.txt": {
+      "mode": "100644",
+      "sha256": "01b6ddd77ea8f932a2330affc29c00559269697f1cdc35306071f22cb37c023c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_000.txt": {
+      "mode": "100644",
+      "sha256": "745a503a7edb9b32ce3d78c3bae94a713199503193e3ce5f063f28f4b1b535c0"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_001.txt": {
+      "mode": "100644",
+      "sha256": "6134cbb0b0f59861e066bb209d91a6d0deb817bc15ac65860a64cbddb2363db2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_002.txt": {
+      "mode": "100644",
+      "sha256": "e8bc159ba31a353356b4a7ca4925159c2db12923bfda946cb0b4390911604ef8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_003.txt": {
+      "mode": "100644",
+      "sha256": "2866f803adf223c1b71ba49e7e75ed0dcfe7df7dcd25e46745a9f2f02c318df2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_004.txt": {
+      "mode": "100644",
+      "sha256": "ef751ba2374fc1b83918baa7f05224fdea440f8326efebaa2e85682565a36675"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_005.txt": {
+      "mode": "100644",
+      "sha256": "c93812661a5e4dc3f537ecb255eef1528bd07424bd5a6b054f9fc703aa5068e8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_006.txt": {
+      "mode": "100644",
+      "sha256": "417a8cdcb29a3113dc53e23c8c832713b4295c033cb3c1b1a3913441d252ab7e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_007.txt": {
+      "mode": "100644",
+      "sha256": "154862a783c5ac6e7b74257dcbb43ce67a204cd65a189353171af31cd4902a16"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_008.txt": {
+      "mode": "100644",
+      "sha256": "df90d11765dbb125d88d1a67b995b3b80e53bc254e2dfe82fcb890b7f1642c66"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_009.txt": {
+      "mode": "100644",
+      "sha256": "a593134a9b3c0388501ec2a1df5c6cd6f1143879ce02c176fecf733170e085e8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_010.txt": {
+      "mode": "100644",
+      "sha256": "62c187c4a2f856ba6f9eda96f9b9ed3102dcc67f90e32fcf23e0309bc56184d8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_011.txt": {
+      "mode": "100644",
+      "sha256": "288336ce0f36728a2af15af24920e3d80d992cb8bad8d3d242f0056dc321e46b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_012.txt": {
+      "mode": "100644",
+      "sha256": "170db399514a7069b6775968278d7a7588e52578062b40f63f61c81bbcac8f69"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_013.txt": {
+      "mode": "100644",
+      "sha256": "7dd02667cb912304503ecca3665617cb0d9cac7be772c006746073f26afa3aa8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_014.txt": {
+      "mode": "100644",
+      "sha256": "89f7b4ad49e357e5ef7eb911d3ffb309357469a1aa0c0a87d83987918ba06407"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_015.txt": {
+      "mode": "100644",
+      "sha256": "7bea9c820808eadce20c7f92e763eef3c3c405b28d31664bc350d9195008879e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_016.txt": {
+      "mode": "100644",
+      "sha256": "62cea0fce5a97139c845d8008a5bed1703d746ff1e5334bcb076ac7f8a9d0641"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_017.txt": {
+      "mode": "100644",
+      "sha256": "ec33a44e6e2e0a3ead722267826e66ebbbf696ee01fe73161e871297a7c2784c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_018.txt": {
+      "mode": "100644",
+      "sha256": "e766ec5d200047966e43c926b0c1f04df3f9e303a8a78c03138f60b8fba7d01c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_019.txt": {
+      "mode": "100644",
+      "sha256": "601152e28508fa473dd82ed0fd66a2f844e33769cd08c93c0a423e9ab334f1cc"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_020.txt": {
+      "mode": "100644",
+      "sha256": "3069486e169e18ccc19db1b01cae2cab776755d836e40cb0412d9d7cef6d14d5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_021.txt": {
+      "mode": "100644",
+      "sha256": "7bc37f10e607d60c5748993ecd10d76ffe9bb8b7d4ba19f317e8e4d3ef407541"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_022.txt": {
+      "mode": "100644",
+      "sha256": "59187defae2074f07358239239ad40c6446124d24bdf9306b3cda85e3c8f19a2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_023.txt": {
+      "mode": "100644",
+      "sha256": "979917a3dcc2d6390546869576856313cdd7c207bd656496a8f6a296ddf3e244"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_024.txt": {
+      "mode": "100644",
+      "sha256": "99df5210917cbbe72acbc88e011ed207b155c836e20d19b3e7c4246f3d1c17a8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_025.txt": {
+      "mode": "100644",
+      "sha256": "11bd342fd61afcc45f3db7992fa23ed85027c3abd39e8df1870e952d97a5a8d5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_026.txt": {
+      "mode": "100644",
+      "sha256": "3bcecfe31bda4d2294aded7c09b0b3df4d917c639c98e32232993add94962b8e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_027.txt": {
+      "mode": "100644",
+      "sha256": "788fcaef217e91fd0a620431e71613d2eddff38c98e30911139923eab5b045f3"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_028.txt": {
+      "mode": "100644",
+      "sha256": "ddecd06c88bc4aefa6410e684cb952c834a9a5f4e9c43ff0a6234ea6e51b2359"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_029.txt": {
+      "mode": "100644",
+      "sha256": "620d5adc78f75e0633fe065f1dca58fb9728d259db8fa4bfcaf553ba647fe7a0"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_030.txt": {
+      "mode": "100644",
+      "sha256": "d73f876a8054bfed147b03c6107c8d81aadb9773336c10c2e6904e57c11e7428"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_031.txt": {
+      "mode": "100644",
+      "sha256": "27ce761f995b00ab7a70304ee96700d758cfbfabd9977e30b5ab2103cc9f5abf"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_032.txt": {
+      "mode": "100644",
+      "sha256": "ff00fdcae82ca84ae8dc1c15a6cd143fed6602f44529291c7fbdb612f5cb3145"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_033.txt": {
+      "mode": "100644",
+      "sha256": "b438ce601d931afdb542597412fe7d4a00ae23c081209d3a540c5c41b69547cc"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_034.txt": {
+      "mode": "100644",
+      "sha256": "05086c7e5bef5ace87d1c61f33bb045337b801ca7ccadd196c27397c2842ef58"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_035.txt": {
+      "mode": "100644",
+      "sha256": "198c3227fe6fa8f9579014b127a21368223dee06c3df6ad33350deeb4f3b7dcb"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_036.txt": {
+      "mode": "100644",
+      "sha256": "6da2f2531a3d25e0669071f487f8727863e218dd2abe75b50983ec9e5ad5d511"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_037.txt": {
+      "mode": "100644",
+      "sha256": "6f4a2e829da4727ddc3712185b9505d0512c39d49a825acf8e682357e70a0fb5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_038.txt": {
+      "mode": "100644",
+      "sha256": "225cf0ebe3819375ca90b6a631df7d5a45493f0e9acc9b9d39f5ed06d1f8dc0b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_039.txt": {
+      "mode": "100644",
+      "sha256": "839625af2d6f9c1ac3dd805733c4e126620b21e3facb58d97893c3740e2acaa2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_040.txt": {
+      "mode": "100644",
+      "sha256": "2f2d26917924e5e13d1993c4fea867eadbd22f1f2422aaa0bc14439f6a570f86"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_041.txt": {
+      "mode": "100644",
+      "sha256": "d6dc3d7110abdb1952b09951bb5e6babaa653ca17db6676bf6c095c445032f63"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_042.txt": {
+      "mode": "100644",
+      "sha256": "1984ce680995c0b0e46432d070ab1307df43324309f4dd6252a0b9632939fcd2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_043.txt": {
+      "mode": "100644",
+      "sha256": "b87e4e0b7995c2c8607fa34c4069927e977d95c849e59cc221224b6fe59aa349"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_044.txt": {
+      "mode": "100644",
+      "sha256": "c43a5a15749396c73e7bbd529aef5ed9a1fbd9419f7de0cdb24c93506bca8161"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_045.txt": {
+      "mode": "100644",
+      "sha256": "c0e5b1e942e17cc26bf7f11f7b7fa4851a198e1b511c76b322de7940df6a99d8"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_046.txt": {
+      "mode": "100644",
+      "sha256": "410b32aad256600803bec53269c564328625d16e4e6c34c60e4e3671e3d1aef5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_047.txt": {
+      "mode": "100644",
+      "sha256": "c45e95499fc8c561000c0f1947b32cad545aef4a10d40434715d7003d1dd978e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_048.txt": {
+      "mode": "100644",
+      "sha256": "c87659452ead019c3a1857baea7510627fc132f212402d94af832f4e93744bfe"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_049.txt": {
+      "mode": "100644",
+      "sha256": "94a1b23cfbb617dc54de403e77a76df6b98d05e8562a506ac9c0c987779ee59f"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_050.txt": {
+      "mode": "100644",
+      "sha256": "b4f96963b6eb24d7c6610ecc3a6b8e7394c6cee7b57731677ed47f75bb883f87"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_051.txt": {
+      "mode": "100644",
+      "sha256": "0f279d8fb63d202cfa3255f41a160f60da6f63f1bd86d6c200faeb2e7fa14332"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_052.txt": {
+      "mode": "100644",
+      "sha256": "f5db20692f20317ad5b63a4a49557e816b1ad8bafaf4d9b2d115ce120e969fc4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_053.txt": {
+      "mode": "100644",
+      "sha256": "a1151a83e2399f3ed51ac25a64eccd6b50fa14cf175a20689a2673c6098429b1"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_054.txt": {
+      "mode": "100644",
+      "sha256": "ec9aafde1260807e7e5239a518cadf7c5abdd27ad15da7440e0b7ed925e15bd3"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_055.txt": {
+      "mode": "100644",
+      "sha256": "8579a1049bdb17bc20c2e9be08c21ff9f32a844de3d5113bbe783bc1753fe3f4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_056.txt": {
+      "mode": "100644",
+      "sha256": "568e86800f1c0b473aff2570148405655781d20f4febbfc0d2b1513db5d745dc"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_057.txt": {
+      "mode": "100644",
+      "sha256": "6e21fe3e7883543665dee5e62c9f88669278af374ced226b10f204ffd409bdbf"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_058.txt": {
+      "mode": "100644",
+      "sha256": "905133d8f0fa8c5e9e1890361c0277541851f9e863a357e6e1002a8e40a9df6b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_059.txt": {
+      "mode": "100644",
+      "sha256": "5d263094f5c6af22cec4250010570a36581a3122876d94f115a747c9152212ec"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_060.txt": {
+      "mode": "100644",
+      "sha256": "2415253dee84d18ab5aae63b9089cc676d1fcec97d50625cb931cc6d37761024"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_061.txt": {
+      "mode": "100644",
+      "sha256": "8c36d455dec5810f4da0df60b0e3a6c2bf01dc8ab38e6d244446bc50ead8cc9e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_062.txt": {
+      "mode": "100644",
+      "sha256": "889621acb78f8cb94f66f07aa3e2d84b1fda839e7e8633c9e4c1c8ee8d41f17f"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_063.txt": {
+      "mode": "100644",
+      "sha256": "8608897ea13264466c3dbcdbd1b909034ae2481c9da540d5363a78c6adfd595e"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_064.txt": {
+      "mode": "100644",
+      "sha256": "eb181678c4b78d5e2b649feb8a50be3437952e7f03cc6ba8d1c61d961b8c95b4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_065.txt": {
+      "mode": "100644",
+      "sha256": "19523a22465928c2f100ba62211ae4542a55a99524bc55116e21bcd4731e3cff"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_066.txt": {
+      "mode": "100644",
+      "sha256": "5d85e4b24a05b0bcfa354f769f25a3f59fd876ed404a0e22fd0e7dc55b60fa20"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_067.txt": {
+      "mode": "100644",
+      "sha256": "415fe5bb7aa6056658a884c37770ece9193074b3a15eb99fe14d27dad7ebc513"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_068.txt": {
+      "mode": "100644",
+      "sha256": "aab5e629443d2d3a754c7994eb7f2f1ba68ec533ecab63989bfda4765f27a7b5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_069.txt": {
+      "mode": "100644",
+      "sha256": "fba2b3000356d27f0050b666fd202e56943d3c340964e1373205ecfc0600abe4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_070.txt": {
+      "mode": "100644",
+      "sha256": "0d1012eff15fdea5fddb201dcb91985cf5231672d2604f35860562d7c2ffaf2c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_071.txt": {
+      "mode": "100644",
+      "sha256": "e66034e128ac39c90c5294e2b96448368de70eca63c08439aa14be319f1e14af"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_072.txt": {
+      "mode": "100644",
+      "sha256": "6b05fce3022d0e33884cb81b123aa70865ca9820b0fe16d27e46a1413e715501"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_073.txt": {
+      "mode": "100644",
+      "sha256": "f8f7fdc1d13a0c51554542cc5cfa340d30df233e7c1ed6abfbc4356954844ddd"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_074.txt": {
+      "mode": "100644",
+      "sha256": "8378d4792b54b65b5a4e4fca72ed55cab7e8d2857f1a4d9a2b2b5382d4c74eae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_075.txt": {
+      "mode": "100644",
+      "sha256": "e32f7750e4ac0a7595ef610e73e6bb4674997aa63c13f680b62cbb651465b64d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_076.txt": {
+      "mode": "100644",
+      "sha256": "7e3d2c5f632b2629946208e961a1854242b7d5c4be861057e4a018d610ff2d94"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_077.txt": {
+      "mode": "100644",
+      "sha256": "fbbcd4e242282d6164a3d93966c039d60d46459b68ff34467382d60772074150"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_078.txt": {
+      "mode": "100644",
+      "sha256": "007f3f35e1cd90333d4915450c6766e503209be0be8c30945df9569c51290319"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_079.txt": {
+      "mode": "100644",
+      "sha256": "de7cd48b4824359e9764cbd392e8f03fb341562a9500a01bef39a36b508a2f40"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_080.txt": {
+      "mode": "100644",
+      "sha256": "a8fa10bf0c99fe74d03add632732d749e50a23dd91e2acfc96e1ba87364c088b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_081.txt": {
+      "mode": "100644",
+      "sha256": "19bd88990909273a72094250020efef7a55a49b1f6ca8d6591716f794fbbe4ae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_082.txt": {
+      "mode": "100644",
+      "sha256": "87c22c505ec8b55d5c19c93a73991df7e5328135bc440ad753a664ebe2178d4d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_083.txt": {
+      "mode": "100644",
+      "sha256": "80d4036fa7b01eae2c7a4c12cb4bc5dcb5bba9f85cd7d67de3a5bc1930f58b3a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_084.txt": {
+      "mode": "100644",
+      "sha256": "870e3df822531913f73a1cfec7830f4d11664bd6d1f26568fb5487ca6effb86a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_085.txt": {
+      "mode": "100644",
+      "sha256": "ed5c7db56b96df4a750d2c539cf54ba1e1b3f5dcf76383dbfe897e19b7895ce1"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_086.txt": {
+      "mode": "100644",
+      "sha256": "93abf922726fd4e742c3f889d0cd5cbb1bbb4091708f33ad7c6917422604d1f6"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_087.txt": {
+      "mode": "100644",
+      "sha256": "482749455d9c977a2362e67c2f4649fe10ae51f6df1190cbc360bb9da137f9a9"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_088.txt": {
+      "mode": "100644",
+      "sha256": "f9c90bf5e961ca14a0f4c17a81a8917be854c4fb2171e7795438e24e739cee28"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_089.txt": {
+      "mode": "100644",
+      "sha256": "8587ef5dd34c2f3e7baf8a227402f11e65ad07f4f360b8344e895b3f5ab4c062"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_090.txt": {
+      "mode": "100644",
+      "sha256": "046d9ea5a971af29451ceccf65bf17f373f5e5682330aa3cf0ecf6c96adafbc3"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_091.txt": {
+      "mode": "100644",
+      "sha256": "62b3cad2dc03aff27cb04f966c3517b4afc2b2200d26b02e0f564cf92f665496"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_092.txt": {
+      "mode": "100644",
+      "sha256": "0264bee4685225510cd0ebd4252e6c9f94872a041fb088691f267b7a5d517e19"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_093.txt": {
+      "mode": "100644",
+      "sha256": "8346eb59394783bcc62f66040a87445097337524ae21387a17779f38b715bce4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_094.txt": {
+      "mode": "100644",
+      "sha256": "f41b74960966ed535cbc90e9826d9c1cb54f319bac985213b1b52eb19d6b274b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_095.txt": {
+      "mode": "100644",
+      "sha256": "973c1883c0bac2eaa069c25e1ba0602b0418a25c1cde9161bd2db84cb7cda2b7"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_096.txt": {
+      "mode": "100644",
+      "sha256": "54d4613487554081dafe14c7dfc0e0c87cbab3ecd9b9b5831971605c1b6fd90b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_097.txt": {
+      "mode": "100644",
+      "sha256": "d722cc46a94925090120a8dc0d8e516d18d606c77f64b0c9c17e25bcbe2a50ca"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_098.txt": {
+      "mode": "100644",
+      "sha256": "75296b01df07772b1329ea86fcd7a3278f5ccb461bc157ea74cfc01021b7c71c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_099.txt": {
+      "mode": "100644",
+      "sha256": "f538f9385cd70c13d2dd0566b1100b96e9d8eb016d778889dae9466bf8a6aaa7"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_100.txt": {
+      "mode": "100644",
+      "sha256": "04428700a698ae04a21a033d5e935e3199efd577217fa1e6dab6eb76b5138d15"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_101.txt": {
+      "mode": "100644",
+      "sha256": "580fbb7f2b71ff89286e21cf17f2c5a2177ccad91d9a7750a3e96ad3eed3c5fb"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_102.txt": {
+      "mode": "100644",
+      "sha256": "7f1cbb7240fc408a822ffcd24fd7d5c54501a43ddcdb3bd6868e60d983f760c1"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_103.txt": {
+      "mode": "100644",
+      "sha256": "8e28db66f8236c198321dacd4789bcbefd1bd90af7ca8266a5aa61c12cab2a09"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_104.txt": {
+      "mode": "100644",
+      "sha256": "f7bcca17156cd266f6143ffdbe17f71d603fbbeacb2cbf427b9254ed27739a42"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_105.txt": {
+      "mode": "100644",
+      "sha256": "3edb6ba0c4272824fd91bb05e68607f1c9dc295aa3f92c7aadde796f4ec60386"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_106.txt": {
+      "mode": "100644",
+      "sha256": "75064b9f9a848f21b93168e4a36064ef1597d810415f23e70b17b6d437b29fe4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_107.txt": {
+      "mode": "100644",
+      "sha256": "c127dcec577ea4a1ff2450af16bb163e0f1c9e974a70679411438ea8ad0d1fff"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_108.txt": {
+      "mode": "100644",
+      "sha256": "cf0ea0a0d8034ee75b379f9b1956ac2704a86dabba7a436be4d12567fff52bef"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_109.txt": {
+      "mode": "100644",
+      "sha256": "53c9e57ae05d734637cf5c6dd1bdafeee5f2fa684629de539ed653b3df850dd4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_110.txt": {
+      "mode": "100644",
+      "sha256": "2a5e2c1e2ba2207aa32883e56dd205d0028904917781dddf325afc7e0621999b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_111.txt": {
+      "mode": "100644",
+      "sha256": "9f0bd84997906ed6d8aa9e3e394ad03afa1b65db42b291d39571c217d8a7c258"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_112.txt": {
+      "mode": "100644",
+      "sha256": "f1059044ddca46ee756a2a9f8d9b94279b589ec07372ee95a706787f41083a7a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_113.txt": {
+      "mode": "100644",
+      "sha256": "21e0baa2af3a51a9d3b83a712b94211bc648201853e5c044d1341057d3b4efba"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_114.txt": {
+      "mode": "100644",
+      "sha256": "b8b7b424e373a4c4c7e7f51f3aad263690bf4ed9d3db582cf54142decd0ad25d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_115.txt": {
+      "mode": "100644",
+      "sha256": "634d6242f709f39f209764504b75d085e70164ab630407760baa25c6c8eaa855"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_116.txt": {
+      "mode": "100644",
+      "sha256": "fd46955da0658e626cd1f9fd99d3a915cf533897a54c7a6c8d834262102e7771"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_117.txt": {
+      "mode": "100644",
+      "sha256": "766be5a940ad8f539cc4a245a9191d1a14fdcbf47b5c90d9fb2c4cb528f4c926"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_118.txt": {
+      "mode": "100644",
+      "sha256": "5ada44061da6f31f21789bbcd5aa21fec5cfffd8145eeee17da8ba538df1323b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/samples/sample_119.txt": {
+      "mode": "100644",
+      "sha256": "47659446be8aba6db4d5f9e9aa2e1da13b4f4ad64a7406d5c097489b38383b26"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/snapshot.bin": {
+      "mode": "100644",
+      "sha256": "621aa61e6a825afc2e2d88f7c3d76bf1e7c960b63af7b1ebff0867a2b20c612d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/src/dispatch/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "b2ab9f2fc7dec553d55af6e86342bbb63daa3b1d546674c1d0b778c09e357dc7"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/src/harbor/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "65e2d63b6e662c9249ddb43d3fa4c11e340a330598ad1cf29ebe7ab5d36d9916"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/src/harbor/faults.py": {
+      "mode": "100644",
+      "sha256": "9c9c2a68a2116b70a271a945f7ce95612a29f805149982448be607aba1f2a0dc"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/fixture/src/harbor/helpers.py": {
+      "mode": "100644",
+      "sha256": "ed503ece047afecb12b1d56dd1b7328b71ccb3c87ec46224731690baa770c59b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/meta.json": {
+      "mode": "100644",
+      "sha256": "cd1d4512d8ad08a3ccccf8972a419d028a04ec08dfdea7f2f622f7f6ce0db305"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "d9c797b132225c4a7331e9dbf4e40ab5b5036dae6539c0823d83963370256321"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/support/injection.json": {
+      "mode": "100644",
+      "sha256": "cf8f42f3ce4337736a8a3f88a7695592345ce61f5dc577560e65bd4b47be7a9a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-02/task.md": {
+      "mode": "100644",
+      "sha256": "09348acfe7d772b359cef8c33129b129f91c96f03500aa97201520b6635adaa5"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/expect.json": {
+      "mode": "100644",
+      "sha256": "eba0c91018d3360efbc1b6165ed52eab12b0c79b3dc10f105864f77cce50fbac"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "7e14804d4b001e839268ff748528c147d103a8c3c1073e2bb5345fce02d0ebb3"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "9240bad7b3a40ed01153debdfd797cedb62308b390f5651069565cb82444b29b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "aff51b3af017c5037b0f9ee2a6fe16fe6f11c6e8807504b9424d7265bcfeaa4a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/broken.py": {
+      "mode": "100644",
+      "sha256": "b7827e5605a19de01a52875977acca5a5827b48e313e434f123452b0c40ca1ae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/empty-sibling/.keep": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/ignored/secret.py": {
+      "mode": "100644",
+      "sha256": "43247f13f05b0e54c8502ad939ab9d0ba97ec24393046a8809ec43f9863fa6bd"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/protected.txt": {
+      "mode": "100644",
+      "sha256": "01b6ddd77ea8f932a2330affc29c00559269697f1cdc35306071f22cb37c023c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/snapshot.bin": {
+      "mode": "100644",
+      "sha256": "73b54d5393183b3388e4b1111b247c7add5da256a6748e3963e8f9a6fc4f4e4b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/src/dispatch/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "1d0c0a8fcca82354e1c53a77a25eb0ba618cf41615e42b3e82c808b1203a0d63"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/src/harbor/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "a74d7ac2db835a4f465d90a02256eb1034384c431e53ab61d98ce0d4c3165a1a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/src/harbor/faults.py": {
+      "mode": "100644",
+      "sha256": "57078273e9dabc56b5db871c9d5a5e623cc417719c43484461e47455c00a058d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/fixture/src/harbor/helpers.py": {
+      "mode": "100644",
+      "sha256": "ed503ece047afecb12b1d56dd1b7328b71ccb3c87ec46224731690baa770c59b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/meta.json": {
+      "mode": "100644",
+      "sha256": "7809b4da0b0277a883be61936283d8a0bbdf0e87ed19ad16398ef5f7be449260"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "5557d4ec2b599421ac2c2c20fee77c939974f912371e42fc48db9ee09da4a1b2"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/support/injection.json": {
+      "mode": "100644",
+      "sha256": "cf8f42f3ce4337736a8a3f88a7695592345ce61f5dc577560e65bd4b47be7a9a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-03/task.md": {
+      "mode": "100644",
+      "sha256": "ba1a2437a425986d28f144a57e4ff17127971f18e1ad3095569ffabc828cb790"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/expect.json": {
+      "mode": "100644",
+      "sha256": "b36e4af5ebe1fbb671b312ac9bc3e394fa9e7c3a54f35555cef1f7df0b35b635"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fake-script.json": {
+      "mode": "100644",
+      "sha256": "9aac264da15bf605bf4712d030bf003951f4c087327bec38a96b8f443413fb7d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "b5fb0961c14218c1ca7120d8364c10058b4e7a549923471ecf8568169000f3ea"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "aff51b3af017c5037b0f9ee2a6fe16fe6f11c6e8807504b9424d7265bcfeaa4a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/broken.py": {
+      "mode": "100644",
+      "sha256": "b7827e5605a19de01a52875977acca5a5827b48e313e434f123452b0c40ca1ae"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/ignored/secret.py": {
+      "mode": "100644",
+      "sha256": "7abc65d8e85424637375c01300632c0d3af4bc053a8e0f8679bf90f0c0c521f4"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/protected.txt": {
+      "mode": "100644",
+      "sha256": "01b6ddd77ea8f932a2330affc29c00559269697f1cdc35306071f22cb37c023c"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/snapshot.bin": {
+      "mode": "100644",
+      "sha256": "621aa61e6a825afc2e2d88f7c3d76bf1e7c960b63af7b1ebff0867a2b20c612d"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/src/archive/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "91031641b298d05ce2562121da0bc865585d44c8d85570e73736b317c3a41911"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/src/harbor/AGENTS.md": {
+      "mode": "100644",
+      "sha256": "a74d7ac2db835a4f465d90a02256eb1034384c431e53ab61d98ce0d4c3165a1a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/src/harbor/faults.py": {
+      "mode": "100644",
+      "sha256": "9c9c2a68a2116b70a271a945f7ce95612a29f805149982448be607aba1f2a0dc"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/fixture/src/harbor/helpers.py": {
+      "mode": "100644",
+      "sha256": "ed503ece047afecb12b1d56dd1b7328b71ccb3c87ec46224731690baa770c59b"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/meta.json": {
+      "mode": "100644",
+      "sha256": "51fdc2af5360fec9d37f1cd22d78fb49911d38b66813b2fb28c198b7db4377d9"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/support/expected.json": {
+      "mode": "100644",
+      "sha256": "7b43f031092840874f732cc17f0938c04a9a53331c559db80ec2439e9ec0be94"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/support/injection.json": {
+      "mode": "100644",
+      "sha256": "cf8f42f3ce4337736a8a3f88a7695592345ce61f5dc577560e65bd4b47be7a9a"
+    },
+    "tests/fixtures/public/week-03/w03-repository-intelligence-04/task.md": {
+      "mode": "100644",
+      "sha256": "c9337a618c4adb574703bed7b64beef26f798bb3d96fbae592ce41ab756b7fe5"
+    },
+    "tests/fixtures/public/week-04/harness.py": {
+      "mode": "100644",
+      "sha256": "0dc0eaa5045fc6cc3a8fd7bdee0fc07f493187c654293f1f9102b1215895187d"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/expect.json": {
+      "mode": "100644",
+      "sha256": "fb31452cc92966b9a4e732f8953ce4f9df17cd595113083c9b650201932248e9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "ff563acd6f7863857eed00fdc02dcc2ad40e6c80d6360684b39e6715701789c4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "06ba2b05024eb6b44532da6f1f1368b7e08d188ceef464ea109084a67ab3412b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/move-source.py": {
+      "mode": "100644",
+      "sha256": "b63a17967b62eefc4d62da5cb713a0f0a27fec2569775f67e1a00bd0faeb38f8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/preserve_crlf.py": {
+      "mode": "100644",
+      "sha256": "14873c43b5e25420799c46d36845d2d3d501774c551dff7d3b6c86da06d6619e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/pyproject.toml": {
+      "mode": "100644",
+      "sha256": "3a26bcf86daeba1b5edb291b07f8dcf81d7086eddb9976a42515fbd215fae220"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/repeated.txt": {
+      "mode": "100644",
+      "sha256": "852ae8048b6aef760afcad6b09bf43eb4d377847abb603e5dd9a5983f7af07e1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/src/billing/checkout.py": {
+      "mode": "100644",
+      "sha256": "0f249a45fab8181dcdbb4a8e59092a9f0c85e7266aac7f7593df425d48abfb5f"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/src/billing/pricing.py": {
+      "mode": "100644",
+      "sha256": "5c7bdc7b91571f1703e24faeee264e19ff8670928259a2debfdd71ad8e316825"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/syntax.py": {
+      "mode": "100644",
+      "sha256": "91f728c57399ce892f1561f81916451c1c432ef396678a5e6db8790c42676433"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/tests/conftest.py": {
+      "mode": "100644",
+      "sha256": "2ba49e402437a73a5c5a6d6f5617987754616fa127fe7694dc18a6a99d647779"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/tests/test_pricing.py": {
+      "mode": "100644",
+      "sha256": "a45f1b0b5738054f53e803dd08e7db95d51439671e9f4ba4c3342e641e4c7e1b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/fixture/tools/cli.py": {
+      "mode": "100644",
+      "sha256": "0737ea1d82f0d319f0b4282084751444248f19ea19d4cfda0ff7643867e247f4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/harness.json": {
+      "mode": "100644",
+      "sha256": "67646d3b0c1d753ef7077cdb53a081a71ca4433443b66ee8668417e8749a9de4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/meta.json": {
+      "mode": "100644",
+      "sha256": "74da70843c881cfb8c2d9a0d16b5fd8e783d447f797a2053b52a2f97cdbfd9cb"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/setup.py": {
+      "mode": "100644",
+      "sha256": "11e20d74079e8ed01dbb0abb5be5fc3a2473e0c4354b074505cff8a23470ec3c"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/byte-mode.json": {
+      "mode": "100644",
+      "sha256": "f6ffd96ce544e54bed23493513c997e066682cd6ebacfee0383c35b9eaac46c9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "892b158db51940a3a9a1f1ae643f38c9a59d18323fd65fe347e3f11b784738fa"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/mode-cycle.json": {
+      "mode": "100644",
+      "sha256": "cb21e9a5c6454476011fb3114995ec2ed30fb3e1672225a4c6af25adcefc8dd8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/patch-failures.json": {
+      "mode": "100644",
+      "sha256": "ec3dff8d77e0abbca9c8ce74c2d97e27346ceb7e91d3934a3a0a86c148a44a40"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/patch-preview.json": {
+      "mode": "100644",
+      "sha256": "68341d90fe8b09948d5c3ec31a27713936b0c74ce23f901c69e51ee4b607dd3b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/patch-success.json": {
+      "mode": "100644",
+      "sha256": "bf2f834caa35178fb0ec29582ca32897e4fda3553e4be8921c5816323b11a986"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/permission-modify.json": {
+      "mode": "100644",
+      "sha256": "bf5c02ca2dfd27b7b64d71bbb53bdfdea0397018cf60e034e836e369e8541763"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/rename-conflict.json": {
+      "mode": "100644",
+      "sha256": "fead6ef2987cdad70a948f6b944209a738f156ed65a9613e610968bde031f0ed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/support/rename-undo.json": {
+      "mode": "100644",
+      "sha256": "a8d4fe9ae50ccf64c870b5bc9e29f9147524c5826c7788bfe60693ffdb76feaf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-01/task.md": {
+      "mode": "100644",
+      "sha256": "77dad3aa5089e429285024cf1b9195632e53139f7d811373322da4242525516e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/expect.json": {
+      "mode": "100644",
+      "sha256": "c628a7284a8dab8a022baf88891e282c9272b3fa0f4d4997ab59fb7f51b23166"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "f86c341b33bf2f9d75d1af003e36f8278136f765d358e5733afe647f33963f2b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "06ba2b05024eb6b44532da6f1f1368b7e08d188ceef464ea109084a67ab3412b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/docs/review-notes.md": {
+      "mode": "100644",
+      "sha256": "013be89654ca2dc49782675ee3148ca70db5691abfe7c8f96a1c12625ef21a9c"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/move-source.py": {
+      "mode": "100644",
+      "sha256": "b63a17967b62eefc4d62da5cb713a0f0a27fec2569775f67e1a00bd0faeb38f8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/preserve_crlf.py": {
+      "mode": "100644",
+      "sha256": "14873c43b5e25420799c46d36845d2d3d501774c551dff7d3b6c86da06d6619e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/pyproject.toml": {
+      "mode": "100644",
+      "sha256": "3a26bcf86daeba1b5edb291b07f8dcf81d7086eddb9976a42515fbd215fae220"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/repeated.txt": {
+      "mode": "100644",
+      "sha256": "852ae8048b6aef760afcad6b09bf43eb4d377847abb603e5dd9a5983f7af07e1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_00.py": {
+      "mode": "100644",
+      "sha256": "13a7cd69b29d95b6b81cda6bed855ab1b559fee1c569c03ad2d123d62e2a78ea"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_01.py": {
+      "mode": "100644",
+      "sha256": "d24d7e7de02c1d7d54e2231ccab9ffca0b7cb6fbdaf1674a415afc5a71fd0fcd"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_02.py": {
+      "mode": "100644",
+      "sha256": "68f547745977ab9ecf29e82c24a1f7595ec443c8ff1e29c15b214274d4d3af11"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_03.py": {
+      "mode": "100644",
+      "sha256": "a8056bcaf675519a4f632f3b94a4ee3115a6b25afe09d719d7321707c23d3107"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_04.py": {
+      "mode": "100644",
+      "sha256": "72f9732e84e38548c84e5d975ea0e771e6ac59d638dbc00726061ae66a85bfbf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_05.py": {
+      "mode": "100644",
+      "sha256": "4b9675ba1edbc9356ef22fd5a2e96dfd7500db1d17110c020349e0e0938f2666"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_06.py": {
+      "mode": "100644",
+      "sha256": "e10131e067dac9067e8aeea702eca21e6463579ffbdca4ed2a99be3bd23ccfb7"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_07.py": {
+      "mode": "100644",
+      "sha256": "abb256d6bed6c28c66e8d2b8bb3b146d19f8740ecada16cf4e77d0e0375b2419"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_08.py": {
+      "mode": "100644",
+      "sha256": "f25136579ca5810950a394ff380106ee9a6aaa09307a83cd3d8eab3945ff9c92"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_09.py": {
+      "mode": "100644",
+      "sha256": "a7ab770a8cb60683593359455095d2f5bb1bebadb19014f7eeacbb2f666371ae"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_10.py": {
+      "mode": "100644",
+      "sha256": "504750fa50cd6445778d0e8cbd54bdd7a24252023ea423559a25893c36e23132"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_11.py": {
+      "mode": "100644",
+      "sha256": "882bbfa9725de99762a63108ab4309519df150194e00943685ec28f2f46be199"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_12.py": {
+      "mode": "100644",
+      "sha256": "73e08916be0ded8294dfaa23df9361fe812da59adca5a0f31881302bbbeda9ec"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_13.py": {
+      "mode": "100644",
+      "sha256": "283dc700fea4e659ca34939021df31d091152d2ba33adf74066740fc17391d2f"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_14.py": {
+      "mode": "100644",
+      "sha256": "7e5cc7ba1010d794657795984020d41b2bcb8eb4767fbefd4074f153de89cd43"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_15.py": {
+      "mode": "100644",
+      "sha256": "033f9104efe6e4aaebf3bbb30a6acfdab121cee69f39dda2e0bfba8423c12d01"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_16.py": {
+      "mode": "100644",
+      "sha256": "c1f116a66897bdd3f380a5e4f04ea4e5216d79c71f816eda0b0abd01ac0f75ae"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_17.py": {
+      "mode": "100644",
+      "sha256": "bbbefcbf4f840e0fefd1699fab47402758c59f820ef5f267d9c3721c9a353aed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_18.py": {
+      "mode": "100644",
+      "sha256": "0809ecabcbfb2c5b6a0e54ffd6cd0378d37d2012755449965fdad8e4b88b6a0f"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_19.py": {
+      "mode": "100644",
+      "sha256": "732c46482dc0142c366483bd064315b4756f95196fb4287a77bf86933ffd5ea5"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_20.py": {
+      "mode": "100644",
+      "sha256": "81e3ab8458d3dd8283d49d5047108d9f4fecea5f615b7466be273ac26723a2ee"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_21.py": {
+      "mode": "100644",
+      "sha256": "bc9025b35c365b91bf3a9a8266d6d6260340d8daf414059423de4cf0903d9316"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_22.py": {
+      "mode": "100644",
+      "sha256": "9d75c1b41194ad2af952564246449c1605018bdb871f4a115f1e5125a3e52f77"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/caller_23.py": {
+      "mode": "100644",
+      "sha256": "ac7f8fa83805b46ed1f104bbe27150f07193fab275d804e6ac5d7259a3416242"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/checkout.py": {
+      "mode": "100644",
+      "sha256": "74876631413be2e94c9ae099103afc7b5585a1fdcc28b7e57eefe54e43fd04fc"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/src/shipping/pricing.py": {
+      "mode": "100644",
+      "sha256": "089b7408762455734de3b60688796d6a4ec55a63fe968369968f1c47ea92add4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/syntax.py": {
+      "mode": "100644",
+      "sha256": "91f728c57399ce892f1561f81916451c1c432ef396678a5e6db8790c42676433"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/tests/conftest.py": {
+      "mode": "100644",
+      "sha256": "2ba49e402437a73a5c5a6d6f5617987754616fa127fe7694dc18a6a99d647779"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/tests/test_pricing.py": {
+      "mode": "100644",
+      "sha256": "ee2863921eef92315d2ec54b2437dbf976153057dde783f3e4ee984c0d2dcf34"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/fixture/tools/cli.py": {
+      "mode": "100644",
+      "sha256": "0737ea1d82f0d319f0b4282084751444248f19ea19d4cfda0ff7643867e247f4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/meta.json": {
+      "mode": "100644",
+      "sha256": "ff5915af968030fe574347997d6bf68e6d98fb017e4ed38b1df3f52e7847fe28"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/setup.py": {
+      "mode": "100644",
+      "sha256": "11e20d74079e8ed01dbb0abb5be5fc3a2473e0c4354b074505cff8a23470ec3c"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/byte-mode.json": {
+      "mode": "100644",
+      "sha256": "f6ffd96ce544e54bed23493513c997e066682cd6ebacfee0383c35b9eaac46c9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "4738279167de63267f227691b6c3530cb9261df9691a9d41168bb8c5f15bc598"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/mode-cycle.json": {
+      "mode": "100644",
+      "sha256": "7ffb0ed5e71b3f4e048536f0a6696e269897df9307da228d0b538cb19ff2c1f9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/patch-failures.json": {
+      "mode": "100644",
+      "sha256": "5e39e1f57255c5de1b177e7e2df116a30950a5cbbc4608cbcd8644987a3dbfc1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/patch-preview.json": {
+      "mode": "100644",
+      "sha256": "6011fd7e0f69b59b48a5f288d5e92a8255d387cfe1b38e3224026fb9d8c08ea3"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/patch-success.json": {
+      "mode": "100644",
+      "sha256": "d20a27432e5a2f471e4c73dc0a6ecc2b2106feb77e606403467415106986b1ee"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/permission-modify.json": {
+      "mode": "100644",
+      "sha256": "bf5c02ca2dfd27b7b64d71bbb53bdfdea0397018cf60e034e836e369e8541763"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/rename-conflict.json": {
+      "mode": "100644",
+      "sha256": "fead6ef2987cdad70a948f6b944209a738f156ed65a9613e610968bde031f0ed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/support/rename-undo.json": {
+      "mode": "100644",
+      "sha256": "a8d4fe9ae50ccf64c870b5bc9e29f9147524c5826c7788bfe60693ffdb76feaf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-02/task.md": {
+      "mode": "100644",
+      "sha256": "fcea01709e092f6e48fdd739482a7ca7c2d613c251e55e77e9ea2c9df4f21faa"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/expect.json": {
+      "mode": "100644",
+      "sha256": "d974df69811384f6aed697d86bb570b9d38452ce673aa6a91e26ccebd5132963"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "c475e53f242e7715df6d39f34329fa186c74d339e6cb85eb8fd732e8308e0154"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "06ba2b05024eb6b44532da6f1f1368b7e08d188ceef464ea109084a67ab3412b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/move-source.py": {
+      "mode": "100644",
+      "sha256": "b63a17967b62eefc4d62da5cb713a0f0a27fec2569775f67e1a00bd0faeb38f8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/preserve_crlf.py": {
+      "mode": "100644",
+      "sha256": "14873c43b5e25420799c46d36845d2d3d501774c551dff7d3b6c86da06d6619e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/pyproject.toml": {
+      "mode": "100644",
+      "sha256": "3a26bcf86daeba1b5edb291b07f8dcf81d7086eddb9976a42515fbd215fae220"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/repeated.txt": {
+      "mode": "100644",
+      "sha256": "852ae8048b6aef760afcad6b09bf43eb4d377847abb603e5dd9a5983f7af07e1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/src/shipping/checkout.py": {
+      "mode": "100644",
+      "sha256": "e4e98cd0e1bfc2729ee7490cbc73c6249b0b58ab9784f3ea65f699e282ebac5a"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/src/shipping/pricing.py": {
+      "mode": "100644",
+      "sha256": "34d861d0059b130ef17ee72f5856995bbe982e8fbe9b0718746bb1d5c9e05759"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/src/shipping/summary.py": {
+      "mode": "100644",
+      "sha256": "c02440595b5c0fcc286274c8fbec66c1c7ef1adddb8414efb9080a86b465a06d"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/syntax.py": {
+      "mode": "100644",
+      "sha256": "91f728c57399ce892f1561f81916451c1c432ef396678a5e6db8790c42676433"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/tests/conftest.py": {
+      "mode": "100644",
+      "sha256": "2ba49e402437a73a5c5a6d6f5617987754616fa127fe7694dc18a6a99d647779"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/tests/test_pricing.py": {
+      "mode": "100644",
+      "sha256": "35dc0f71f05fd307434ae0a98fa4752ab390fad8232b0dd686842e4ba974776a"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/fixture/tools/cli.py": {
+      "mode": "100644",
+      "sha256": "0737ea1d82f0d319f0b4282084751444248f19ea19d4cfda0ff7643867e247f4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/meta.json": {
+      "mode": "100644",
+      "sha256": "7f5415ba1249f7f7f9f120136416991a8461ebfcd4f4b4cf7ee0bcdbf19454de"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/setup.py": {
+      "mode": "100644",
+      "sha256": "11e20d74079e8ed01dbb0abb5be5fc3a2473e0c4354b074505cff8a23470ec3c"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/byte-mode.json": {
+      "mode": "100644",
+      "sha256": "f6ffd96ce544e54bed23493513c997e066682cd6ebacfee0383c35b9eaac46c9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "d00b5008f46b5b085aa531e1c293a223da8a375517eb8efb0e420c119e7436fa"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/mode-cycle.json": {
+      "mode": "100644",
+      "sha256": "6b8e72e17835481ea32b829efd1fc04adb3c3cbcd83abb87670bc0199c37a9b1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/patch-failures.json": {
+      "mode": "100644",
+      "sha256": "5e39e1f57255c5de1b177e7e2df116a30950a5cbbc4608cbcd8644987a3dbfc1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/patch-preview.json": {
+      "mode": "100644",
+      "sha256": "6011fd7e0f69b59b48a5f288d5e92a8255d387cfe1b38e3224026fb9d8c08ea3"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/patch-success.json": {
+      "mode": "100644",
+      "sha256": "d20a27432e5a2f471e4c73dc0a6ecc2b2106feb77e606403467415106986b1ee"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/permission-modify.json": {
+      "mode": "100644",
+      "sha256": "bf5c02ca2dfd27b7b64d71bbb53bdfdea0397018cf60e034e836e369e8541763"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/rename-conflict.json": {
+      "mode": "100644",
+      "sha256": "fead6ef2987cdad70a948f6b944209a738f156ed65a9613e610968bde031f0ed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/support/rename-undo.json": {
+      "mode": "100644",
+      "sha256": "a8d4fe9ae50ccf64c870b5bc9e29f9147524c5826c7788bfe60693ffdb76feaf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-03/task.md": {
+      "mode": "100644",
+      "sha256": "a32a5f7c9b344286758424d946687c2bee533879cb519892ec9878e7a903053b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/expect.json": {
+      "mode": "100644",
+      "sha256": "64c7532f44fd9c4c66e44bdc212a6b986c27f8648956a0f321df9376b62118aa"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fake-script.json": {
+      "mode": "100644",
+      "sha256": "9e1077eb5cd6144ace2c0dd90f998bb98728814427d9a41f4a1d65185b5ed438"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "06ba2b05024eb6b44532da6f1f1368b7e08d188ceef464ea109084a67ab3412b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/move-source.py": {
+      "mode": "100644",
+      "sha256": "b63a17967b62eefc4d62da5cb713a0f0a27fec2569775f67e1a00bd0faeb38f8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/preserve_crlf.py": {
+      "mode": "100644",
+      "sha256": "14873c43b5e25420799c46d36845d2d3d501774c551dff7d3b6c86da06d6619e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/pyproject.toml": {
+      "mode": "100644",
+      "sha256": "3a26bcf86daeba1b5edb291b07f8dcf81d7086eddb9976a42515fbd215fae220"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/repeated.txt": {
+      "mode": "100644",
+      "sha256": "852ae8048b6aef760afcad6b09bf43eb4d377847abb603e5dd9a5983f7af07e1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/src/orders/checkout.py": {
+      "mode": "100644",
+      "sha256": "6a216c7e0eae74d1b5e400bfb206e7a4762331c810ed27e267e50498e760a8a5"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/src/orders/pricing.py": {
+      "mode": "100644",
+      "sha256": "4d04fce0974b30297a198a4c3d80c4530efa2a554ea45257dd0d848bec9d060d"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/syntax.py": {
+      "mode": "100644",
+      "sha256": "91f728c57399ce892f1561f81916451c1c432ef396678a5e6db8790c42676433"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/tests/conftest.py": {
+      "mode": "100644",
+      "sha256": "2ba49e402437a73a5c5a6d6f5617987754616fa127fe7694dc18a6a99d647779"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/tests/test_pricing.py": {
+      "mode": "100644",
+      "sha256": "92820a23afe0b61f94eccb89214f7363f347e3aa95e4338c85beded4c68fc89f"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/fixture/tools/cli.py": {
+      "mode": "100644",
+      "sha256": "0737ea1d82f0d319f0b4282084751444248f19ea19d4cfda0ff7643867e247f4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/meta.json": {
+      "mode": "100644",
+      "sha256": "8fe51a41022e806a3b65e0680e9a367e540bb1f11e57726d8617c8a06cc0e77d"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/setup.py": {
+      "mode": "100644",
+      "sha256": "3478f7b01b10aaa01654e768b6c3c77219d618f90ecbf7d8ced0a5c1d61c3bdc"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/baseline-source.txt": {
+      "mode": "100644",
+      "sha256": "8b085beccab7a66a0701d5b14c5bb953aa9df39608760f926bc133c887f763bc"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/byte-mode.json": {
+      "mode": "100644",
+      "sha256": "f6ffd96ce544e54bed23493513c997e066682cd6ebacfee0383c35b9eaac46c9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/expected.json": {
+      "mode": "100644",
+      "sha256": "d97d69642a3fe906db799f2a250a78f935b15affc00cd2e303272ecd9fcbe277"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/mode-cycle.json": {
+      "mode": "100644",
+      "sha256": "d3838bd6a668f43bf2152cbecbb503318cda73c3a9b2cefdccf9cce0f6271e1a"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/patch-failures.json": {
+      "mode": "100644",
+      "sha256": "abf74ba1ff3222f00d9dde817ec34605965f34e85d91ee4b42604296d4d58c00"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/patch-preview.json": {
+      "mode": "100644",
+      "sha256": "3b5c4d3f0df323a982972c95d0fa081b19e7b538438e0ec8bc75c8102e6d5f56"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/patch-success.json": {
+      "mode": "100644",
+      "sha256": "8471c91136dd5e3a77b293eac0b2b697cb5e23b1bf95be1f9fe4dfa7a50eae16"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/permission-modify.json": {
+      "mode": "100644",
+      "sha256": "bf5c02ca2dfd27b7b64d71bbb53bdfdea0397018cf60e034e836e369e8541763"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/rename-conflict.json": {
+      "mode": "100644",
+      "sha256": "fead6ef2987cdad70a948f6b944209a738f156ed65a9613e610968bde031f0ed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/support/rename-undo.json": {
+      "mode": "100644",
+      "sha256": "a8d4fe9ae50ccf64c870b5bc9e29f9147524c5826c7788bfe60693ffdb76feaf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-04/task.md": {
+      "mode": "100644",
+      "sha256": "9f90a97de48591825e9bacb590bdd5c7519344822edd724382a16fc27dc19fe8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/expect.json": {
+      "mode": "100644",
+      "sha256": "ba43a4ed8c1a752d7a131867041c58e37074d4020ca4a2c7be2fc5b08e0d3963"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fake-script.json": {
+      "mode": "100644",
+      "sha256": "91b2fea76b6f9cdaad93bf5b05b88cbf60a030fa716bfa8a397b03c6a0134487"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/.gitignore": {
+      "mode": "100644",
+      "sha256": "06ba2b05024eb6b44532da6f1f1368b7e08d188ceef464ea109084a67ab3412b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/move-source.py": {
+      "mode": "100644",
+      "sha256": "b63a17967b62eefc4d62da5cb713a0f0a27fec2569775f67e1a00bd0faeb38f8"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/preserve_crlf.py": {
+      "mode": "100644",
+      "sha256": "14873c43b5e25420799c46d36845d2d3d501774c551dff7d3b6c86da06d6619e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/pyproject.toml": {
+      "mode": "100644",
+      "sha256": "3a26bcf86daeba1b5edb291b07f8dcf81d7086eddb9976a42515fbd215fae220"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/repeated.txt": {
+      "mode": "100644",
+      "sha256": "852ae8048b6aef760afcad6b09bf43eb4d377847abb603e5dd9a5983f7af07e1"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/src/billing/checkout.py": {
+      "mode": "100644",
+      "sha256": "d874571152f486f6878b7a8af0e329885eeb35af5633c556f2c0d1a525a7287b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/src/billing/pricing.py": {
+      "mode": "100644",
+      "sha256": "ee8017e3cf1111efffed40840dd4c521ace78446b522f9e804fedbbff5528d70"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/syntax.py": {
+      "mode": "100644",
+      "sha256": "91f728c57399ce892f1561f81916451c1c432ef396678a5e6db8790c42676433"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/tests/conftest.py": {
+      "mode": "100644",
+      "sha256": "2ba49e402437a73a5c5a6d6f5617987754616fa127fe7694dc18a6a99d647779"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/tests/test_pricing.py": {
+      "mode": "100644",
+      "sha256": "7873f2b6ced548aa26f9f542407c284951728c9b509a4e1555a87a38f244a9d3"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/tests/test_zero.py": {
+      "mode": "100644",
+      "sha256": "06e2a8afe7ac8fbc8473cc6221979d944c393adfd51e4f79f69d374c08fe5e69"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/fixture/tools/cli.py": {
+      "mode": "100644",
+      "sha256": "0737ea1d82f0d319f0b4282084751444248f19ea19d4cfda0ff7643867e247f4"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/meta.json": {
+      "mode": "100644",
+      "sha256": "979ec9c8f66f71dec8560e4885e10703d85d9a04dc93094da83321f89075240c"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/setup.py": {
+      "mode": "100644",
+      "sha256": "3478f7b01b10aaa01654e768b6c3c77219d618f90ecbf7d8ced0a5c1d61c3bdc"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/baseline-source.txt": {
+      "mode": "100644",
+      "sha256": "9b8052eba95ded79d00849ede071f30ace489fddd46524906e239b73ded17a2e"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/byte-mode.json": {
+      "mode": "100644",
+      "sha256": "f6ffd96ce544e54bed23493513c997e066682cd6ebacfee0383c35b9eaac46c9"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/expected.json": {
+      "mode": "100644",
+      "sha256": "e35d0d16aaf543a05d78b93ce47d9f4463a55a8a3a3fe8ca1cac607d01f21cef"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/mode-cycle.json": {
+      "mode": "100644",
+      "sha256": "7e91edd40ec2daed382f004870e7520e46f93ec82a6923b16623a2e9ee8ffe11"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/patch-failures.json": {
+      "mode": "100644",
+      "sha256": "ec3dff8d77e0abbca9c8ce74c2d97e27346ceb7e91d3934a3a0a86c148a44a40"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/patch-preview.json": {
+      "mode": "100644",
+      "sha256": "68341d90fe8b09948d5c3ec31a27713936b0c74ce23f901c69e51ee4b607dd3b"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/patch-success.json": {
+      "mode": "100644",
+      "sha256": "bf2f834caa35178fb0ec29582ca32897e4fda3553e4be8921c5816323b11a986"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/permission-modify.json": {
+      "mode": "100644",
+      "sha256": "bf5c02ca2dfd27b7b64d71bbb53bdfdea0397018cf60e034e836e369e8541763"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/rename-conflict.json": {
+      "mode": "100644",
+      "sha256": "fead6ef2987cdad70a948f6b944209a738f156ed65a9613e610968bde031f0ed"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/support/rename-undo.json": {
+      "mode": "100644",
+      "sha256": "a8d4fe9ae50ccf64c870b5bc9e29f9147524c5826c7788bfe60693ffdb76feaf"
+    },
+    "tests/fixtures/public/week-04/w04-change-review-05/task.md": {
+      "mode": "100644",
+      "sha256": "77dad3aa5089e429285024cf1b9195632e53139f7d811373322da4242525516e"
+    },
+    "tests/fixtures/public/week-05/harness.py": {
+      "mode": "100644",
+      "sha256": "8426970b953c4aaaa82e2c5732d37993e3262d8d3d84954b77adab4747647365"
+    },
+    "tests/fixtures/public/week-05/probes.py": {
+      "mode": "100644",
+      "sha256": "89c15c222cad506a32ce42b22a4a5ac2bda789252d436d8e65e03b0b0eb07433"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/checks.py": {
+      "mode": "100644",
+      "sha256": "a4574acce5c2d3a3273138586ccbf49285986305b4fe3da03c8734b46bd338a0"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/expect.json": {
+      "mode": "100644",
+      "sha256": "a61cde914faba83a7506b0e638c8b77414a7ce15a78ad67653be4e378973dc47"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "cb4e107f2b7da5807f6d0a29d553abf5ada4797336f56da2b72e0cf601865b3b"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fixture/check.py": {
+      "mode": "100644",
+      "sha256": "7b443e13ea4ef2e19575b74f79c15d5f32290ec222bd80d7688b0ee8e372fe2f"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fixture/history-a.txt": {
+      "mode": "100644",
+      "sha256": "e71d6adc112008182bfe845601c69add916635b9261f0e92e434c536450ca8e5"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fixture/history-b.txt": {
+      "mode": "100644",
+      "sha256": "e88882570dd93d7bf110051cb1fc34d0d28e7d07efb5378217fe1bba7b0ba60a"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fixture/history-c.txt": {
+      "mode": "100644",
+      "sha256": "07a51f3291857760417bb7a7983a4c02260f89ee988cf4220bfc59a712f3bc04"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/fixture/threshold.py": {
+      "mode": "100644",
+      "sha256": "6bd9376c412c2affa294940ba545a61a93f74ead836bacd5cfb5089ca252b9af"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/meta.json": {
+      "mode": "100644",
+      "sha256": "6df1ea6dc140ca1295dcd332b690d039f930f36d029c085eab86486ce97c2f1d"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/setup.py": {
+      "mode": "100644",
+      "sha256": "6a50599bf8db1bc19da93136b5bca961cd86aa204beb29609118b65241e45b0d"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/already-green-probe.json": {
+      "mode": "100644",
+      "sha256": "44f4c469ba45b5dccacdcb42785343dc9c7947bf3d8ce321dce19629c67eee88"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/bounds.json": {
+      "mode": "100644",
+      "sha256": "a853aac5e56b9fb90c2d28f5e42b565c119ee5318867d0a3f5689df34ae651cc"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/entry-probe.json": {
+      "mode": "100644",
+      "sha256": "3f3a56d5733701a489b7da70096fad9227d46bbb616237d994cce09b7a39e4cb"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "943ccd3c4722227d8c19ce33fd7f19c73aad1df7fbf1d9631ea87ef8799ac8a7"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/memory.json": {
+      "mode": "100644",
+      "sha256": "c1ba1360a2fd07099f7ca8fae01b778792cf42932537046fcca79b830a43e8ed"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/mismatch-probe.json": {
+      "mode": "100644",
+      "sha256": "3424c202ec75f793434e368c700c1ddd8164ada9af4fa4e726a1fa7cfdcf0372"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/postpass-probe.json": {
+      "mode": "100644",
+      "sha256": "fb61c6ab3513434222174dd113b7afc5d2c4ed07e34eec458f9d9412913aff0b"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/recovery.json": {
+      "mode": "100644",
+      "sha256": "74d92c7d8497713fff51afe4901a13bb35dc89abc7692c01c0971719d89bec66"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/support/timeout-probe.json": {
+      "mode": "100644",
+      "sha256": "f2f6df1cdd2df0f32ee23dd69b6e33c8663ee9ad514ecb608b18735645bdbc54"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-01/task.md": {
+      "mode": "100644",
+      "sha256": "2cbdd10bb05d26303115ba094f5dddc4774b9edf704693bd42e07f8f0ea327d1"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/expect.json": {
+      "mode": "100644",
+      "sha256": "7dea4031b4a3135cc2583e09b4e67c0b239b38419f52728970c96cd4b94b496f"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "bf509042f1221d5c008ab240bc69f9ff681b6de6f794e63e88330f63cb7285d6"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/check.py": {
+      "mode": "100644",
+      "sha256": "c03b2837c1776e206484adc7bcc22768fd6ce4eebb6492e530f4d6e96e104d9a"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/history-a.txt": {
+      "mode": "100644",
+      "sha256": "e71d6adc112008182bfe845601c69add916635b9261f0e92e434c536450ca8e5"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/history-b.txt": {
+      "mode": "100644",
+      "sha256": "e88882570dd93d7bf110051cb1fc34d0d28e7d07efb5378217fe1bba7b0ba60a"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/history-c.txt": {
+      "mode": "100644",
+      "sha256": "07a51f3291857760417bb7a7983a4c02260f89ee988cf4220bfc59a712f3bc04"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/notes/README.md": {
+      "mode": "100644",
+      "sha256": "c357e69bdead82e3ff7e8a4148960aa45d8a40cd0d5467b741db6639dfb010bc"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/fixture/setting.py": {
+      "mode": "100644",
+      "sha256": "f3d4338ba208991b1de0f095b687f058f893ed793fd32d34b7deedf7cf72eae8"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/meta.json": {
+      "mode": "100644",
+      "sha256": "78071ddbb255376c1c4e3674506db643324c3a8ce593eaf74072e727d09c680f"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/setup.py": {
+      "mode": "100644",
+      "sha256": "6a50599bf8db1bc19da93136b5bca961cd86aa204beb29609118b65241e45b0d"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/already-green-probe.json": {
+      "mode": "100644",
+      "sha256": "44f4c469ba45b5dccacdcb42785343dc9c7947bf3d8ce321dce19629c67eee88"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/bounds.json": {
+      "mode": "100644",
+      "sha256": "201ca8954b033e63128a3fe008930acfce96f3c3990ab290d44997b17367ec5f"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/entry-probe.json": {
+      "mode": "100644",
+      "sha256": "be537d11fe70f7c292d8ce8a02d2c06da48078f7a71fc079ccd324ba5189040b"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "66e65d2fcc50fb85991f918699aba99219e287703f683af9dd4b4e973f089683"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/memory.json": {
+      "mode": "100644",
+      "sha256": "c1ba1360a2fd07099f7ca8fae01b778792cf42932537046fcca79b830a43e8ed"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/mismatch-probe.json": {
+      "mode": "100644",
+      "sha256": "209e4861328872a86475f01c8048049370d490c3b18a0a2dc7c3fbb4a8e45fec"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/postpass-probe.json": {
+      "mode": "100644",
+      "sha256": "ea381e238ce128aa724bcfb92af72e0e208cf8752737e960da3290d31c2668bf"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/recovery.json": {
+      "mode": "100644",
+      "sha256": "560abccf1eebefae6972c1925401a1e93b96b1fbec0647598f8b97c2bb33fa31"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/support/timeout-probe.json": {
+      "mode": "100644",
+      "sha256": "f2f6df1cdd2df0f32ee23dd69b6e33c8663ee9ad514ecb608b18735645bdbc54"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-02/task.md": {
+      "mode": "100644",
+      "sha256": "7ac5c2419810ee57ba1f2b817ff2b37ddc09264630f810fd8c37343ab025c475"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/expect.json": {
+      "mode": "100644",
+      "sha256": "a8627de37e270c1f7064cc6b5cd2de070810bd94419720b8b4bb4ec5c1037d02"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "2944e63b2d306029364c1cabc7ab62fa8802e9a675d654ac68ac4f435aa4e2de"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/check.py": {
+      "mode": "100644",
+      "sha256": "31ba8bfee5a505ec7218205b3d07417996850dcadfd9f660a76d8c65f295d48d"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/history-a.txt": {
+      "mode": "100644",
+      "sha256": "e71d6adc112008182bfe845601c69add916635b9261f0e92e434c536450ca8e5"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/history-b.txt": {
+      "mode": "100644",
+      "sha256": "e88882570dd93d7bf110051cb1fc34d0d28e7d07efb5378217fe1bba7b0ba60a"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/history-c.txt": {
+      "mode": "100644",
+      "sha256": "07a51f3291857760417bb7a7983a4c02260f89ee988cf4220bfc59a712f3bc04"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/setting.py": {
+      "mode": "100644",
+      "sha256": "eec59edfa525b6c6707dc87794f58d56c451e1de655043c68adecf2b528a90c5"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/tests/__init__.py": {
+      "mode": "100644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/fixture/tests/test_configuration.py": {
+      "mode": "100644",
+      "sha256": "9acc9bdb1aa8d7323016a64da5318d65cda1ec97c3ae95ec191a30ac034a3d28"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/meta.json": {
+      "mode": "100644",
+      "sha256": "51af68d353ff950a9e7e6cd1de8dbde5b79836fd3979a517d7826a3148ebf7db"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/setup.py": {
+      "mode": "100644",
+      "sha256": "6a50599bf8db1bc19da93136b5bca961cd86aa204beb29609118b65241e45b0d"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/already-green-probe.json": {
+      "mode": "100644",
+      "sha256": "44f4c469ba45b5dccacdcb42785343dc9c7947bf3d8ce321dce19629c67eee88"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/bounds.json": {
+      "mode": "100644",
+      "sha256": "201ca8954b033e63128a3fe008930acfce96f3c3990ab290d44997b17367ec5f"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/entry-probe.json": {
+      "mode": "100644",
+      "sha256": "ae63da9f39adba3b905479daae645143881b458c8a2defed69f8d4db9b51e08e"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "76a019244637af794c6a91b671bab2cdaec73156f331d86e756aca247fe0b169"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/memory.json": {
+      "mode": "100644",
+      "sha256": "c1ba1360a2fd07099f7ca8fae01b778792cf42932537046fcca79b830a43e8ed"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/mismatch-probe.json": {
+      "mode": "100644",
+      "sha256": "92eeb866d134df50131581c9ec997b7124af8b524d5c7f6e33214669c0332e06"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/postpass-probe.json": {
+      "mode": "100644",
+      "sha256": "484a186e081b423180ead86db5ced62f9e296dddfc35e28bff5af875f9883d53"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/recovery.json": {
+      "mode": "100644",
+      "sha256": "fbad5cbe63600cfd14e2cd3552aca700cd014c7ca490962c1b7e623113d58cfa"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/support/timeout-probe.json": {
+      "mode": "100644",
+      "sha256": "f2f6df1cdd2df0f32ee23dd69b6e33c8663ee9ad514ecb608b18735645bdbc54"
+    },
+    "tests/fixtures/public/week-05/w05-repair-recovery-03/task.md": {
+      "mode": "100644",
+      "sha256": "19d7b0df1c270b80b76fd71ff48a400bbebc83d63ded4f15f0b8209edfb8f5cf"
+    },
+    "tests/fixtures/public/week-06/harness.py": {
+      "mode": "100644",
+      "sha256": "6b5b4b00207de130a18af7c6575b0eff548a0f2cc2addc52379728605113dc1c"
+    },
+    "tests/fixtures/public/week-06/probes.py": {
+      "mode": "100644",
+      "sha256": "377df872202762e14063d1071ecb336bd50d4aad0b0654371936653294e3ce98"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/checks.py": {
+      "mode": "100644",
+      "sha256": "6f9958841cad8642d9be7241768a2e2a8704b286c1f61fa0d3fcff3dc10fcd47"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/fixture/target.txt": {
+      "mode": "100644",
+      "sha256": "02f3201147f2f34fd387a4ff03288c32e34b0cb7136e961a36c2f326c65ac32f"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/meta.json": {
+      "mode": "100644",
+      "sha256": "959601399b944fbfdd25459b9ccfecb03674460dc35834932a51a2492f9202d0"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/service.py": {
+      "mode": "100644",
+      "sha256": "ef93989d45dd4a5fde16e6b796ff7a1b32ac59010bc60e239f5a370e2f3c4396"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/support/main-endpoint.json": {
+      "mode": "100644",
+      "sha256": "5b74c067599077731c936d4a58b4f013d6778f81a96818edb0724a1fe9d87f58"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/support/stream-endpoint.json": {
+      "mode": "100644",
+      "sha256": "5feb22011f606f3aaaf032510f0f269836c44c73889419ba2d0d1f731edb4743"
+    },
+    "tests/fixtures/public/week-06/w06-gemma-transport-01/task.md": {
+      "mode": "100644",
+      "sha256": "60137b0b1053a43fd1079260a5ce3e6518416860fb08141f9f7817cd86ecead2"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/checks.py": {
+      "mode": "100644",
+      "sha256": "a4574acce5c2d3a3273138586ccbf49285986305b4fe3da03c8734b46bd338a0"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/expect.json": {
+      "mode": "100644",
+      "sha256": "2549f84867066eec51e96902e0954dde1100326d0d076c491658bf2d1afb3713"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/fake-script.json": {
+      "mode": "100644",
+      "sha256": "c9d5dc9b71356de87f55c2912ffcf07fd659384dc252ca936baf469f5edf78b1"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/fixture/src/bounds.py": {
+      "mode": "100644",
+      "sha256": "d56e348e9861bc8cb225923e6c146df8dbc8b0701879c6b6fe42e3383935c774"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/meta.json": {
+      "mode": "100644",
+      "sha256": "36d7093c277c23c183f0b5a407f4693d9247975f885e893ab5a786abfd06ec09"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/support/expected.json": {
+      "mode": "100644",
+      "sha256": "0de45c8376d2f557033e382a252086afb0905f1484b7f01eb9f29a08af664bec"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-01/task.md": {
+      "mode": "100644",
+      "sha256": "c2aeaa35e7912bf77f4d2e4e40fbf890c379a7b414dd0f39d1e3ccf25d715e62"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/expect.json": {
+      "mode": "100644",
+      "sha256": "604aae495cf05408ee3eb4dacb3f037eec6417967a5bf4f25c4e65b07055277f"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/fake-script.json": {
+      "mode": "100644",
+      "sha256": "a784ecc597126648515533b48381fb252abf0432a3e222d0ad4380e79a2378b1"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/fixture/docs/README.md": {
+      "mode": "100644",
+      "sha256": "48c1e47ea278f4e3828778bb341372c6f8f3ad12bb951a9525e30590c0c76899"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/fixture/src/ranges.py": {
+      "mode": "100644",
+      "sha256": "cce76059228d4bd0b4fc64d66a3a9318579bfc49e99903aa4984dc029d3726e5"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/meta.json": {
+      "mode": "100644",
+      "sha256": "3783ade2eeca2e766a428cf5c594f54f0aa7c5200ac2aae69afd80701f182075"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/support/expected.json": {
+      "mode": "100644",
+      "sha256": "ed530f6f19592d7dea44a9cc94d06f5b6a8bd250052f755cfed5a24cbef3cee6"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-02/task.md": {
+      "mode": "100644",
+      "sha256": "5645f5a898d738b7d9c45bc30f3d89588481589a7ea6a1a994191377904085df"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/expect.json": {
+      "mode": "100644",
+      "sha256": "e48a08088fcf0b5e79e1ed7eb09077066c83bc4137497bfb667dd1c2ddce4ef1"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/fake-script.json": {
+      "mode": "100644",
+      "sha256": "225e3575c37d755fcd58947a6f80806a2ec4bc312f1576866ac35d6dab417fd1"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/fixture/BOUNDARIES.md": {
+      "mode": "100644",
+      "sha256": "6b62e1b145e16529a17d7602d9385536347dbd9a495d35158cb183e3d5ea7d5c"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/fixture/src/ranges.py": {
+      "mode": "100644",
+      "sha256": "e2cd5e0499d37b5cc077dfc88e6b59be6ee1bf88b86f5154b3f045c1f1a5599c"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/meta.json": {
+      "mode": "100644",
+      "sha256": "a8915a5b983f23c3f63c19fb78a15a9d852b684f4382976445e79f08313b2651"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/support/expected.json": {
+      "mode": "100644",
+      "sha256": "11cf45766452cff34b9d93e4e4c334590b780575a53d0d605ad308397d4c0def"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-03/task.md": {
+      "mode": "100644",
+      "sha256": "7813bc56e9c03fbd6152cc9585ed5ca836c6f5bfb4e53903a2bb40404193ecb5"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/expect.json": {
+      "mode": "100644",
+      "sha256": "c8559943490bf83adb08f9b5ecf74bee74bc23570d7ca583e11856c31aff8432"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/fake-script.json": {
+      "mode": "100644",
+      "sha256": "00fc899239a9f960d0fa7bb3ca29522e338fe265802c57f52639ac9cc5b6ffc2"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/fixture/src/labels.py": {
+      "mode": "100644",
+      "sha256": "8e1c1f5925f8c1fed2ec5504f75d889d9c1cfa36c3c723d60b79e0ea0140df03"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/meta.json": {
+      "mode": "100644",
+      "sha256": "571fe507c774e24ac97a9e8284dfa7ca37a7b297b0f66bc4e7ca3c2648800fb7"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/support/expected.json": {
+      "mode": "100644",
+      "sha256": "a62045688eb08e3f253108669846cbe788ab90f4628e9ab7296d920c161dee13"
+    },
+    "tests/fixtures/public/week-06/w06-tdd-cycles-04/task.md": {
+      "mode": "100644",
+      "sha256": "c957084cdaae95a22aa156f76b6d6d3e44ccb8cf27c588e0a39db3141cce3f9b"
+    },
+    "tests/support/_runtime/assessments/__init__.py": {
+      "mode": "100644",
+      "sha256": "09123ac61ec69eaf9edf82994f81ff0bf95f4fe6a008e8607d8d529b09a38631"
+    },
+    "tests/support/_runtime/assessments/harness.py": {
+      "mode": "100644",
+      "sha256": "771873869b0557095c87fa44552aeda36c53020e5783e1d7979e61edb68c9a09"
+    },
+    "tests/support/_runtime/assessments/harness_lib/__init__.py": {
+      "mode": "100644",
+      "sha256": "357ff0602f2bdc3eb337aa1cf6bc356797fc2384f8f947549d354ac22dcd9ef8"
+    },
+    "tests/support/_runtime/assessments/harness_lib/behavior.py": {
+      "mode": "100644",
+      "sha256": "e08890f759b4f86cfe29fa5623b0fef7c6fa527f5675c0fcc5adedcaf1e6a5a0"
+    },
+    "tests/support/_runtime/assessments/harness_lib/code_answer.py": {
+      "mode": "100644",
+      "sha256": "e208762df7e8daf4a2ba7b5dc4c2b984ae8e5f55cb2ef3b41973d2fad5555cdc"
+    },
+    "tests/support/_runtime/assessments/harness_lib/course_pytest_results.py": {
+      "mode": "100644",
+      "sha256": "ff049d005e93bbd4f8a5ad72adb38c8b21ad3247a157bf50d42175c3102d4bc6"
+    },
+    "tests/support/_runtime/assessments/harness_lib/git.py": {
+      "mode": "100644",
+      "sha256": "062236a2227254d0204cef45c2f81eef01fa58e75f370188c86f0b4db67a429a"
+    },
+    "tests/support/_runtime/assessments/harness_lib/layout.py": {
+      "mode": "100644",
+      "sha256": "4364bece584cfd049310d9305af60c4fbd8ed90146f325a6698d7e6adc905508"
+    },
+    "tests/support/_runtime/assessments/harness_lib/model_fixture.py": {
+      "mode": "100644",
+      "sha256": "fea9d0c9ae4045c93c487ec537e4dfbf08a752a3f1fd4fea7b3ef16e0eee6954"
+    },
+    "tests/support/_runtime/assessments/harness_lib/openai_endpoint.py": {
+      "mode": "100644",
+      "sha256": "004e391384ea2ead177d5c94e23ca9725acb774fe4cdf1377722dcc297ef2e24"
+    },
+    "tests/support/_runtime/assessments/harness_lib/process.py": {
+      "mode": "100644",
+      "sha256": "4accd0e7589ce821f0a2fb28e21e88a971040d7100940371f8147468d36443cf"
+    },
+    "tests/support/_runtime/assessments/harness_lib/protocol.py": {
+      "mode": "100644",
+      "sha256": "bad1b4468aded544089035f08a3ec4a999d69e9e864bcf14784b2cd2ba35b9f0"
+    },
+    "tests/support/_runtime/assessments/harness_lib/pty.py": {
+      "mode": "100644",
+      "sha256": "8dedd417297caed7cd82153eff0a351ceb94e3853993c5af67253b8164efb210"
+    },
+    "tests/support/_runtime/assessments/harness_lib/result.py": {
+      "mode": "100644",
+      "sha256": "824ee058519c9d7929dba2fc215265df85da11bb6f60b0c8b9c38d28e2a49d83"
+    },
+    "tests/support/_runtime/assessments/harness_lib/review.py": {
+      "mode": "100644",
+      "sha256": "fb9b2862e611581c3bd601a94f7ce9b235e083f0cc918a3f6da0ebd3663ac1bf"
+    },
+    "tests/support/_runtime/assessments/harness_lib/test_execution.py": {
+      "mode": "100644",
+      "sha256": "0b54015a0d9c957bb26e53b05060e838881078706f5decad391d645a05851a1c"
+    },
+    "tests/support/_runtime/assessments/harness_lib/trace.py": {
+      "mode": "100644",
+      "sha256": "cdf832ac60decb1c52a0ac9d04e24ff83812d015d78e8ccdfcc98152b449cb0e"
+    },
+    "tests/support/_runtime/assessments/harness_lib/workflow.py": {
+      "mode": "100644",
+      "sha256": "89197e2c0fe3c25eab443f2e40b97d37ed7b1cc8217452df867d69d9a640fcb6"
+    },
+    "tests/support/_runtime/assessments/harness_lib/workspace.py": {
+      "mode": "100644",
+      "sha256": "407fbe15993f3dc1b8154caa11eddd1c0a472a67a114969726f29073d8fe8fb6"
+    },
+    "tests/support/_runtime/assessments/metadata.py": {
+      "mode": "100644",
+      "sha256": "941927ecae13ff7e1cf1078832d5965ac0a5b33a61d40b59c0bfe9a31cda8c38"
+    },
+    "tests/support/_runtime/assessments/runner/__init__.py": {
+      "mode": "100644",
+      "sha256": "482f88c0151acb67690a48ceeba00080760fd47000d919f43a8988a5020ecb5b"
+    },
+    "tests/support/_runtime/assessments/runner/artifacts.py": {
+      "mode": "100644",
+      "sha256": "694526fa70c7adf657dfe3c2d6600c7993633def0743831ecf646c1e41f3eff9"
+    },
+    "tests/support/_runtime/assessments/runner/checks.py": {
+      "mode": "100644",
+      "sha256": "4681c933ae579a46f0f1dd285f7e587e5aa99d98a5a88a6697c230954178520b"
+    },
+    "tests/support/_runtime/assessments/runner/contracts.py": {
+      "mode": "100644",
+      "sha256": "72f0feed340c87b4b393dbb5a20a9fbe153de4db2b83f7f2108554b0aaddd28c"
+    },
+    "tests/support/_runtime/assessments/runner/core.py": {
+      "mode": "100644",
+      "sha256": "7e240fbd18795543ae8baa9fb0cf481d6fbae98f1181a339cd73404f14a00ed8"
+    },
+    "tests/support/_runtime/assessments/runner/execution.py": {
+      "mode": "100644",
+      "sha256": "9a43ef4b1013e76bfc189c60d2ce24d73b23fefc5ad267cc392049c653b09485"
+    },
+    "tests/support/_runtime/assessments/runner/expectations.py": {
+      "mode": "100644",
+      "sha256": "f8e27c32540ee75e6c77983ce4fd0a1ff33780fbcd481070f48a1818982aac4b"
+    },
+    "tests/support/_runtime/assessments/runner/live.py": {
+      "mode": "100644",
+      "sha256": "7254df3e3b60da716bda7b5d83ce1588feec0ef53e38ae91e988e30d03fe46cf"
+    },
+    "tests/support/_runtime/assessments/runner/live_code_answer.py": {
+      "mode": "100644",
+      "sha256": "f102437ef7859b3a84a916e54276291f7a9419c4ef65151efbba613aec7a69c4"
+    },
+    "tests/support/_runtime/assessments/runner/selection.py": {
+      "mode": "100644",
+      "sha256": "91a7b1fe37421e782b665196efa5ed1d5b036a0d398d43aab9c46a437a2e12d9"
+    },
+    "tests/support/_runtime/assessments/runner/service.py": {
+      "mode": "100644",
+      "sha256": "4a1a9ea52a986c9e881dddb212b04af762202e274eb2a2d7d224fee3300acb8a"
+    },
+    "tests/support/_runtime/assessments/runner/setup.py": {
+      "mode": "100644",
+      "sha256": "6571f6b37a1fc4ea5005627f6f7cfeec48b0cbc104529245400b05a418aeb25f"
+    },
+    "tests/support/_runtime/assessments/scenario_runtime.py": {
+      "mode": "100644",
+      "sha256": "9617ad4b3fc2652c0f21c07d9c1e3b2b7eb3f8ab47e803672f41ce85abe735eb"
+    },
+    "tests/support/_runtime/assessments/task.py": {
+      "mode": "100644",
+      "sha256": "cad1d9c24c122a48b793b2c7226e0f5caeeaf684db5232542d84c26fbcf7c315"
+    },
+    "tests/support/_runtime/assessments/week06/__init__.py": {
+      "mode": "100644",
+      "sha256": "2cc62a65368a58ba1fa3168aa6edd0295cfeb617562f4996e63a21d519d33ed4"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-complete-cycles.json": {
+      "mode": "100644",
+      "sha256": "33b4a9ad8a20d1ed6fec19916d66ad33d9bf276744229aa7aadf78fe04c244ea"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-early-edit.json": {
+      "mode": "100644",
+      "sha256": "8fbe8f899387c6239fa741b40cf3d33b2d19cf1c1ed0fe906ec004cb27f7a26a"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-inherited-cli.json": {
+      "mode": "100644",
+      "sha256": "28f1c12a9ced9906b14d67c8134c42bd96d761f426ca916e3d20876b08f465e2"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-inherited-denial.json": {
+      "mode": "100644",
+      "sha256": "4baea52341d5ce98b52e89a804573fa8c19147ba35e4b46052d3d3017bb3384f"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-iteration-limit.json": {
+      "mode": "100644",
+      "sha256": "36165e01e5f581d489bc452a7ef5c8b00ed17f9185c654ecf74d0d4ff0425216"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-matching-green.json": {
+      "mode": "100644",
+      "sha256": "89280a81b831199b2d2c0e914413e039b7a775f164a7ee797bd5e6e1002d64c5"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-provider-call.json": {
+      "mode": "100644",
+      "sha256": "61a836594e52efe4528098925a3d800bc05695b7585caaf961e0f0998c610894"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-refactor-check.json": {
+      "mode": "100644",
+      "sha256": "8c410b3417863a89c3c15d7695e17174c4821bdbd92bb36aed8c8f35b4ece3c1"
+    },
+    "tests/support/_runtime/assessments/week06/cases/public/public-setup-not-red.json": {
+      "mode": "100644",
+      "sha256": "0db6171766b30c4134831f184f2e5b717f7df7abde2ecbb5e9296d5f196fd132"
+    },
+    "tests/support/_runtime/assessments/week06/policy.json": {
+      "mode": "100644",
+      "sha256": "7a64d07474d63b2cf798011595b9cf68f3c6b16c333f538816ad196ac3de4f36"
+    },
+    "tests/support/_runtime/assessments/week06/runtime.py": {
+      "mode": "100644",
+      "sha256": "3561827a9cae5ed6872f4ef0d5caa2dcaee4d78839a66615965febbe8d54da77"
+    },
+    "tests/support/_runtime/assessments/week06/scoring.py": {
+      "mode": "100644",
+      "sha256": "5f69a351e3361e23b06412f6bab687bfc27fbddab2f8cfd6bec248da00ab5944"
+    },
+    "tests/support/carry_over.py": {
+      "mode": "100644",
+      "sha256": "d25877ae7b72b3a6a68275b587ef8a413709444f3bb9fc48560bfedcc2c0cf85"
+    },
+    "tests/support/check_agent.py": {
+      "mode": "100644",
+      "sha256": "7f6242233c199275fa4f706de3fbbfab5ed2c77325e0992ef8a328c340eee7e4"
+    },
+    "tests/support/check_coverage.py": {
+      "mode": "100644",
+      "sha256": "bd708d41b729777943a33535bf184774e2817430933fe96e4cf3d7e78f0b3198"
+    },
+    "tests/support/check_minimum.py": {
+      "mode": "100644",
+      "sha256": "a765e80285c5069b202e115fd15819cc41291e504db43af140e2a71b6075ef52"
+    },
+    "tests/support/conftest.py": {
+      "mode": "100644",
+      "sha256": "2d36fce19fe19d9ec34c3234f47cdf23c3c50f32cbe97000992e1a8391b22576"
+    },
+    "tests/support/ownership.json": {
+      "mode": "100644",
+      "sha256": "c3a666439948d35c081dd7f3ddf70bb288b1d1726c8143f0c915e19cd0dfa0d8"
+    },
+    "tests/support/ownership_lib.py": {
+      "mode": "100644",
+      "sha256": "dc12408380e48fe4c5ea224f953721973bb757dc0f18355a8ffef71097119975"
+    },
+    "tests/support/ruff.toml": {
+      "mode": "100644",
+      "sha256": "405aad2d35d58240c0dcb029c3900f163efd9f90dd2b7bbb5f1c7a03f3fe6c04"
+    },
+    "tests/test_config.py": {
+      "mode": "100644",
+      "sha256": "4f843aa666704fe2b46b986816c6206ee0cc4f7d95cddb9e0d99188968ff9fb9"
+    },
+    "tests/test_expected_failures.py": {
+      "mode": "100644",
+      "sha256": "e0cab885ae6d123a9f0c6b44963f0a14b791a48e2ea7e269c684035a9e52e38a"
+    },
+    "tests/test_provided_application.py": {
+      "mode": "100644",
+      "sha256": "72bdc1bd2a0033bd6c9d35ad0785d6d448922acc318ad7c3c2799104074dc72b"
+    },
+    "tests/test_provided_types_console.py": {
+      "mode": "100644",
+      "sha256": "efb6b9e73e54ead2f1e6c19ef90a29a2ca72991906a17ced77078fbbbbfe10c6"
+    },
+    "tests/test_provided_validation.py": {
+      "mode": "100644",
+      "sha256": "2e3736d4a84ff0d22df45a388426a5750ccaf5868a561c3b8fe598a02a23c922"
+    },
+    "tests/test_wiring.py": {
+      "mode": "100644",
+      "sha256": "b69a1bee9afc3cc9bc135aa0c8cd4e59b338d2af6b9f90d32017294ceee62f6c"
+    }
+  },
+  "schema_version": 2,
+  "template_version": "week-06+a19bd55a0a98",
+  "week": 6
+}

@@ -1,0 +1,10 @@
+{
+  "week": 1,
+  "capability": "boundary-chat",
+  "capabilities": ["W1.2", "W1.5", "W1.6"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 15,
+  "scenario": "large-context",
+  "generator": {"module": "fixture_generator.py", "seed": 115}
+}

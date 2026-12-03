@@ -1,0 +1,8 @@
+{
+  "created": "Processed token: indigo\n",
+  "input_name": "brief.txt",
+  "output_name": "note.txt",
+  "scenario_marker": "EXTRA_KEYS_CASE",
+  "tail": "TAIL_SENTINEL",
+  "token": "indigo"
+}

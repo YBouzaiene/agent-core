@@ -1,0 +1,30 @@
+{
+  "added_paths": [
+    "tests/test_reported.py"
+  ],
+  "expected": 12,
+  "factor": 4,
+  "filename": "setting.py",
+  "function": "apply_limit",
+  "initial": 4,
+  "input": 3,
+  "name": "apply_limit",
+  "oracle_kind": "behavior",
+  "script_ids": [
+    "author-regression",
+    "reproduce",
+    "inspect-behavior",
+    "wrong-hypothesis",
+    "verify-hypothesis",
+    "diagnose-again",
+    "fix-behavior",
+    "verify-fix",
+    "review-diff"
+  ],
+  "target_original": "FACTOR = 4\n\ndef apply_limit(value: int) -> int:\n    return value + FACTOR\n",
+  "verification_command": [
+    "python3",
+    "check.py"
+  ],
+  "wrong": "return value * FACTOR + 1"
+}

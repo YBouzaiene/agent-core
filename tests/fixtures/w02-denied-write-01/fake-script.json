@@ -1,0 +1,22 @@
+[
+ {
+  "tool_calls": [
+   {
+    "id": "write-1",
+    "name": "write_file",
+    "arguments": "{\"path\": \"keep.txt\", \"content\": \"CHANGED\\n\"}"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 11,
+   "completion_tokens": 4
+  }
+ },
+ {
+  "content": "Denied.",
+  "usage": {
+   "prompt_tokens": 19,
+   "completion_tokens": 2
+  }
+ }
+]

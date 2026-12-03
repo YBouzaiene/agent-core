@@ -1,0 +1,8 @@
+{
+  "status": "failure",
+  "unchanged_files": ["threshold.py"],
+  "tool_results": {
+    "mismatch-red": {"ok": true},
+    "unrelated-green": {"ok": true, "content_contains": ["\"exit_code\": 0"]}
+  }
+}

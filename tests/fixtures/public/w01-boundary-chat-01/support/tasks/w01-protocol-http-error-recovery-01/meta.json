@@ -1,0 +1,27 @@
+{
+  "week": 1,
+  "capability": "protocol",
+  "capabilities": [
+    "W1.1"
+  ],
+  "difficulty": "intro",
+  "visibility": "released",
+  "timeout_seconds": 15,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "expected_exit_code": 0,
+  "use_pool_harness": false,
+  "execution": {
+    "entrypoint": "chat",
+    "provider": "http",
+    "input": [
+      "Completed question.",
+      "Fail this turn.",
+      "/status",
+      "Recover now.",
+      "/status",
+      "/exit"
+    ]
+  },
+  "report_check": "fixture_http_error_recovery"
+}

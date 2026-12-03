@@ -1,0 +1,44 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "search",
+        "name": "search_text",
+        "arguments": "{\"query\": \"EDGE_TOKEN\"}"
+      },
+      {
+        "id": "files",
+        "name": "list_files",
+        "arguments": "{}"
+      },
+      {
+        "id": "missing",
+        "name": "search_text",
+        "arguments": "{\"query\": \"x\", \"path\": \"nope\"}"
+      },
+      {
+        "id": "escape",
+        "name": "search_text",
+        "arguments": "{\"query\": \"x\", \"path\": \"../outside\"}"
+      },
+      {
+        "id": "badre",
+        "name": "search_text",
+        "arguments": "{\"query\": \"EDGE(\", \"regex\": true}"
+      },
+      {
+        "id": "nosym",
+        "name": "view_symbol",
+        "arguments": "{\"path\": \"sub/y.py\", \"name\": \"ghost\"}"
+      },
+      {
+        "id": "syms_missing",
+        "name": "list_symbols",
+        "arguments": "{\"path\": \"nope\"}"
+      }
+    ]
+  },
+  {
+    "content": "Probed."
+  }
+]

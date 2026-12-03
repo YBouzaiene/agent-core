@@ -1,0 +1,6 @@
+{
+  "callsite": "src/billing/checkout.py",
+  "finding_line": 5,
+  "function": "shipping_total",
+  "target": "src/billing/pricing.py"
+}

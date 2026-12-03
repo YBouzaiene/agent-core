@@ -1,0 +1,6 @@
+{
+  "filename": "eligibility.py",
+  "parameter": "age",
+  "scenario_marker": "NEGATIVE_BOUNDARY_CASE",
+  "threshold": -3
+}

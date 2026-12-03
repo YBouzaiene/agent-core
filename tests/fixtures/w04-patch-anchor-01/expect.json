@@ -1,0 +1,5 @@
+{
+  "status": "success",
+  "files": {"note.txt": "second\n", "twice.txt": "again\nagain\n"},
+  "tool_results": {"unique": {"ok": true}, "repeated": {"ok": false}}
+}

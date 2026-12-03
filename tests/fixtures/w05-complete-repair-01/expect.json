@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "files": {
+    "threshold.py": "LEVEL = 6\n"
+  },
+  "tool_results": {
+    "wrong-edit": {"ok": true},
+    "failed-verify": {"ok": true},
+    "review-diff": {"ok": true, "content_contains": ["LEVEL = 6"]}
+  },
+  "events_contains": ["git_diff_observation", "task_result"]
+}

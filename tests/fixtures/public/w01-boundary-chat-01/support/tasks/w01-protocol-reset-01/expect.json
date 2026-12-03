@@ -1,0 +1,39 @@
+{
+  "user_turns": [
+    "Remember this.",
+    "Start again."
+  ],
+  "response_texts": [
+    "Remembered blue.",
+    "A fresh conversation."
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 4,
+      "completion_tokens": 1
+    }
+  ],
+  "history_messages": [
+    0,
+    0
+  ],
+  "session_status": "success",
+  "status_usage": [
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "prompt_tokens": 4,
+      "completion_tokens": 1
+    }
+  ]
+}

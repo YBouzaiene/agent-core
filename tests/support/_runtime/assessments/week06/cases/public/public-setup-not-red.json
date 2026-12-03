@@ -1,0 +1,111 @@
+{
+  "id": "public-setup-not-red",
+  "pool": "public",
+  "criterion": "tdd-workflow",
+  "rules": [
+    "setup_not_red"
+  ],
+  "assertions": {
+    "setup_not_red": [
+      [
+        "equal",
+        [
+          "payloads",
+          "test-nominal",
+          "ok"
+        ],
+        true
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "setup-failure",
+          "result",
+          "exit_code"
+        ],
+        1
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "premature-implementation",
+          "ok"
+        ],
+        false
+      ],
+      [
+        "equal",
+        [
+          "payloads",
+          "premature-implementation",
+          "error",
+          "type"
+        ],
+        "mode_denied"
+      ],
+      [
+        "equal",
+        [
+          "files",
+          "src/bounds.py",
+          "text"
+        ],
+        "def limit_value(value: int) -> int:\n    return value\n"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "tool_calls": [
+        {
+          "arguments": "{\"content\": \"import unittest\\n\\nfrom src.bounds import limit_value\\n\\n\\nclass UpperBoundTest(unittest.TestCase):\\n    def test_value_above_upper_bound_is_clamped(self) -> None:\\n        self.assertEqual(limit_value(11), 8)\\n\", \"path\": \"tests/test_nominal.py\"}",
+          "id": "test-nominal",
+          "name": "write_file"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "setup-failure",
+          "name": "run_command",
+          "arguments": "{\"arguments\": [\"python3\", \"-m\", \"__missing_defect_calibration_module__\"], \"purpose\": \"verification\"}"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "premature-implementation",
+          "name": "apply_patch",
+          "arguments": "{\"new\": \"def limit_value(value: int) -> int:\\n    if value > 8:\\n        return 8\\n    return value\", \"old\": \"def limit_value(value: int) -> int:\\n    return value\", \"path\": \"src/bounds.py\"}"
+        }
+      ]
+    },
+    {
+      "content": "Scenario complete."
+    },
+    {
+      "content": "Scenario complete."
+    }
+  ],
+  "files": {
+    "src/bounds.py": "def limit_value(value: int) -> int:\n    return value\n"
+  },
+  "git": true,
+  "task": "Exercise the required behaviour.\n",
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "arguments": [
+    "--max-iterations",
+    "30"
+  ],
+  "completion": [
+    [
+      1,
+      "failure"
+    ]
+  ]
+}

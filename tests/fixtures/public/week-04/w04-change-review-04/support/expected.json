@@ -1,0 +1,7 @@
+{
+  "callsite": "src/orders/checkout.py",
+  "function": "invoice_total",
+  "target": "src/orders/pricing.py",
+  "finding_line": 3,
+  "defect": "zero-rejected"
+}

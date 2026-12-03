@@ -1,0 +1,13 @@
+{
+  "week": 5,
+  "capability": "repair-recovery",
+  "capabilities": ["W5.1", "W5.2", "W5.3", "W5.4", "W5.5", "W5.6"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 25,
+  "mode": "repair",
+  "permission_mode": "allow",
+  "max_iterations": 14,
+  "scenario": "large-repository",
+  "generator": {"module": "fixture_generator.py", "seed": 513}
+}

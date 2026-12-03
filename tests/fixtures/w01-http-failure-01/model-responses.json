@@ -1,0 +1,7 @@
+[
+  {"content": "Saved lemon.",
+   "usage": {"prompt_tokens": 10, "completion_tokens": 4}},
+  {"http_status": 400},
+  {"content": "Lemon.",
+   "usage": {"prompt_tokens": 6, "completion_tokens": 1}}
+]

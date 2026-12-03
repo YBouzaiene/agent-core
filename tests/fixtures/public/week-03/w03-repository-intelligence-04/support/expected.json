@@ -1,0 +1,83 @@
+{
+  "error": "AmberFault",
+  "line_end": 16,
+  "line_start": 9,
+  "nested_marker": "SCOPED-FOXTROT",
+  "root_marker": "ROOT-ALPHA",
+  "sibling_marker": "SIBLING-HOTEL",
+  "symbol_surface": [
+    {
+      "kind": "import",
+      "line_end": 1,
+      "line_start": 1,
+      "names": [
+        "collections.abc.Callable",
+        "Callable"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "function",
+      "line_end": 5,
+      "line_start": 4,
+      "names": [
+        "labelled",
+        "labelled"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "function",
+      "line_end": 22,
+      "line_start": 19,
+      "names": [
+        "outer",
+        "outer"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "function",
+      "line_end": 27,
+      "line_start": 26,
+      "names": [
+        "resolve",
+        "resolve"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "method",
+      "line_end": 13,
+      "line_start": 12,
+      "names": [
+        "AmberFault.describe",
+        "describe"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "method",
+      "line_end": 16,
+      "line_start": 15,
+      "names": [
+        "AmberFault.recover",
+        "recover"
+      ],
+      "path": "src/harbor/faults.py"
+    },
+    {
+      "kind": "function",
+      "line_end": 21,
+      "line_start": 20,
+      "names": [
+        "outer.inner",
+        "inner"
+      ],
+      "path": "src/harbor/faults.py"
+    }
+  ],
+  "target": "src/harbor/faults.py",
+  "token": "NEBULA_TOKEN",
+  "token_line": 10
+}

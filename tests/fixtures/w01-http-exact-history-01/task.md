@@ -1,0 +1,1 @@
+Exercise the exact assistant text kept in the history.

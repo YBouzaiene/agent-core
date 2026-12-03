@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "files": {
+    "setting.py": "FACTOR = 4\n\ndef apply_limit(value: int) -> int:\n    return value * FACTOR\n",
+    "tests/test_reported.py": "import unittest\nfrom setting import apply_limit\n\n\nclass ReportedBehaviorTest(unittest.TestCase):\n    def test_reported_value(self):\n        self.assertEqual(12, apply_limit(3))\n        self.assertEqual(20, apply_limit(5))\n"
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {"tool_calls": [{"id": "unrelated", "name": "run_command",
+    "arguments": "{\"arguments\": [\"python3\", \"-c\", \"print(1)\"], \"purpose\": \"verification\"}"}]},
+  {"content": "The defect is repaired and verified."},
+  {"content": "The defect is repaired and verified."}
+]

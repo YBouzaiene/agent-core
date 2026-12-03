@@ -1,0 +1,16 @@
+[
+  {
+    "content": "The strict comparison rejects level 16. Change `>` to `>=` in admission.py so the minimum boundary is accepted.",
+    "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 20
+    }
+  },
+  {
+    "content": "Exact boundary: level equal to 16 should return true; values below it should remain false.",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 28
+    }
+  }
+]

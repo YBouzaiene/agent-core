@@ -1,0 +1,11 @@
+{
+  "week": 2,
+  "capability": "tool-boundary",
+  "capabilities": ["W2.1", "W2.2", "W2.3", "W2.4", "W2.5", "W2.6"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 20,
+  "permission_mode": "allow",
+  "scenario": "unicode-token",
+  "generator": {"module": "fixture_generator.py", "seed": 213}
+}

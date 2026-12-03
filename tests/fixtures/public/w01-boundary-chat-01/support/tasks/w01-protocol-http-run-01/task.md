@@ -1,0 +1,1 @@
+A supplied code excerpt: return value >= 7.

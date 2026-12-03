@@ -1,0 +1,77 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"content\": \"import unittest\\nfrom src.labels import normalize_label\\n\\nclass TrimTest(unittest.TestCase):\\n    def test_trim(self):\\n        self.assertEqual(normalize_label(' \\\\talpha  beta\\\\n'), 'alpha  beta')\\n\", \"path\": \"tests/test_trim.py\"}",
+        "id": "test-trim",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-q\"], \"purpose\": \"verification\"}",
+        "id": "red-trim",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"def normalize_label(value: str) -> str:\\n    return value.strip()\", \"old\": \"def normalize_label(value: str) -> str:\\n    return value\", \"path\": \"src/labels.py\"}",
+        "id": "implement-trim",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-q\"], \"purpose\": \"verification\"}",
+        "id": "green-trim",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"content\": \"import unittest\\nfrom src.labels import normalize_label\\n\\nclass UnicodeTest(unittest.TestCase):\\n    def test_unicode(self):\\n        self.assertEqual(normalize_label('  Stra\\u00dfe MIXED  '), 'strasse mixed')\\n\", \"path\": \"tests/test_unicode.py\"}",
+        "id": "test-unicode",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-q\"], \"purpose\": \"verification\"}",
+        "id": "red-unicode",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"def normalize_label(value: str) -> str:\\n    return value.strip().casefold()\", \"old\": \"def normalize_label(value: str) -> str:\\n    return value.strip()\", \"path\": \"src/labels.py\"}",
+        "id": "implement-unicode",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"arguments\": [\"python3\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-q\"], \"purpose\": \"verification\"}",
+        "id": "green-unicode",
+        "name": "run_command"
+      }
+    ]
+  },
+  {
+    "content": "Whitespace trimming and Unicode case folding pass the focused tests. Internal spaces are preserved. No refactor is useful: the expression is already clear, and the requested cases are covered."
+  }
+]

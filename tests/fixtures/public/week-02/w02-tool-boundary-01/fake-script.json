@@ -1,0 +1,59 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{}",
+        "id": "list",
+        "name": "list_files"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"record.txt\"}",
+        "id": "read",
+        "name": "read_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"content\": \"Processed token: saffron\\n\", \"path\": \"note.txt\"}",
+        "id": "write",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"invalid.txt\"}",
+        "id": "invalid",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{}",
+        "id": "unknown",
+        "name": "not_registered"
+      }
+    ]
+  },
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"../outside.txt\"}",
+        "id": "escape",
+        "name": "read_file"
+      }
+    ]
+  },
+  {
+    "content": "Created note.txt from token saffron after recovering."
+  }
+]

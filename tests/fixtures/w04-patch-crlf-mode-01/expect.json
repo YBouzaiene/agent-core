@@ -1,0 +1,6 @@
+{
+  "status": "success",
+  "files": {"preserve.py": "VALUE = 2\r\nLABEL = \"stay\"\r\n"},
+  "file_modes": {"preserve.py": "751"},
+  "tool_results": {"patch": {"ok": true}}
+}

@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "unchanged_files": [
+    ".gitignore",
+    "move-source.py",
+    "preserve_crlf.py",
+    "pyproject.toml",
+    "repeated.txt",
+    "src/billing/checkout.py",
+    "src/billing/pricing.py",
+    "syntax.py",
+    "tests/conftest.py",
+    "tests/test_pricing.py",
+    "tests/test_zero.py",
+    "tools/cli.py"
+  ],
+  "tool_results": {
+    "blocked-edit": {
+      "ok": false
+    },
+    "read-change": {
+      "ok": true
+    }
+  },
+  "answer_contains": [
+    "src/billing/pricing.py"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "user_turns": ["Summarise the pineapple report."],
+  "response_texts": [],
+  "response_usage": [],
+  "history_messages": [0],
+  "session_status": "error",
+  "result": {
+    "status": "error",
+    "usage": {"prompt_tokens": 0, "completion_tokens": 0}
+  },
+  "request_history": [
+    [{"role": "user", "content": "Summarise the pineapple report."}]
+  ]
+}

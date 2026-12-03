@@ -1,0 +1,24 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "symbols",
+        "name": "list_symbols",
+        "arguments": "{}"
+      },
+      {
+        "id": "method",
+        "name": "view_symbol",
+        "arguments": "{\"path\": \"a_core.py\", \"name\": \"Orbit.settle\"}"
+      },
+      {
+        "id": "inner",
+        "name": "view_symbol",
+        "arguments": "{\"path\": \"a_core.py\", \"name\": \"Orbit.settle.helper\"}"
+      }
+    ]
+  },
+  {
+    "content": "Done."
+  }
+]

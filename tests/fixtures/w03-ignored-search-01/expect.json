@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "tool_results": {
+    "search": {
+      "ok": true,
+      "content_contains": [
+        "src/app.py",
+        "NEEDLE_VALUE"
+      ],
+      "content_excludes": [
+        "ignored/secret.py",
+        "IGNORED_ONLY"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "content": "Here is the completed function. Ties keep the first string, so “Größe” beats a later string of equal length.\n\n```python\nfrom typing import List, Optional\n\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\"Return the first longest string, or None for an empty list.\"\"\"\n    if not strings:\n        return None\n    best = strings[0]\n    for candidate in strings[1:]:\n        if len(candidate) > len(best):\n            best = candidate  # spätere gleich lange Einträge verlieren\n    return best\n```\n\nIt makes one pass over the list.",
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 90
+    }
+  }
+]

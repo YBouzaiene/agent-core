@@ -1,0 +1,19 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "symbols",
+        "name": "list_symbols",
+        "arguments": "{\"path\": \"shapes.py\"}"
+      },
+      {
+        "id": "view",
+        "name": "view_symbol",
+        "arguments": "{\"path\": \"shapes.py\", \"name\": \"Shape\"}"
+      }
+    ]
+  },
+  {
+    "content": "Shape is at shapes.py lines 9-16."
+  }
+]

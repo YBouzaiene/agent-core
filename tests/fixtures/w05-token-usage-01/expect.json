@@ -1,0 +1,90 @@
+{
+  "user_turns": [
+    "My favourite fruit is mango.",
+    "Which fruit did I mention?",
+    "Spell it backwards."
+  ],
+  "response_texts": [
+    "Noted: mango.",
+    "You mentioned mango.",
+    "ognam"
+  ],
+  "response_usage": [
+    {
+      "prompt_tokens": 11,
+      "completion_tokens": 5
+    },
+    {
+      "prompt_tokens": 7,
+      "completion_tokens": 3
+    },
+    {
+      "prompt_tokens": 4,
+      "completion_tokens": 2
+    }
+  ],
+  "history_messages": [
+    0,
+    2,
+    4
+  ],
+  "session_status": "success",
+  "status_usage": [
+    {
+      "prompt_tokens": 11,
+      "completion_tokens": 5
+    },
+    {
+      "prompt_tokens": 18,
+      "completion_tokens": 8
+    },
+    {
+      "prompt_tokens": 22,
+      "completion_tokens": 10
+    }
+  ],
+  "request_history": [
+    [
+      {
+        "role": "user",
+        "content": "My favourite fruit is mango."
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "My favourite fruit is mango."
+      },
+      {
+        "role": "assistant",
+        "content": "Noted: mango."
+      },
+      {
+        "role": "user",
+        "content": "Which fruit did I mention?"
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "My favourite fruit is mango."
+      },
+      {
+        "role": "assistant",
+        "content": "Noted: mango."
+      },
+      {
+        "role": "user",
+        "content": "Which fruit did I mention?"
+      },
+      {
+        "role": "assistant",
+        "content": "You mentioned mango."
+      },
+      {
+        "role": "user",
+        "content": "Spell it backwards."
+      }
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"path\": \"long.txt\"}",
+        "id": "long-read",
+        "name": "read_file"
+      }
+    ]
+  },
+  {
+    "content": "TAIL_SENTINEL remained available after display truncation."
+  }
+]

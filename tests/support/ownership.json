@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "course_owned": [
+    "README.md",
+    "PROTOCOL.md",
+    "PROTOCOL-week-01.md",
+    "PROTOCOL-week-02.md",
+    "PROTOCOL-week-03.md",
+    "PROTOCOL-week-04.md",
+    "PROTOCOL-week-05.md",
+    "CONTRACT.md",
+    "ASSESSMENT-PROTOCOL.md",
+    "PUBLIC-TESTS.md",
+    ".course-materials.json",
+    "tests/support/**",
+    "tests/fixtures/public/**",
+    "tests/fixtures/live-humaneval/**",
+    "tests/fixtures/README.md",
+    "tests/fixtures/conftest.py",
+    "tests/fixtures/.ruff.toml",
+    "tests/fixtures/current-week.json",
+    "tests/examples/**",
+    "assets/provider_compatibility/**"
+  ],
+  "shared": [".gitignore"],
+  "gitignore_markers": [
+    "# >>> course-managed (do not edit this block) >>>",
+    "# <<< course-managed <<<"
+  ],
+  "excluded": [
+    ".env",
+    ".env.*",
+    ".venv/**",
+    "venv/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+    ".pytest_cache/**",
+    ".ruff_cache/**",
+    ".coverage",
+    ".coverage.*",
+    "htmlcov/**",
+    "**/*.egg-info/**",
+    ".check-output/**",
+    ".humaneval-output/**",
+    ".local-workspace/**"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "week": 3,
+  "capability": "repository-intelligence",
+  "capabilities": [
+    "W3.2"
+  ],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 20,
+  "permission_mode": "allow",
+  "use_pool_harness": false
+}

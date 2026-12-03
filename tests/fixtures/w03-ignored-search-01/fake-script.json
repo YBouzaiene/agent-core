@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "search",
+        "name": "search_text",
+        "arguments": "{\"query\": \"NEEDLE_VALUE\"}"
+      }
+    ]
+  },
+  {
+    "content": "Searched."
+  }
+]

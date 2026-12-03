@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"content\": \"no\\n\", \"path\": \"denied.txt\"}",
+        "id": "deny-write",
+        "name": "write_file"
+      }
+    ]
+  },
+  {
+    "content": "Denied write acknowledged."
+  }
+]

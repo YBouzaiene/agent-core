@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "cmd-1",
+        "name": "run_command",
+        "arguments": "{\"arguments\": [\"python3\", \"-c\", \"print('OUT_THREE'); raise SystemExit(3)\"]}"
+      }
+    ]
+  },
+  {
+    "content": "The command exited with 3."
+  }
+]

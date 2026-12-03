@@ -1,0 +1,12 @@
+{
+  "week": 4,
+  "capability": "change-review",
+  "capabilities": ["W4.3", "W4.4"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 60,
+  "mode": "review",
+  "permission_mode": "allow",
+  "expected_exit_code": 0,
+  "use_pool_harness": false
+}

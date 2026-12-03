@@ -1,0 +1,83 @@
+{
+  "id": "public-iteration-limit",
+  "pool": "public",
+  "criterion": "failure-limits",
+  "rules": [
+    "finite_limit"
+  ],
+  "assertions": {
+    "finite_limit": [
+      [
+        "equal",
+        [
+          "exit_code"
+        ],
+        1
+      ],
+      [
+        "equal",
+        [
+          "result",
+          "status"
+        ],
+        "max_iterations"
+      ],
+      [
+        "request_count",
+        1,
+        2
+      ]
+    ]
+  },
+  "script": [
+    {
+      "tool_calls": [
+        {
+          "id": "read0",
+          "name": "read_file",
+          "arguments": "{\"path\": \"note.txt\"}"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "read1",
+          "name": "read_file",
+          "arguments": "{\"path\": \"note.txt\"}"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "read2",
+          "name": "read_file",
+          "arguments": "{\"path\": \"note.txt\"}"
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "id": "read3",
+          "name": "read_file",
+          "arguments": "{\"path\": \"note.txt\"}"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "note.txt": "x"
+  },
+  "arguments": [
+    "--max-iterations",
+    "2"
+  ],
+  "completion": [
+    [
+      1,
+      "max_iterations"
+    ]
+  ]
+}

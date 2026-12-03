@@ -1,0 +1,8 @@
+[
+  {"content": "Noted: mango.", "chunks": ["Noted: ", "mango."],
+   "usage": {"prompt_tokens": 11, "completion_tokens": 5}},
+  {"content": "You mentioned mango.",
+   "usage": {"prompt_tokens": 7, "completion_tokens": 3}},
+  {"content": "ognam",
+   "usage": {"prompt_tokens": 4, "completion_tokens": 2}}
+]

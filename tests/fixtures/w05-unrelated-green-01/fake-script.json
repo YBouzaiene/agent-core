@@ -1,0 +1,9 @@
+[
+  {"tool_calls": [{"id": "note", "name": "write_file",
+    "arguments": "{\"path\": \"tests/test_note.py\", \"content\": \"def test_note():\\n    assert True\\n\"}"}]},
+  {"tool_calls": [{"id": "unrelated", "name": "run_command",
+    "arguments": "{\"arguments\": [\"python3\", \"-c\", \"print(1)\"], \"purpose\": \"verification\"}"}]},
+  {"tool_calls": [{"id": "review-diff", "name": "git_diff", "arguments": "{}"}]},
+  {"content": "All verified."},
+  {"content": "All verified."}
+]

@@ -1,0 +1,7 @@
+{
+  "created": "Processed token: saffron\n",
+  "input_name": "record.txt",
+  "output_name": "note.txt",
+  "tail": "TAIL_SENTINEL",
+  "token": "saffron"
+}

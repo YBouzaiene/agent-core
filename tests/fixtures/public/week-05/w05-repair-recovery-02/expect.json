@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "files": {
+    "setting.py": "LIMIT = 7\n"
+  }
+}

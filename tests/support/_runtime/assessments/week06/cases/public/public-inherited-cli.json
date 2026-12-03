@@ -1,0 +1,42 @@
+{
+  "id": "public-inherited-cli",
+  "pool": "public",
+  "criterion": "protocol",
+  "rules": [
+    "cli_core"
+  ],
+  "assertions": {
+    "cli_core": [
+      [
+        "equal",
+        [
+          "exit_code"
+        ],
+        0
+      ],
+      [
+        "equal",
+        [
+          "result",
+          "status"
+        ],
+        "success"
+      ],
+      [
+        "model_reply",
+        "VISIBLE_REPLY"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "content": "VISIBLE_REPLY"
+    }
+  ],
+  "completion": [
+    [
+      0,
+      "success"
+    ]
+  ]
+}

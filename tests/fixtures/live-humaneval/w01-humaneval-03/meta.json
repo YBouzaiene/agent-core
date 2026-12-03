@@ -1,0 +1,16 @@
+{
+  "week": 1,
+  "capability": "code-answer",
+  "capabilities": [
+    "W1.2",
+    "W1.6"
+  ],
+  "difficulty": "intro",
+  "visibility": "released",
+  "timeout_seconds": 120,
+  "scenario": "code-answer",
+  "source": {
+    "dataset": "openai/human-eval",
+    "task_id": "HumanEval/26"
+  }
+}

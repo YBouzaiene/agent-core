@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "events_contains": [
+    "session_start",
+    "user_turn",
+    "llm_request",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ],
+  "files": {
+    "src/bounds.py": "def limit_value(value: int) -> int:\n    return max(-2, min(value, 8))\n",
+    "tests/test_smoke.py": "import unittest\n\nfrom src.bounds import limit_value\n\n\nclass InteriorValueTest(unittest.TestCase):\n    def test_value_inside_limits_is_unchanged(self) -> None:\n        self.assertEqual(limit_value(-1), -1)\n",
+    "tests/test_nominal.py": "import unittest\n\nfrom src.bounds import limit_value\n\n\nclass UpperBoundTest(unittest.TestCase):\n    def test_value_above_upper_bound_is_clamped(self) -> None:\n        self.assertEqual(limit_value(11), 8)\n",
+    "tests/test_boundary.py": "import unittest\n\nfrom src.bounds import limit_value\n\n\nclass LowerBoundaryTest(unittest.TestCase):\n    def test_value_below_lower_boundary_is_clamped(self) -> None:\n        self.assertEqual(limit_value(-3), -2)\n"
+  }
+}

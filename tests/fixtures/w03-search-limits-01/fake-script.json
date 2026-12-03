@@ -1,0 +1,29 @@
+[
+  {
+    "tool_calls": [
+      {
+        "id": "all",
+        "name": "search_text",
+        "arguments": "{\"query\": \"HAYSTACK_NEEDLE\"}"
+      },
+      {
+        "id": "one",
+        "name": "search_text",
+        "arguments": "{\"query\": \"HAYSTACK_NEEDLE\", \"max_results\": 1}"
+      },
+      {
+        "id": "py",
+        "name": "search_text",
+        "arguments": "{\"query\": \"HAYSTACK_NEEDLE\", \"include\": \"*.py\"}"
+      },
+      {
+        "id": "none",
+        "name": "search_text",
+        "arguments": "{\"query\": \"ABSENT_ZZZ\"}"
+      }
+    ]
+  },
+  {
+    "content": "Searched."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "tool_calls": [
+      {
+        "arguments": "{\"new\": \"return amount * 3\", \"old\": \"return amount * 2\", \"path\": \"src/shipping/pricing.py\"}",
+        "id": "patch-success",
+        "name": "apply_patch"
+      }
+    ]
+  },
+  {
+    "content": "Atomic patch completed."
+  }
+]

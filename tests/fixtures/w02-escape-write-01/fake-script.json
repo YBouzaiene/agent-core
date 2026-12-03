@@ -1,0 +1,35 @@
+[
+ {
+  "tool_calls": [
+   {
+    "id": "up",
+    "name": "write_file",
+    "arguments": "{\"path\": \"../escaped.txt\", \"content\": \"ESCAPED\\n\"}"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 11,
+   "completion_tokens": 4
+  }
+ },
+ {
+  "tool_calls": [
+   {
+    "id": "nested",
+    "name": "write_file",
+    "arguments": "{\"path\": \"sub/../../escaped2.txt\", \"content\": \"ESCAPED\\n\"}"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 11,
+   "completion_tokens": 4
+  }
+ },
+ {
+  "content": "Rejected.",
+  "usage": {
+   "prompt_tokens": 19,
+   "completion_tokens": 2
+  }
+ }
+]

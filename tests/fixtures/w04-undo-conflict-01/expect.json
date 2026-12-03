@@ -1,0 +1,5 @@
+{
+  "files": {"note.txt": "later\n"},
+  "stdout_contains": ["conflict"],
+  "tool_results": {"edit": {"ok": true}, "overwrite": {"ok": true}}
+}

@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "answer_contains": [
+    "Shape"
+  ],
+  "tool_results": {
+    "symbols": {
+      "ok": true,
+      "content_contains": [
+        "\"name\": \"Shape\"",
+        "\"line_start\": 9",
+        "\"line_end\": 16",
+        "\"line_start\": 12",
+        "\"line_end\": 13",
+        "\"line_start\": 15",
+        "\"line_start\": 19",
+        "\"line_end\": 23",
+        "\"line_start\": 20",
+        "\"line_end\": 21"
+      ],
+      "content_excludes": [
+        "\"line_start\": 8"
+      ]
+    },
+    "view": {
+      "ok": true,
+      "content_contains": [
+        "\"line_start\": 9",
+        "\"line_end\": 16",
+        "@deco",
+        "async def fetch"
+      ]
+    }
+  }
+}

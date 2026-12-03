@@ -1,0 +1,15 @@
+{
+  "week": 6,
+  "capability": "import-red",
+  "capabilities": [
+    "W6.1"
+  ],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 30,
+  "mode": "tdd",
+  "permission_mode": "allow",
+  "max_iterations": 12,
+  "use_pool_harness": false,
+  "expected_exit_code": 0
+}

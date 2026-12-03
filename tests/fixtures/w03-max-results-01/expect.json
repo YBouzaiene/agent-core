@@ -1,0 +1,31 @@
+{
+  "status": "success",
+  "answer_contains": [
+    "Searched"
+  ],
+  "tool_results": {
+    "all": {
+      "ok": true,
+      "content_contains": [
+        "\"path\": \"pkg/main.py\"",
+        "NEEDLE_BETA three"
+      ],
+      "content_excludes": [
+        ".venv",
+        "node_modules",
+        "virtualenv",
+        "dependency"
+      ]
+    },
+    "limited": {
+      "ok": true,
+      "content_contains": [
+        "NEEDLE_BETA one",
+        "NEEDLE_BETA two"
+      ],
+      "content_excludes": [
+        "NEEDLE_BETA three"
+      ]
+    }
+  }
+}

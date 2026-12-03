@@ -1,0 +1,13 @@
+{
+  "week": 5,
+  "capability": "repair-recovery",
+  "capabilities": ["W5.5"],
+  "difficulty": "standard",
+  "visibility": "released",
+  "timeout_seconds": 25,
+  "mode": "chat",
+  "permission_mode": "allow",
+  "expected_exit_code": 1,
+  "max_iterations": 2,
+  "use_pool_harness": false
+}

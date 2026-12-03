@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "tool_results": {
+    "write-test": {
+      "ok": true
+    },
+    "red": {
+      "ok": true
+    },
+    "impl": {
+      "ok": true
+    },
+    "same-green": {
+      "ok": true
+    }
+  },
+  "events_contains": [
+    "session_start",
+    "tool_call",
+    "tool_result",
+    "task_result",
+    "session_end"
+  ]
+}
