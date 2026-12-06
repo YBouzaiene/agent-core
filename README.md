@@ -3,6 +3,8 @@
 A command-line coding agent built incrementally over six weeks for the
 "AI Coding Agents" . Python 3.11+.
 
+> 📄 **Project Presentation & Summary:** [AGENT.pdf](AGENT.pdf)
+
 ## Features by week
 
 | Week | Capability |
